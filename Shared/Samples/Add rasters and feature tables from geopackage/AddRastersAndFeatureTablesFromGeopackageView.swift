@@ -46,7 +46,7 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                         isShowingLayersPopover = true
                     }
                     .disabled(!isLoaded || (rasterLayers.isEmpty && featureLayers.isEmpty))
-                    .popover(isPresented: $isShowingLayersSheet) {
+                    .popover(isPresented: $isShowingLayersPopover) {
                         NavigationStack {
                             List {
                                 Section("Raster Layers") {
