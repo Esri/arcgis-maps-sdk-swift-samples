@@ -45,11 +45,12 @@
 		00B04FB5283EEBA80026C882 /* DisplayOverviewMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B04FB4283EEBA80026C882 /* DisplayOverviewMapView.swift */; };
 		00C43AED2947DC350099AE34 /* ArcGISToolkit in Frameworks */ = {isa = PBXBuildFile; productRef = 00C43AEC2947DC350099AE34 /* ArcGISToolkit */; };
 		00C94A0D28B53DE1004E42D9 /* raster-file in Resources */ = {isa = PBXBuildFile; fileRef = 00C94A0C28B53DE1004E42D9 /* raster-file */; settings = {ASSET_TAGS = (AddRasterFromFile, ApplyBlendRendererToHillshade, ApplyRgbRenderer, ApplyStretchRenderer, ); }; };
+		00CA564F30BE04BA004E0363 /* Hawaii_Island_Lava_Flow_Risk.gpkg in Resources */ = {isa = PBXBuildFile; fileRef = 00CA564D30BE04BA004E0363 /* Hawaii_Island_Lava_Flow_Risk.gpkg */; settings = {ASSET_TAGS = (AddRastersAndFeatureTablesFromGeopackage, ); }; };
 		00CB9138284814A4005C2C5D /* SearchWithGeocodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00CB9137284814A4005C2C5D /* SearchWithGeocodeView.swift */; };
 		00CCB8A5285BAF8700BBAB70 /* OnDemandResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00CCB8A4285BAF8700BBAB70 /* OnDemandResource.swift */; };
 		00D4EF802863842100B9CC30 /* AddFeatureLayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D4EF7F2863842100B9CC30 /* AddFeatureLayersView.swift */; };
 		00D4EF9028638BF100B9CC30 /* LA_Trails.geodatabase in Resources */ = {isa = PBXBuildFile; fileRef = 00D4EF8228638BF100B9CC30 /* LA_Trails.geodatabase */; settings = {ASSET_TAGS = (AddFeatureLayers, ); }; };
-		00D4EF9A28638BF100B9CC30 /* AuroraCO.gpkg in Resources */ = {isa = PBXBuildFile; fileRef = 00D4EF8F28638BF100B9CC30 /* AuroraCO.gpkg */; settings = {ASSET_TAGS = (AddFeatureLayers, AddRastersAndFeatureTablesFromGeopackage, ); }; };
+		00D4EF9A28638BF100B9CC30 /* AuroraCO.gpkg in Resources */ = {isa = PBXBuildFile; fileRef = 00D4EF8F28638BF100B9CC30 /* AuroraCO.gpkg */; settings = {ASSET_TAGS = (AddFeatureLayers, ); }; };
 		00D4EFB12863CE6300B9CC30 /* ScottishWildlifeTrust_reserves in Resources */ = {isa = PBXBuildFile; fileRef = 00D4EFB02863CE6300B9CC30 /* ScottishWildlifeTrust_reserves */; settings = {ASSET_TAGS = (AddFeatureLayers, ); }; };
 		00D6C1BB2F719FAB000CA40E /* ApplyMapAlgebraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D6C1BA2F719FA5000CA40E /* ApplyMapAlgebraView.swift */; };
 		00E1D90B2BC0AF97001AEB6A /* SnapGeometryEditsView.SnapSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E1D90A2BC0AF97001AEB6A /* SnapGeometryEditsView.SnapSettingsView.swift */; };
@@ -511,6 +512,7 @@
 		00B042E5282EDC690072E1B4 /* SetBasemapView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SetBasemapView.swift; sourceTree = "<group>"; };
 		00B04FB4283EEBA80026C882 /* DisplayOverviewMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayOverviewMapView.swift; sourceTree = "<group>"; };
 		00C94A0C28B53DE1004E42D9 /* raster-file */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "raster-file"; sourceTree = "<group>"; };
+		00CA564D30BE04BA004E0363 /* Hawaii_Island_Lava_Flow_Risk.gpkg */ = {isa = PBXFileReference; lastKnownFileType = file; path = Hawaii_Island_Lava_Flow_Risk.gpkg; sourceTree = "<group>"; };
 		00CB9137284814A4005C2C5D /* SearchWithGeocodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchWithGeocodeView.swift; sourceTree = "<group>"; };
 		00CCB8A4285BAF8700BBAB70 /* OnDemandResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDemandResource.swift; sourceTree = "<group>"; };
 		00D4EF7F2863842100B9CC30 /* AddFeatureLayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFeatureLayersView.swift; sourceTree = "<group>"; };
@@ -1429,6 +1431,14 @@
 			path = 7c4c679ab06a4df19dc497f577f111bd;
 			sourceTree = "<group>";
 		};
+		00CA564E30BE04BA004E0363 /* e3a87081b0fd450092f5026a70e4a198 */ = {
+			isa = PBXGroup;
+			children = (
+				00CA564D30BE04BA004E0363 /* Hawaii_Island_Lava_Flow_Risk.gpkg */,
+			);
+			path = e3a87081b0fd450092f5026a70e4a198;
+			sourceTree = "<group>";
+		};
 		00CB913628481475005C2C5D /* Search with geocode */ = {
 			isa = PBXGroup;
 			children = (
@@ -1489,6 +1499,7 @@
 				D7E7D0862AEB3C36003AAD02 /* df193653ed39449195af0c9725701dca */,
 				D70539082CD0122D00F63F4A /* e0d41b4b409a49a5a7ba11939d8535dc */,
 				F111CCC2288B63DB00205358 /* e1f3a7254cb845b09450f54937c16061 */,
+				00CA564E30BE04BA004E0363 /* e3a87081b0fd450092f5026a70e4a198 */,
 				D7C5233F2BED9BBF00E8221A /* e4a398afe9a945f3b0f4dca1e4faccb5 */,
 				D7F8C03C2B605AF60072BFA7 /* e12b54ea799f4606a2712157cf9f6e41 */,
 				D7C16D262AC5FEB600689E89 /* e87c154fb9c2487f999143df5b08e9b1 */,
@@ -4007,6 +4018,7 @@
 				00D4EF9A28638BF100B9CC30 /* AuroraCO.gpkg in Resources */,
 				88FB70D12DCC248400EB76E3 /* Aurora_CO_shp in Resources */,
 				D7C16D282AC5FEB700689E89 /* Hawaii.csv in Resources */,
+				00CA564F30BE04BA004E0363 /* Hawaii_Island_Lava_Flow_Risk.gpkg in Resources */,
 				D73571D72CB613220046A433 /* hydrography in Resources */,
 				D7BEBAC92CBDC81200F882E7 /* MontereyElevation.tpkx in Resources */,
 				D7D1F3532ADDBE5D009CE2DA /* philadelphia.mspk in Resources */,
