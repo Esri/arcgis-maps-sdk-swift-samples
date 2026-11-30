@@ -17,28 +17,33 @@ import SwiftUI
 
 struct AddRastersAndFeatureTablesFromGeopackageView: View {
     /// A map with a light gray basemap and a raster layer.
-    @State private var map = Map(basemapStyle: .arcGISLightGray)
+    @State private var map: Map = {
+        let map = Map(basemapStyle: .arcGISLightGrayBase)
+        map.initialViewpoint = Viewpoint(
+            latitude: 19.69,
+            longitude: -155.45,
+            scale: 1e6
+        )
+        return map
+    }()
     /// The error shown in the error alert.
     @State private var error: (any Error)?
-    /// The current viewpoint of the map view.
-    @State private var viewpoint: Viewpoint?
     /// The layers created from the geopackage's rasters.
     @State private var rasterLayers: [RasterLayer] = []
     /// The layers created from the geopackage's feature tables.
     @State private var featureLayers: [FeatureLayer] = []
     /// A Boolean value indicating whether the geopackage has been loaded.
     @State private var isLoaded = false
-    /// A Boolean value indicating whether the layers sheet is being shown.
-    @State private var isShowingLayersSheet = false
+    /// A Boolean value indicating whether the layers popover is being shown.
+    @State private var isShowingLayersPopover = false
     
     var body: some View {
-        MapView(map: map, viewpoint: viewpoint)
-            .onViewpointChanged(kind: .centerAndScale) { viewpoint = $0 }
+        MapView(map: map)
             .errorAlert(presentingError: $error)
             .toolbar {
                 ToolbarItem(placement: .bottomBar) {
                     Button("Layers") {
-                        isShowingLayersSheet = true
+                        isShowingLayersPopover = true
                     }
                     .disabled(!isLoaded || (rasterLayers.isEmpty && featureLayers.isEmpty))
                     .popover(isPresented: $isShowingLayersSheet) {
@@ -62,20 +67,20 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                             .toolbar {
                                 ToolbarItem(placement: .confirmationAction) {
                                     Button("Done") {
-                                        isShowingLayersSheet = false
+                                        isShowingLayersPopover = false
                                     }
                                 }
                             }
                         }
                         .presentationCompactAdaptation(.popover)
-                        .frame(idealWidth: 320, idealHeight: 440)
+                        .frame(idealWidth: 320, idealHeight: 520)
                     }
                 }
             }
             .task {
                 guard !isLoaded else { return }
                 do {
-                    guard let geoPackage = GeoPackage(name: "AuroraCO", bundle: .main) else {
+                    guard let geoPackage = GeoPackage(name: "Hawaii_Island_Lava_Flow_Risk", bundle: .main) else {
                         return
                     }
                     try await geoPackage.load()
@@ -100,8 +105,6 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                     map.addOperationalLayers(featureLayers)
                     self.rasterLayers = rasterLayers
                     self.featureLayers = featureLayers
-                    
-                    viewpoint = Viewpoint(latitude: 39.7294, longitude: -104.8319, scale: 3e5)
                 } catch {
                     // Updates the error and shows an alert if any failure occurs.
                     self.error = error
