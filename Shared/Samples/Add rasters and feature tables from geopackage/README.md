@@ -10,7 +10,7 @@ The OGC GeoPackage specification defines an open standard for sharing raster and
 
 ## How to use the sample
 
-When the sample loads, the feature tables and rasters from the GeoPackage will be shown on the map.
+When the sample loads, the feature tables and rasters from the GeoPackage will be shown on the map. Use the toggles to show and hide each layer.
 
 ## How it works
 
@@ -19,6 +19,7 @@ When the sample loads, the feature tables and rasters from the GeoPackage will b
     * For each raster, create a raster layer then add it to the map.
 3. Iterate through available feature tables, exposed by `GeoPackageFeatureTables`.
     * For each feature table, create a feature layer then add it to the map.
+4. Set `isVisible` on each layer to toggle its visibility.
 
 ## Relevant API
 
@@ -28,13 +29,15 @@ When the sample loads, the feature tables and rasters from the GeoPackage will b
 * GeoPackageRaster
 * RasterLayer
 
-## Offline data
+## About the data
 
-This sample features a [Aurora Colorado GeoPackage](https://www.arcgis.com/home/item.html?id=68ec42517cdd439e81b036210483e8e7) that holds datasets that cover Aurora, Colorado. It has various data including Public art (points), Bike trails (lines), Subdivisions (polygons), Airport noise (raster), and liquor license density (raster).
+This sample features a [Hawaii Island Lava Flow Risk GeoPackage](https://www.arcgis.com/home/item.html?id=e3a87081b0fd450092f5026a70e4a198) that holds datasets that cover Hawaii Island. It has various data including Volcanoes (points), Emergency Shelters (points), Highways (lines), Lava Flow Hazard Zones (polygons), Elevation (raster), and Colored Elevation (raster). Knowing where lava flow hazard is greatest and how many people live in these areas can help emergency responders and governments understand where to set up evacuation shelters, send resources, and more.
 
 ## Additional information
 
 GeoPackage uses a single SQLite file (.gpkg) that conforms to the OGC GeoPackage Standard. You can create a GeoPackage file (.gpkg) from your own data using the create a SQLite Database tool in ArcGIS Pro.
+
+GeoPackage doesn't come with symbology or style. The end user may apply custom style.
 
 ## Tags
 
