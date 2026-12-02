@@ -49,14 +49,20 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                             List {
                                 Section("Raster Layers") {
                                     ForEach(rasterLayers.indices, id: \.self) { index in
-                                        LayerVisibilityToggle("Raster \(index + 1)", layer: rasterLayers[index])
+                                        LayerVisibilityToggle(
+                                            "Raster \(index + 1)",
+                                            layer: rasterLayers[index]
+                                        )
                                     }
                                 }
                                 
                                 Section("Feature Layers") {
                                     ForEach(featureLayers.indices, id: \.self) { index in
                                         let layer = featureLayers[index]
-                                        LayerVisibilityToggle(layer.featureTable?.displayName ?? layer.name, layer: layer)
+                                        LayerVisibilityToggle(
+                                            layer.featureTable?.displayName ?? layer.name,
+                                            layer: layer
+                                        )
                                     }
                                 }
                             }
