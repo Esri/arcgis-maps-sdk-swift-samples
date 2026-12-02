@@ -57,8 +57,7 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                                 }
                                 
                                 Section("Feature Layers") {
-                                    ForEach(featureLayers.indices, id: \.self) { index in
-                                        let layer = featureLayers[index]
+                                    ForEach(featureLayers, id: \.id) { layer in
                                         LayerVisibilityToggle(
                                             layer.featureTable?.displayName ?? layer.name,
                                             layer: layer
