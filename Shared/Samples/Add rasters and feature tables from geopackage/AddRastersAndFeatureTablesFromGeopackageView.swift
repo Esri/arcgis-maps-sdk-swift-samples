@@ -32,8 +32,6 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
     @State private var rasterLayers: [RasterLayer] = []
     /// The layers created from the geopackage's feature tables.
     @State private var featureLayers: [FeatureLayer] = []
-    /// A Boolean value indicating whether the geopackage has been loaded.
-    @State private var isLoaded = false
     /// A Boolean value indicating whether the layers popover is being shown.
     @State private var isShowingLayersPopover = false
     
@@ -45,7 +43,7 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                     Button("Layers") {
                         isShowingLayersPopover = true
                     }
-                    .disabled(!isLoaded || (rasterLayers.isEmpty && featureLayers.isEmpty))
+                    .disabled(rasterLayers.isEmpty && featureLayers.isEmpty)
                     .popover(isPresented: $isShowingLayersPopover) {
                         NavigationStack {
                             List {
@@ -78,13 +76,12 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                 }
             }
             .task {
-                guard !isLoaded else { return }
+                guard rasterLayers.isEmpty, featureLayers.isEmpty else { return }
                 do {
                     guard let geoPackage = GeoPackage(name: "Hawaii_Island_Lava_Flow_Risk", bundle: .main) else {
                         return
                     }
                     try await geoPackage.load()
-                    isLoaded = true
                     
                     // Creates raster layers for each raster in the geopackage.
                     let rasterLayers = geoPackage.rasters.enumerated().map { index, raster in
