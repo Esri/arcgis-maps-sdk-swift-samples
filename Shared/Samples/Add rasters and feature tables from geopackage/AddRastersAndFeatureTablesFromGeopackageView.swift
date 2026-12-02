@@ -137,9 +137,6 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
             Toggle(title, isOn: $isVisible)
                 .onChange(of: isVisible) {
                     layer.isVisible = isVisible
-                    if let rasterLayer = layer as? RasterLayer {
-                        print((rasterLayer.raster as! GeoPackageRaster).description)
-                    }
                 }
         }
     }
