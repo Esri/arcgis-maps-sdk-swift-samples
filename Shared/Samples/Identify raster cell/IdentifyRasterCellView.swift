@@ -60,6 +60,18 @@ private extension IdentifyRasterCellView {
         private(set) lazy var map: Map = {
             let map = Map(basemapStyle: .arcGISOceans)
             map.initialViewpoint = Viewpoint(latitude: -34.1, longitude: 18.6, scale: 1_155e3)
+            let darkGreen = UIColor(
+                red: 0 / 255,
+                green: 50 / 255,
+                blue: 32 / 255,
+                alpha: 1
+            )
+            rasterLayer.renderer = StretchRenderer(
+                parameters: PercentClipStretchParameters(min: 2, max: 2),
+                gammas: [],
+                estimatesStatistics: false,
+                colorRamp: ColorRamp(colors: [.red, .yellow, darkGreen], size: 256)
+            )
             map.addOperationalLayer(rasterLayer)
             return map
         }()
