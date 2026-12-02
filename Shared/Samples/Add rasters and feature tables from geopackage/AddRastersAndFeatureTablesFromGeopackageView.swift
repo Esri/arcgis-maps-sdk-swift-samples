@@ -16,9 +16,9 @@ import ArcGIS
 import SwiftUI
 
 struct AddRastersAndFeatureTablesFromGeopackageView: View {
-    /// A map with a light gray basemap and a raster layer.
+    /// A map with a topographic basemap and a raster layer.
     @State private var map: Map = {
-        let map = Map(basemapStyle: .arcGISLightGrayBase)
+        let map = Map(basemapStyle: .arcGISTopographicBase)
         map.initialViewpoint = Viewpoint(
             latitude: 19.69,
             longitude: -155.45,
@@ -81,11 +81,12 @@ struct AddRastersAndFeatureTablesFromGeopackageView: View {
                 }
             }
             .task {
-                guard rasterLayers.isEmpty, featureLayers.isEmpty else { return }
+                guard rasterLayers.isEmpty,
+                      featureLayers.isEmpty,
+                      let geoPackage = GeoPackage(name: "Hawaii_Island_Lava_Flow_Risk", bundle: .main) else {
+                    return
+                }
                 do {
-                    guard let geoPackage = GeoPackage(name: "Hawaii_Island_Lava_Flow_Risk", bundle: .main) else {
-                        return
-                    }
                     try await geoPackage.load()
                     
                     // Creates raster layers for each raster in the geopackage.
