@@ -16,7 +16,7 @@ import ArcGIS
 import SwiftUI
 
 struct AddRastersAndFeatureTablesFromGeopackageView: View {
-    /// A map with a topographic basemap and a layers from a GeoPackage.
+    /// A map with a topographic basemap and a raster layer.
     @State private var map: Map = {
         let map = Map(basemapStyle: .arcGISTopographicBase)
         map.initialViewpoint = Viewpoint(
