@@ -30,7 +30,7 @@ Tap an area of the raster to identify it and see the raw raster cell information
 
 ## About the data
 
-The data shown is an NDVI classification derived from MODIS imagery between 27 Apr 2020 and 4 May 2020. It comes from the [NASA Worldview application](https://worldview.earthdata.nasa.gov/). In a normalized difference vegetation index, or [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index), values range between -1 and +1 with the positive end of the spectrum showing green vegetation.
+The data shown is an [NDVI classification derived from MODIS imagery](https://www.arcgis.com/home/item.html?id=b5f977c78ec74b3a8857ca86d1d9b318) between 27 Apr 2020 and 4 May 2020. It comes from the [NASA Worldview application](https://worldview.earthdata.nasa.gov/). In a normalized difference vegetation index, or [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index), values range between -1 and +1 with the positive end of the spectrum showing green vegetation.
 
 ## Tags
 

@@ -60,6 +60,12 @@ private extension IdentifyRasterCellView {
         private(set) lazy var map: Map = {
             let map = Map(basemapStyle: .arcGISOceans)
             map.initialViewpoint = Viewpoint(latitude: -34.1, longitude: 18.6, scale: 1_155e3)
+            rasterLayer.renderer = StretchRenderer(
+                parameters: PercentClipStretchParameters(min: 2, max: 2),
+                gammas: [],
+                estimatesStatistics: false,
+                colorRamp: .ndvi
+            )
             map.addOperationalLayer(rasterLayer)
             return map
         }()
@@ -194,5 +200,33 @@ private extension URL {
     /// A URL to the local NDVI classification raster file.
     static var ndviRaster: Self {
         Bundle.main.url(forResource: "SA_EVI_8Day_03May20", withExtension: "tif", subdirectory: "SA_EVI_8Day_03May20")!
+    }
+}
+
+private extension ColorRamp {
+    /// A color ramp that represents the NDVI palette in order from low (red) to
+    /// high (green) values.
+    static var ndvi: ColorRamp {
+        let rgbStops = [
+            (215, 48, 39),
+            (244, 109, 67),
+            (253, 174, 97),
+            (254, 224, 139),
+            (255, 255, 191),
+            (217, 239, 139),
+            (166, 217, 106),
+            (102, 189, 99),
+            (26, 152, 80),
+            (0, 104, 55)
+        ]
+        let colors = rgbStops.map {
+            UIColor(
+                red: CGFloat($0.0) / 255,
+                green: CGFloat($0.1) / 255,
+                blue: CGFloat($0.2) / 255,
+                alpha: 1
+            )
+        }
+        return ColorRamp(colors: colors, size: 256)
     }
 }
