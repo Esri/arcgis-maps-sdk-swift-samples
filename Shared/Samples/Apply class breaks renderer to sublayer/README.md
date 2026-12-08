@@ -23,7 +23,7 @@ Wait for the map image layer to load. Tap the 'Change Sublayer Renderer' button 
 ## Relevant API
 
 * [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
-* [ArcGISMapImageSubLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagesublayer)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagesublayer)
 * [ClassBreak](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/classbreak)
 * [ClassBreaksRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/classbreaksrenderer)
 

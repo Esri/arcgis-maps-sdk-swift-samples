@@ -43,7 +43,6 @@ Example barrier conditions for the default dataset:
 * [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
 * [UtilityNetworkAttribute](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattribute)
 * [UtilityNetworkAttributeComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattributecomparison)
-* [UtilityNetworkAttributeComparison.Operator](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattributecomparison/operator-swift.enum)
 * [UtilityNetworkDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkdefinition)
 * [UtilityTerminal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityterminal)
 * [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
