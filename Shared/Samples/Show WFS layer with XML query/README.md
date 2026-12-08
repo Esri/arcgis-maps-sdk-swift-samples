@@ -23,7 +23,7 @@ Run the sample and view the data loaded from the WFS feature table.
 * [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
 * [WFSFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable)
 * [WFSFeatureTable.axisOrder](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable/axisorder)
-* WFSFeatureTable.populateFromService
+* [WFSFeatureTable.populateFromService(using:clearCache:outFields:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable/populatefromservice(using:clearcache:outfields:))
 
 ## About the data
 

@@ -20,8 +20,8 @@ Use the picker to browse different floor levels in the facility. Only the select
 
 ## Relevant API
 
-* [ArcGIS.FloorManager](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/floormanager)
-* ArcGISToolkit.FloorFilter
+* [FloorManager](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/floormanager)
+* [FloorFilter](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/floorfilter)
 
 ## About the data
 

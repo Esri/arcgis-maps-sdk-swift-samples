@@ -28,13 +28,13 @@ Counting features in the current extent:
 
 ## Relevant API
 
-* FeatureTable.QueryExtent
-* FeatureTable.QueryFeatureCount
+* [FeatureTable.queryExtent(using:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featuretable/queryextent(using:))
+* [FeatureTable.queryFeatureCount(using:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featuretable/queryfeaturecount(using:))
 * [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 * [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
-* [QueryParameters.Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/geometry)
-* [QueryParameters.SpatialRelationship](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/spatialrelationship)
-* [QueryParameters.WhereClause](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/whereclause)
+* [QueryParameters.geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/geometry)
+* [QueryParameters.spatialRelationship](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/spatialrelationship)
+* [QueryParameters.whereClause](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/whereclause)
 
 ## About the data
 

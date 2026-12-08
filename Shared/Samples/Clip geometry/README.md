@@ -24,7 +24,7 @@ Tap the button to clip the blue graphic with the dotted red envelopes.
 * [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
 * [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
-* static GeometryEngine.clip(_:to:)
+* [static GeometryEngine.clip(_:to:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/clip(_:to:))
 
 ## Additional information
 

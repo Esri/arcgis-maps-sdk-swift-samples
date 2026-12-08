@@ -35,7 +35,7 @@ Pan and zoom on the map to view graphics for points, lines, and polygons (includ
 * [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
 * [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
 * [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
-* static GeometryEngine.geodesicEllipse(parameters:)
+* [static GeometryEngine.geodesicEllipse(parameters:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/geodesicellipse(parameters:))
 
 ## Additional information
 

@@ -27,8 +27,8 @@ When the map loads, zoom to the extent you want to take offline. The red border 
 * [GenerateOfflineMapParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapparameters)
 * [GenerateOfflineMapResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapresult)
 * [OfflineMapTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask)
-* OfflineMapTask.makeDefaultGenerateOfflineMapParameters(areaOfInterest:)
-* OfflineMapTask.makeGenerateOfflineMapJob(parameters:downloadDirectory:)
+* [OfflineMapTask.makeDefaultGenerateOfflineMapParameters(areaOfInterest:minScale:maxScale:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask/makedefaultgenerateofflinemapparameters(areaofinterest:minscale:maxscale:))
+* [OfflineMapTask.makeGenerateOfflineMapJob(parameters:downloadDirectory:overrides:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask/makegenerateofflinemapjob(parameters:downloaddirectory:overrides:))
 * [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## About the data

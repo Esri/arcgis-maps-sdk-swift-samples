@@ -20,7 +20,7 @@ Pan and zoom to find an interesting location, then use the button to take a scre
 ## Relevant API
 
 * [DrawStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/drawstatus)
-* GeoViewProxy.exportImage()
+* [GeoViewProxy.exportImage()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoviewproxy/exportimage())
 
 ## Tags
 

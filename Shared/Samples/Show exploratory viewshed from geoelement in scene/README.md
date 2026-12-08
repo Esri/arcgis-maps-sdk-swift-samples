@@ -30,7 +30,7 @@ Tap to set a destination for the vehicle (a `GeoElement`). The vehicle will 'dri
 * [GeodeticDistanceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodeticdistanceresult)
 * [ModelSceneSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/modelscenesymbol)
 * [OrbitGeoElementCameraController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/orbitgeoelementcameracontroller)
-* static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)
+* [static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/geodeticdistance(from:to:distanceunit:azimuthunit:curvetype:))
 
 ## About the data
 

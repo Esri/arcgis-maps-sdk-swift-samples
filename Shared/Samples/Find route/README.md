@@ -31,8 +31,8 @@ For simplicity, the sample comes loaded with a start and end stop. You can click
 * [RouteParameters.setStops(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/setstops(_:))
 * [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
 * [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
-* RouteTask.createDefaultParameters()
-* RouteTask.solveRoute(routeParameters:)
+* [RouteTask.makeDefaultParameters()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask/makedefaultparameters())
+* [RouteTask.solveRoute(routeParameters:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask/solveroute(using:))
 * [Stop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stop)
 
 ## Tags
