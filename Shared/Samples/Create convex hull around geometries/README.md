@@ -21,8 +21,8 @@ Tap on the "Create" button to create convex hull(s) from the polygon graphics. I
 
 ## Relevant API
 
-* GeometryEngine
-* GraphicsOverlay
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 
 ## Tags
 

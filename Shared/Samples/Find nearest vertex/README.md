@@ -25,8 +25,8 @@ Tap anywhere on the map. An orange cross will show at that location. A blue circ
 * class GeometryEngine.nearestCoordinate(in:to:)
 * class GeometryEngine.nearestVertex(in:to:)
 * class GeometryEngine.normalizeCentralMeridian(of:)
-* Geometry
-* ProximityResult
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [ProximityResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/proximityresult)
 
 ## Additional information
 

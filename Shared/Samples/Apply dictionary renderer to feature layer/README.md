@@ -24,8 +24,8 @@ Pan and zoom around the map. Observe the displayed military symbology on the map
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
+* [DictionaryRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionaryrenderer)
+* [DictionarySymbolStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionarysymbolstyle)
 
 ## Offline data
 

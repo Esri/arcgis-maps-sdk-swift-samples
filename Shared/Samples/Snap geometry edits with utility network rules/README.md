@@ -30,19 +30,19 @@ To discard changes and stop the geometry editor, press the Cancel (X) button. To
 
 ## Relevant API
 
-* FeatureLayer
-* Geometry
-* GeometryEditor
-* GeometryEditorStyle
-* GraphicsOverlay
-* MapView
-* SnapRuleBehavior
-* SnapRules
-* SnapSettings
-* SnapSource
-* SnapSourceEnablingBehavior
-* SnapSourceSettings
-* UtilityNetwork
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
+* [GeometryEditorStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorstyle)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [SnapRuleBehavior](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snaprulebehavior)
+* [SnapRules](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snaprules)
+* [SnapSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsettings)
+* [SnapSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsource)
+* [SnapSourceEnablingBehavior](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsourceenablingbehavior)
+* [SnapSourceSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsourcesettings)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
 
 ## About the data
 

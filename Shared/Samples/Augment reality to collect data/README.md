@@ -26,10 +26,10 @@ When you tap, an orange diamond will appear at the tapped location. You can move
 
 ## Relevant API
 
-* GraphicsOverlay
-* SceneView
-* Surface
-* WorldScaleSceneView
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
+* [WorldScaleSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/worldscalesceneview)
 
 ## About the data
 

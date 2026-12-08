@@ -28,10 +28,10 @@ The sample provides an option to select a spatial operation. When an operation i
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
-* Graphic
-* GraphicsOverlay
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 * static GeometryEngine.difference(_:_:)
 * static GeometryEngine.intersection(_:_:)
 * static GeometryEngine.symmetricDifference(_:_:)

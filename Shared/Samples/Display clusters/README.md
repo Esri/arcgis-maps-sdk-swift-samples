@@ -25,11 +25,11 @@ Pan and zoom the map to view how clustering is dynamically updated. Toggle clust
 
 ## Relevant API
 
-* AggregateGeoElement
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
+* [AggregateGeoElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/aggregategeoelement)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureReduction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurereduction)
+* [GeoElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoelement)
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
 
 ## About the data
 

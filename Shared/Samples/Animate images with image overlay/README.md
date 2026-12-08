@@ -21,9 +21,9 @@ The sample loads a map of the Southwestern United States. Tap the "Start" or "St
 
 ## Relevant API
 
-* ImageFrame
-* ImageOverlay
-* SceneView
+* [ImageFrame](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/imageframe)
+* [ImageOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/imageoverlay)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## About the data
 

@@ -27,10 +27,10 @@ Note: There are several types of KML features. This sample only identifies featu
 
 ## Relevant API
 
-* GeoViewProxy
-* IdentifyLayerResult
-* KMLLayer
-* KMLPlacemark
+* [GeoViewProxy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoviewproxy)
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
+* [KMLLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmllayer)
+* [KMLPlacemark](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlplacemark)
 
 ## About the data
 

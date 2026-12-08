@@ -22,10 +22,10 @@ When the scene loads, note the different types of 3D symbols that you can create
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* Scene
-* SimpleMarkerSceneSymbol
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SimpleMarkerSceneSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkerscenesymbol)
 
 ## About the data
 

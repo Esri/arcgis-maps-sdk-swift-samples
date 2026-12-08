@@ -28,10 +28,10 @@ To explore layers from a WMTS service:
 
 ## Relevant API
 
-* WMTSLayer
-* WMTSLayerInfo
-* WMTSService
-* WMTSServiceInfo
+* [WMTSLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmtslayer)
+* [WMTSLayerInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmtslayerinfo)
+* [WMTSService](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmtsservice)
+* [WMTSServiceInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmtsserviceinfo)
 
 ## About the data
 

@@ -24,10 +24,10 @@ Choose and adjust the altitude, azimuth, slope type and color ramp type settings
 
 ## Relevant API
 
-* BlendRenderer
-* ColorRamp
-* Raster
-* RasterLayer
+* [BlendRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/blendrenderer)
+* [ColorRamp](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colorramp)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## Offline data
 

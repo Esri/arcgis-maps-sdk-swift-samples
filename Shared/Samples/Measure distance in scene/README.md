@@ -21,8 +21,8 @@ Choose a unit system for the measurement in the segmented control. Tap any locat
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryLocationDistanceMeasurement
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [ExploratoryLocationDistanceMeasurement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorylocationdistancemeasurement)
 
 ## Additional information
 

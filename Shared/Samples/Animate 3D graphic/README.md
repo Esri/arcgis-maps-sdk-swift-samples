@@ -30,18 +30,18 @@ Tap the buttons on the bottom toolbar to adjust the settings for the animation:
 
 ## Relevant API
 
-* Camera
-* GlobeCameraController
-* Graphic
-* GraphicsOverlay
-* LayerSceneProperties
-* ModelSceneSymbol
-* OrbitGeoElementCameraController
-* Renderer
-* RendererSceneProperties
-* Scene
-* SceneView
-* SurfacePlacement
+* [Camera](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/camera)
+* [GlobeCameraController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/globecameracontroller)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [LayerSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layersceneproperties)
+* [ModelSceneSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/modelscenesymbol)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/orbitgeoelementcameracontroller)
+* [Renderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderer)
+* [RendererSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [SurfacePlacement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surfaceplacement)
 
 ## Offline data
 

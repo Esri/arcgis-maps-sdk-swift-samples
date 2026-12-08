@@ -24,10 +24,10 @@ Upon running, the sample will calculate and display the service area of each fac
 
 ## Relevant API
 
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [ServiceAreaParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareaparameters)
+* [ServiceAreaPolygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareapolygon)
+* [ServiceAreaResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicearearesult)
+* [ServiceAreaTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareatask)
 
 ## About the data
 

@@ -23,8 +23,8 @@ This sample takes a Mobile Scene Package that was created in ArcGIS Pro, and dis
 
 ## Relevant API
 
-* MobileScenePackage
-* SceneView
+* [MobileScenePackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mobilescenepackage)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## Offline data
 

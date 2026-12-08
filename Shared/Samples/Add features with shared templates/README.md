@@ -25,14 +25,14 @@ Open "Shared Templates" and select a template. When using a pointer, hover over 
 
 ## Relevant API
 
-* GeometryConstructionTool
-* GeometryEditor
-* ServiceGeodatabase
-* SharedTemplate
-* SharedTemplateFeatureCreationSet
-* SharedTemplateQueryParameters
-* SharedTemplateSource
-* VertexTool
+* [GeometryConstructionTool](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryconstructiontool)
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [SharedTemplate](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sharedtemplate)
+* [SharedTemplateFeatureCreationSet](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sharedtemplatefeaturecreationset)
+* [SharedTemplateQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sharedtemplatequeryparameters)
+* [SharedTemplateSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sharedtemplatesource)
+* [VertexTool](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/vertextool)
 
 ## About the data
 

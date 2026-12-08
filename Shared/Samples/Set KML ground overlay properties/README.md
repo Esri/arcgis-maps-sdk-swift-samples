@@ -25,10 +25,10 @@ Use the slider to adjust the opacity of the ground overlay.
 
 ## Relevant API
 
-* KMLDataset
-* KMLGroundOverlay
-* KMLIcon
-* KMLLayer
+* [KMLDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset)
+* [KMLGroundOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlgroundoverlay)
+* [KMLIcon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlicon)
+* [KMLLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmllayer)
 
 ## About the data
 

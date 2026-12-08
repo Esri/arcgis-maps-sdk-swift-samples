@@ -22,8 +22,8 @@ The application loads with a map whose maximum extent has been set to the border
 
 ## Relevant API
 
-* Envelope
-* Map
+* [Envelope](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/envelope)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 
 ## Tags
 

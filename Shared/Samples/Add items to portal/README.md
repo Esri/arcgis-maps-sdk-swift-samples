@@ -22,10 +22,10 @@ Sign into your ArcGIS Online account. After signed in, press the Add Item button
 
 ## Relevant API
 
-* ArcGISEnvironment
-* OAuthUserConfiguration
-* Portal
-* PortalItem
+* [ArcGISEnvironment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisenvironment)
+* [OAuthUserConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/oauthuserconfiguration)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## Tags
 

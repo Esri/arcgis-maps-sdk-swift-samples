@@ -29,13 +29,13 @@ Tap a feature on the map to open a sheet displaying the feature form. Select for
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureForm
-* FeatureLayer
-* FieldFormElement
-* GroupFormElement
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [ArcGISFeature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeature)
+* [FeatureForm](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featureform)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FieldFormElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fieldformelement)
+* [GroupFormElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/groupformelement)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
 
 ## About the data
 

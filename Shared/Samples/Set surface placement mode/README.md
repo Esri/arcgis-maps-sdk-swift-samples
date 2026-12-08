@@ -26,12 +26,12 @@ The sample loads a scene showing four points that use the individual surface pla
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* LayerSceneProperties
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [LayerSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layersceneproperties)
 * static GeometryEngine.makeGeometry(from:z:)
-* Surface
-* SurfacePlacement
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
+* [SurfacePlacement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surfaceplacement)
 
 ## About the data
 

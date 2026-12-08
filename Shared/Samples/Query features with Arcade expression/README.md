@@ -37,12 +37,12 @@ Tap on any neighborhood to see the number of crimes in the last 60 days in a cal
 
 ## Relevant API
 
-* ArcadeEvaluationResult
-* ArcadeEvaluator
-* ArcadeExpression
-* ArcadeProfile
-* Portal
-* PortalItem
+* [ArcadeEvaluationResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadeevaluationresult)
+* [ArcadeEvaluator](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadeevaluator)
+* [ArcadeExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadeexpression)
+* [ArcadeProfile](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadeprofile)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## About the data
 

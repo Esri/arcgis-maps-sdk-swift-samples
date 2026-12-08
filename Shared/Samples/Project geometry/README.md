@@ -18,9 +18,9 @@ Tap anywhere on the map. A callout will display the tapped location's coordinate
 
 ## Relevant API
 
-* GeometryEngine
-* Point
-* SpatialReference
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
+* [SpatialReference](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/spatialreference)
 * static GeometryEngine.project(_:into:)
 
 ## Additional information

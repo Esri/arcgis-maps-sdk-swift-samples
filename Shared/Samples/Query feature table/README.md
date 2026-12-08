@@ -22,10 +22,10 @@ Input the name of a U.S. state into the text field. A query is performed and the
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureQueryResult
-* QueryParameters
-* ServiceFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurequeryresult)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 
 ## About the data
 

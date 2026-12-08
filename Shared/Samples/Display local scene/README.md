@@ -27,10 +27,10 @@ This sample displays a local scene clipped to an extent. Pan and zoom to explore
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
-* LocalSceneView
-* Scene
+* [ArcGISSceneLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisscenelayer)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgistiledelevationsource)
+* [LocalSceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/localsceneview)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
 
 ## About the data
 

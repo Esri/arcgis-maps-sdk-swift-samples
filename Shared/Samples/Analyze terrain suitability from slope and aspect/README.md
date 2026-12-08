@@ -26,13 +26,13 @@ When the sample opens, the map shows the results of a preconfigured terrain suit
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* DiscreteFieldFunction
-* FieldAnalysis
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [BooleanFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/booleanfieldfunction)
+* [ColormapRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colormaprenderer)
+* [ContinuousField](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfield)
+* [ContinuousFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfieldfunction)
+* [DiscreteFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/discretefieldfunction)
+* [FieldAnalysis](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fieldanalysis)
 
 ## About the data
 

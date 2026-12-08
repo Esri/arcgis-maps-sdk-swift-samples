@@ -20,8 +20,8 @@ Upon launch, a raster will be loaded from a file and displayed in the map view. 
 
 ## Relevant API
 
-* Raster
-* RasterLayer
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## About the data
 

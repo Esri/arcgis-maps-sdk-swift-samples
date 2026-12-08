@@ -23,8 +23,8 @@ Tap or click "Layers" to show a list of the map's feature layers. Tap or click a
 
 ## Relevant API
 
-* FeatureLayer
-* Map
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 
 ## Additional information
 

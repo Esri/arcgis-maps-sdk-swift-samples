@@ -35,12 +35,12 @@ Tap the Zoom button to set the viewpoint to the various pyramid levels, or the r
 
 ## Relevant API
 
-* BuildRasterPyramidsOperation
-* BuildRasterPyramidsParameters
-* Raster
-* RasterLayer
-* RasterPyramidInfo
-* RasterPyramids
+* [BuildRasterPyramidsOperation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildrasterpyramidsoperation)
+* [BuildRasterPyramidsParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildrasterpyramidsparameters)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
+* [RasterPyramidInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterpyramidinfo)
+* [RasterPyramids](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterpyramids)
 
 ## About the data
 

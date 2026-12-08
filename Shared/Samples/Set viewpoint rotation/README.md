@@ -21,7 +21,7 @@ Use the slider or pinch to rotate the map. If the map is not pointed north, the 
 
 ## Relevant API
 
-* ArcGIS.MapView
+* [ArcGIS.MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 * ArcGISToolkit.Compass
 
 ## Tags

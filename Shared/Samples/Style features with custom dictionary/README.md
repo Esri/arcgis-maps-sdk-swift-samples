@@ -24,10 +24,10 @@ Toggle between the dictionary symbols from the web style and style file. Pan and
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* Portal
-* PortalItem
+* [DictionaryRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionaryrenderer)
+* [DictionarySymbolStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionarysymbolstyle)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## About the data
 

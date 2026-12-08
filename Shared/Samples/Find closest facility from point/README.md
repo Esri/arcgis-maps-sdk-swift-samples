@@ -25,14 +25,14 @@ Tap the "Solve Routes" button to solve and display the route from each incident 
 
 ## Relevant API
 
-* ClosestFacilityParameters
-* ClosestFacilityResult
-* ClosestFacilityRoute
-* ClosestFacilityTask
-* Facility
-* Graphic
-* GraphicsOverlay
-* Incident
+* [ClosestFacilityParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/closestfacilityparameters)
+* [ClosestFacilityResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/closestfacilityresult)
+* [ClosestFacilityRoute](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/closestfacilityroute)
+* [ClosestFacilityTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/closestfacilitytask)
+* [Facility](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/facility)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [Incident](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/incident)
 
 ## Tags
 

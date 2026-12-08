@@ -21,9 +21,9 @@ Pan and zoom to explore the effect of the colormap applied to the raster.
 
 ## Relevant API
 
-* ColormapRenderer
-* Raster
-* RasterLayer
+* [ColormapRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colormaprenderer)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## Offline data
 

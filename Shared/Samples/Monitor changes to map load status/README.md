@@ -22,9 +22,9 @@ The `LoadStatus` is `loaded` when any of the following criteria are met:
 
 ## Relevant API
 
-* LoadStatus
-* Map
-* MapView
+* [LoadStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/loadstatus)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Tags
 

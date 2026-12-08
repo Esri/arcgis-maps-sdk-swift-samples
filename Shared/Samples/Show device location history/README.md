@@ -23,17 +23,17 @@ Tap "Start Tracking" to start tracking your location, which will appear as point
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* LocationDataSource
-* LocationDisplay
-* Map
-* MapView
-* PolylineBuilder
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
-* SimulatedLocationDataSource
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [LocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdatasource)
+* [LocationDisplay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [PolylineBuilder](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polylinebuilder)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simulatedlocationdatasource)
 
 ## About the data
 

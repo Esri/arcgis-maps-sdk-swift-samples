@@ -26,14 +26,14 @@ Tap the "Query Flights" button and select a query to perform from the menu. Once
 
 ## Relevant API
 
-* DynamicEntity
-* DynamicEntityChangedInfo
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* DynamicEntityObservation
-* DynamicEntityObservationInfo
-* DynamicEntityQueryParameters
-* DynamicEntityQueryResult
+* [DynamicEntity](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentity)
+* [DynamicEntityChangedInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitychangedinfo)
+* [DynamicEntityDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitydatasource)
+* [DynamicEntityLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitylayer)
+* [DynamicEntityObservation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentityobservation)
+* [DynamicEntityObservationInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentityobservationinfo)
+* [DynamicEntityQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentityqueryparameters)
+* [DynamicEntityQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentityqueryresult)
 
 ## About the data
 

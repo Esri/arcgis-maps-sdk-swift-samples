@@ -19,9 +19,9 @@ When the sample opens, it will automatically display the map with the OpenStreet
 
 ## Relevant API
 
-* Basemap.Style
-* Map
-* MapView
+* [Basemap.Style](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap/style)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Additional information
 

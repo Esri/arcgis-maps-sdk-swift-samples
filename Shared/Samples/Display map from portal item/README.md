@@ -21,10 +21,10 @@ Tap the button to see a list of other web maps. Upon selection, the web map disp
 
 ## Relevant API
 
-* Map
-* MapView
-* Portal
-* PortalItem
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## About the data
 

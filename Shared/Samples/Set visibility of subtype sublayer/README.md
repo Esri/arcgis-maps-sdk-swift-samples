@@ -25,11 +25,11 @@ The sample loads with the sublayer visible on the map. Toggle its visibility by 
 
 ## Relevant API
 
-* LabelDefinition
-* ServiceFeatureTable
-* SimpleLabelExpression
-* SubtypeFeatureLayer
-* SubtypeSublayer
+* [LabelDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/labeldefinition)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [SimpleLabelExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelabelexpression)
+* [SubtypeFeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/subtypefeaturelayer)
+* [SubtypeSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/subtypesublayer)
 
 ## About the data
 

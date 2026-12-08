@@ -25,10 +25,10 @@ When the rasters are loaded, choose from a list of preset mosaic rules to apply 
 
 ## Relevant API
 
-* ImageServiceRaster
+* [ImageServiceRaster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/imageserviceraster)
 * MosaicMethod
 * MosaicOperation
-* MosaicRule
+* [MosaicRule](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mosaicrule)
 
 ## About the data
 

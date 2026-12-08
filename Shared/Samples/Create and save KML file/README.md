@@ -28,15 +28,15 @@ Tap on the sketch button in the toolbar to add a new KML. Select a type of featu
 
 ## Relevant API
 
-* GeometryEditor
-* GeometryEngine
-* KMLDataset
-* KMLDocument
-* KMLGeometry
-* KMLLayer
-* KMLNode
-* KMLPlacemark
-* KMLStyle
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [KMLDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset)
+* [KMLDocument](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldocument)
+* [KMLGeometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlgeometry)
+* [KMLLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmllayer)
+* [KMLNode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlnode)
+* [KMLPlacemark](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlplacemark)
+* [KMLStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlstyle)
 
 ## Tags
 

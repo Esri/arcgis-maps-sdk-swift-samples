@@ -21,9 +21,9 @@ When the sample loads, you'll see hurricane tracks visualized in red and blue. T
 
 ## Relevant API
 
-* FeatureLayer
-* MapView
-* TimeExtent
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [TimeExtent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/timeextent)
 
 ## About the data
 

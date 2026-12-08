@@ -19,9 +19,9 @@ Tap on the map to add points. Toggle on "Union" toggle if you want the result to
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
-* SpatialReference
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [SpatialReference](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/spatialreference)
 
 ## Additional information
 

@@ -20,7 +20,7 @@ Open the sample and view the map image layer. As you navigate the map, the layer
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
 
 ## Tags
 

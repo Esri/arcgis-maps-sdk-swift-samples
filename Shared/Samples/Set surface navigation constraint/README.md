@@ -20,7 +20,7 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 
 ## Relevant API
 
-* Surface
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
 * Surface.NavigationConstraint
 
 ## About the data

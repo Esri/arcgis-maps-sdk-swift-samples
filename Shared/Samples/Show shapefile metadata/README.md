@@ -21,13 +21,13 @@ Open the sample to automatically view the shapefile’s metadata.
 
 ## Relevant API
 
-* ShapefileFeatureTable
-* ShapefileFeatureTable.info
-* ShapefileInfo
-* ShapefileInfo.credits
-* ShapefileInfo.summary
-* ShapefileInfo.tags
-* ShapefileInfo.thumbnail
+* [ShapefileFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefilefeaturetable)
+* [ShapefileFeatureTable.info](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefilefeaturetable/info)
+* [ShapefileInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefileinfo)
+* [ShapefileInfo.credits](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefileinfo/credits)
+* [ShapefileInfo.summary](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefileinfo/summary)
+* [ShapefileInfo.tags](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefileinfo/tags)
+* [ShapefileInfo.thumbnail](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefileinfo/thumbnail)
 
 ## Offline data
 

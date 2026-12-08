@@ -20,8 +20,8 @@ Tap to identify features. The text overlay will update to show all layers with f
 
 ## Relevant API
 
-* IdentifyLayerResult
-* LayerContent
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
+* [LayerContent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layercontent)
 
 ## Additional information
 

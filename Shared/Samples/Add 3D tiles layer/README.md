@@ -20,8 +20,8 @@ When loaded, the sample will display a scene with an `OGC3DTilesLayer`. Pan arou
 
 ## Relevant API
 
-* OGC3DTilesLayer
-* SceneView
+* [OGC3DTilesLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogc3dtileslayer)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## About the data
 

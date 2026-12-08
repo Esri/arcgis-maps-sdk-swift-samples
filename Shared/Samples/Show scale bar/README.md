@@ -20,10 +20,10 @@ Zoom in or out of the map. The scale bar will automatically display the appropri
 
 ## Relevant API
 
-* Map
-* MapView
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 * Scalebar
-* UnitSystem
+* [UnitSystem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/unitsystem)
 
 ## Additional information
 

@@ -23,11 +23,11 @@ Tap near a road to start adding a stop to the route. Tap again to place it on th
 
 ## Relevant API
 
-* RouteParameters
-* RouteResult
-* RouteTask
-* Stop
-* TravelMode
+* [RouteParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters)
+* [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
+* [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
+* [Stop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stop)
+* [TravelMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/travelmode)
 
 ## Offline data
 

@@ -26,9 +26,9 @@ Open the sample and view the military symbols on the scene.
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* GraphicsOverlay
+* [DictionaryRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionaryrenderer)
+* [DictionarySymbolStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionarysymbolstyle)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 
 ## About the data
 

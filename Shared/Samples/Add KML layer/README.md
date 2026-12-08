@@ -21,8 +21,8 @@ Use the picker to select a source. A KML layer created from that source will the
 
 ## Relevant API
 
-* KMLDataset
-* KMLLayer
+* [KMLDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset)
+* [KMLLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmllayer)
 
 ## Offline data
 

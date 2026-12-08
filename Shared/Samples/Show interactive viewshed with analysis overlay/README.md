@@ -27,14 +27,14 @@ The sample loads with a viewshed analysis initialized from an elevation raster c
 
 ## Relevant API
 
-* AnalysisOverlay
-* Colormap
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* FieldAnalysis
-* ViewshedFunction
-* ViewshedParameters
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [Colormap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colormap)
+* [ColormapRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colormaprenderer)
+* [ContinuousField](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfield)
+* [ContinuousFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfieldfunction)
+* [FieldAnalysis](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fieldanalysis)
+* [ViewshedFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewshedfunction/)
+* [ViewshedParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewshedparameters/)
 
 ## About the data
 

@@ -49,12 +49,12 @@ Use the buttons in the settings view to undo or redo changes made to the geometr
 
 ## Relevant API
 
-* Geometry
-* GeometryEditor
-* Graphic
-* GraphicsOverlay
-* MapView
-* ProgrammaticReticleTool
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [ProgrammaticReticleTool](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/programmaticreticletool)
 
 ## Additional information
 

@@ -24,14 +24,14 @@ Select a combination of fields and statistic types to include in the query. Choo
 
 ## Relevant API
 
-* Field
-* OrderBy
-* QueryParameters
-* ServiceFeatureTable
-* StatisticDefinition
-* StatisticRecord
-* StatisticsQueryParameters
-* StatisticsQueryResult
+* [Field](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/field)
+* [OrderBy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/orderby)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [StatisticDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition)
+* [StatisticRecord](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticrecord)
+* [StatisticsQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryparameters)
+* [StatisticsQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryresult)
 * StatisticType
 
 ## About the data

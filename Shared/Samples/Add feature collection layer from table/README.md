@@ -26,12 +26,12 @@ When launched, this sample displays a `FeatureCollectionLayer` with a `Point`, `
 
 ## Relevant API
 
-* Feature
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* Field
-* SimpleRenderer
+* [Feature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/feature)
+* [FeatureCollection](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollection)
+* [FeatureCollectionLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectionlayer)
+* [FeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectiontable)
+* [Field](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/field)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## Tags
 

@@ -22,13 +22,13 @@ Pan and zoom around the map. Observe the graphics on the map.
 
 ## Relevant API
 
-* Geometry
-* Graphic
-* GraphicsOverlay
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* TextSymbol
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [SimpleFillSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplefillsymbol)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
+* [TextSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/textsymbol)
 
 ## Additional information
 

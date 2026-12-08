@@ -22,11 +22,11 @@ Tap on a building in the scene layer to select it. Deselect buildings by tapping
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* Scene
-* SceneView
-* SceneViewProxy
-* SceneViewReader
+* [ArcGISSceneLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisscenelayer)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [SceneViewProxy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneviewproxy)
+* [SceneViewReader](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneviewreader)
 
 ## About the data
 

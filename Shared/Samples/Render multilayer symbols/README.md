@@ -23,15 +23,15 @@ The sample loads multilayer symbols for points, polylines, and polygons.
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* MultiLayerPointSymbol
-* MultiLayerPolygonSymbol
-* MultiLayerPolylineSymbol
-* PictureMarkerSymbolLayer
-* SolidFillSymbolLayer
-* SolidStrokeSymbolLayer
-* VectorMarkerSymbolLayer
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [MultiLayerPointSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayerpointsymbol)
+* [MultiLayerPolygonSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayerpolygonsymbol)
+* [MultiLayerPolylineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayerpolylinesymbol)
+* [PictureMarkerSymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/picturemarkersymbollayer)
+* [SolidFillSymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/solidfillsymbollayer)
+* [SolidStrokeSymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/solidstrokesymbollayer)
+* [VectorMarkerSymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/vectormarkersymbollayer)
 
 ## About the data
 

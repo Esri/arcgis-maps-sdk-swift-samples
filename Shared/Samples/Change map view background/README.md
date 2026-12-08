@@ -25,9 +25,9 @@ Tap the "Background Grid Settings" button in the toolbar to open the settings vi
 
 ## Relevant API
 
-* BackgroundGrid
-* Map
-* MapView
+* [BackgroundGrid](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/backgroundgrid)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Tags
 

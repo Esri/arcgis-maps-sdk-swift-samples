@@ -21,8 +21,8 @@ Pan and zoom to see names of waters and burns in a small region of Scotland.
 
 ## Relevant API
 
-* AnnotationLayer
-* FeatureLayer
+* [AnnotationLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/annotationlayer)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
 
 ## About the data
 

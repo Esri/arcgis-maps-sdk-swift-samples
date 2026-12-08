@@ -24,9 +24,9 @@ Run the sample, and a subset of records will be displayed on the map.
 
 ## Relevant API
 
-* QueryParameters
-* ServiceFeatureTable.populateFromService(using:clearCache:outFields:)
-* TimeExtent
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [ServiceFeatureTable.populateFromService(using:clearCache:outFields:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable/populatefromservice(using:clearcache:outfields:))
+* [TimeExtent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/timeextent)
 
 ## About the data
 

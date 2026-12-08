@@ -40,10 +40,10 @@ Since the application is not exporting online ArcGIS Online basemaps you will no
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
+* [GenerateOfflineMapJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapjob)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapparameters)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapresult)
+* [OfflineMapTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask)
 
 ## Offline data
 
