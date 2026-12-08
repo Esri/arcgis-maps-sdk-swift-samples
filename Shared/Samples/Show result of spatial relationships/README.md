@@ -25,13 +25,13 @@ Tap on the map to select one of the three graphics. Its geometry will be used to
 * [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
 * [Polygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polygon)
 * [Polyline](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polyline)
-* static GeometryEngine.doesGeometry(_:contain:)
-* static GeometryEngine.isGeometry(_:crossing:)
-* static GeometryEngine.isGeometry(_:disjointWith:)
-* static GeometryEngine.isGeometry(_:intersecting:)
-* static GeometryEngine.isGeometry(_:overlapping:)
-* static GeometryEngine.isGeometry(_:touching:)
-* static GeometryEngine.isGeometry(_:within:)
+* [static GeometryEngine.doesGeometry(_:contain:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/doesgeometry(_:contain:))
+* [static GeometryEngine.isGeometry(_:crossing:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/isgeometry(_:crossing:))
+* [static GeometryEngine.isGeometry(_:disjointWith:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/isgeometry(_:disjointwith:))
+* [static GeometryEngine.isGeometry(_:intersecting:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/isgeometry(_:intersecting:))
+* [static GeometryEngine.isGeometry(_:overlapping:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/isgeometry(_:overlapping:))
+* [static GeometryEngine.isGeometry(_:touching:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/isgeometry(_:touching:))
+* [static GeometryEngine.isGeometry(_:within:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/isgeometry(_:within:))
 
 ## Tags
 

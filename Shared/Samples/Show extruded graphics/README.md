@@ -23,7 +23,7 @@ Run the sample. Note that the graphics are extruded to the level set in their he
 ## Relevant API
 
 * [RendererSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties)
-* RendererSceneProperties.ExtrusionMode
+* [RendererSceneProperties.ExtrusionMode.absoluteHeight](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/extrusionmode-swift.enum/absoluteheight)
 * [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## About the data

@@ -48,7 +48,7 @@ Tap "Start a new trace" to select the type of trace using the confirmation dialo
 * [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
 * [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
 * [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
-* UtilityTraceType
+* [UtilityTraceParameters.TraceType.connected](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/connected)
 * [UtilityTraversability](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraversability)
 
 ## Additional information

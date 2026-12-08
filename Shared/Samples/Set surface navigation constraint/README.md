@@ -21,7 +21,7 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 ## Relevant API
 
 * [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
-* Surface.NavigationConstraint
+* [Surface.NavigationConstraint.stayAbove](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface/navigationconstraint-swift.enum/stayabove/)
 
 ## About the data
 

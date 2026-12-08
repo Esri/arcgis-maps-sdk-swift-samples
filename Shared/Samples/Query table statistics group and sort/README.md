@@ -32,7 +32,7 @@ Select a combination of fields and statistic types to include in the query. Choo
 * [StatisticRecord](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticrecord)
 * [StatisticsQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryparameters)
 * [StatisticsQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryresult)
-* StatisticType
+* [StatisticDefinition.StatisticType.count](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition/statistictype-swift.enum/count/)
 
 ## About the data
 

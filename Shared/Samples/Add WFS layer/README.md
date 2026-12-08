@@ -22,7 +22,7 @@ Pan and zoom to see features within the current map extent.
 ## Relevant API
 
 * [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
-* MapView.onNavigatingChanged(action:)
+* [MapView.onNavigatingChanged(perform:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/onnavigatingchanged(perform:))
 * [WFSFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable)
 * [WFSFeatureTable.populateFromService(using:clearCache:outFields:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable/populatefromservice(using:clearcache:outfields:))
 

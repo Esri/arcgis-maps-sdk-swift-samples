@@ -29,7 +29,7 @@ The sample loads a scene showing four points that use the individual surface pla
 * [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 * [LayerSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layersceneproperties)
-* static GeometryEngine.makeGeometry(from:z:)
+* [static GeometryEngine.makeGeometry(from:z:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/makegeometry(from:z:))
 * [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
 * [SurfacePlacement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surfaceplacement)
 

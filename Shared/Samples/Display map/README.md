@@ -19,7 +19,7 @@ When loaded, the sample will display a map. Pan and zoom to explore the map.
 
 ## Relevant API
 
-* BasemapStyle
+* [Map.init(basemapStyle:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map/init(basemapstyle:))
 * [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 * [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 

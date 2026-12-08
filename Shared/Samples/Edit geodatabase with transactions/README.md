@@ -23,10 +23,10 @@ Tap on the map to add multiple types of features. To apply edits directly, unche
 ## Relevant API
 
 * [Geodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase)
-* Geodatabase.BeginTransaction
-* Geodatabase.CommitTransaction
-* [Geodatabase.IsInTransaction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase/isintransaction)
-* Geodatabase.RollbackTransaction
+* [Geodatabase.beginTransaction()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase/begintransaction())
+* [Geodatabase.commitTransaction()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase/committransaction())
+* [Geodatabase.isInTransaction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase/isintransaction)
+* [Geodatabase.rollbackTransaction()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase/rollbacktransaction())
 
 ## Offline data
 

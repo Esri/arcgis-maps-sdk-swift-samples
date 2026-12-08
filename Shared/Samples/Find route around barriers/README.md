@@ -50,12 +50,12 @@ Select "Stops" and tap on the map to add stops to the route. Select "Barriers" a
 * [Route](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route)
 * [Route.directionManeuvers](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route/directionmaneuvers)
 * [Route.geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route/geometry)
-* RouteParameters.clearPolygonBarriers
+* [RouteParameters.clearPolygonBarriers())](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/clearpolygonbarriers())
 * [RouteParameters.findsBestSequence](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/findsbestsequence)
 * [RouteParameters.preservesFirstStop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/preservesfirststop)
 * [RouteParameters.preservesLastStop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/preserveslaststop)
 * [RouteParameters.returnsDirections](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/returnsdirections)
-* RouteParameters.setPolygonBarriers
+* [RouteParameters.setPolygonBarriers(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/setpolygonbarriers(_:))
 * [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
 * [RouteResult.routes](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult/routes)
 * [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
