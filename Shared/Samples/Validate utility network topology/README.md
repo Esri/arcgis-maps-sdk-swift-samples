@@ -33,15 +33,15 @@ Select a feature to make edits and then tap "Apply" to send edits to the server.
 
 ## Relevant API
 
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkCapabilities
-* UtilityNetworkState
-* UtilityNetworkValidationJob
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
+* [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
+* [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
+* [UtilityNetworkCapabilities](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkcapabilities)
+* [UtilityNetworkState](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkstate)
+* [UtilityNetworkValidationJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkvalidationjob)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
+* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
+* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 
 ## About the data
 

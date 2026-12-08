@@ -19,8 +19,8 @@ Click the 'Simplify' button to simplify the geometry. Click 'Reset' to reset to 
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
 
 ## Additional information
 

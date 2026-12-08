@@ -21,9 +21,9 @@ Select one of the three lighting options to show that lighting effect on the `Sc
 
 ## Relevant API
 
-* Scene
-* SceneView
-* SceneView.SunLighting
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [SceneView.SunLighting](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview/sunlighting)
 
 ## Tags
 

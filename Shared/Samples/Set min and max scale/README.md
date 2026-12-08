@@ -20,10 +20,10 @@ Zoom in and out of the map. The zoom extents of the map are limited between the 
 
 ## Relevant API
 
-* Basemap
-* Map
-* MapView
-* Viewpoint
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [Viewpoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewpoint)
 
 ## Tags
 

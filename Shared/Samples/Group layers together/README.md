@@ -24,9 +24,9 @@ The layers in the map will be displayed in a table of contents. For project area
 
 ## Relevant API
 
-* GroupLayer
+* [GroupLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/grouplayer)
 * GroupLayer.VisibilityMode
-* LayerContent
+* [LayerContent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layercontent)
 
 ## Additional information
 

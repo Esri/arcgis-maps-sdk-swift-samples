@@ -30,11 +30,11 @@ Note: The service limits requests to 2000 features.
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureRequestMode
-* ServiceFeatureTable
-* ServiceFeatureTable.featureRequestMode
-* ServiceFeatureTable.populateFromService(using:clearCache:outFields:)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureRequestMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurerequestmode)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [ServiceFeatureTable.featureRequestMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable/featurerequestmode)
+* [ServiceFeatureTable.populateFromService(using:clearCache:outFields:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable/populatefromservice(using:clearcache:outfields:))
 
 ## About the data
 

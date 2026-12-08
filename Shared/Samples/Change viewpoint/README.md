@@ -23,11 +23,11 @@ The map view has several methods for setting its current viewpoint. Select a vie
 
 ## Relevant API
 
-* Geometry
-* Map
-* MapView
-* Point
-* Viewpoint
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
+* [Viewpoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewpoint)
 
 ## Additional information
 

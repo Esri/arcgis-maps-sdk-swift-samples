@@ -20,9 +20,9 @@ When the map loads, note the specific location and scale of the initial map view
 
 ## Relevant API
 
-* Basemap.Style
-* Map
-* MapView
+* [Basemap.Style](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap/style)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## About the data
 

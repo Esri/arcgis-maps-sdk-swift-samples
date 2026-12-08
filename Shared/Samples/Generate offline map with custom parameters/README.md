@@ -44,15 +44,15 @@ After you have set up the overrides to your liking, tap "Start" to start the dow
 
 ## Relevant API
 
-* ExportTileCacheParameters
-* GenerateGeodatabaseParameters
-* GenerateLayerOption
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameterOverrides
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapParametersKey
-* OfflineMapTask
+* [ExportTileCacheParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exporttilecacheparameters)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generategeodatabaseparameters)
+* [GenerateLayerOption](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generatelayeroption)
+* [GenerateOfflineMapJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapjob)
+* [GenerateOfflineMapParameterOverrides](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapparameteroverrides)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapparameters)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generateofflinemapresult)
+* [OfflineMapParametersKey](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemapparameterskey)
+* [OfflineMapTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask)
 
 ## Additional information
 

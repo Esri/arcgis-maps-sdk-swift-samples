@@ -24,10 +24,10 @@ PKI (Public Key Infrastructure) is a certificate authentication method to secure
 
 ## Relevant API
 
-* ArcGISEnvironment
-* AuthenticationManager
-* Authenticator
-* Portal
+* [ArcGISEnvironment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisenvironment)
+* [AuthenticationManager](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/authenticationmanager)
+* [Authenticator](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/authenticator)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
 
 ## Additional information
 

@@ -32,16 +32,16 @@ When opened, the sample displays an electronic navigational chart. Tap on the ma
 
 ## Relevant API
 
-* ENCCell
-* ENCDataset
-* ENCDisplaySettings
-* ENCEnvironmentSettings
-* ENCExchangeSet
-* ENCLayer
-* ENCMarinerSettings
-* ENCTextGroupVisibilitySettings
-* ENCViewingGroupSettings
-* IdentifyLayerResult
+* [ENCCell](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/enccell)
+* [ENCDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/encdataset)
+* [ENCDisplaySettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/encdisplaysettings)
+* [ENCEnvironmentSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/encenvironmentsettings)
+* [ENCExchangeSet](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/encexchangeset)
+* [ENCLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/enclayer)
+* [ENCMarinerSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/encmarinersettings)
+* [ENCTextGroupVisibilitySettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/enctextgroupvisibilitysettings)
+* [ENCViewingGroupSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/encviewinggroupsettings)
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
 
 ## Offline data
 

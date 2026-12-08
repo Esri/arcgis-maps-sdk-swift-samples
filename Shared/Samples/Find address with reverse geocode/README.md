@@ -21,9 +21,9 @@ Tap the map to see the nearest address displayed in a callout.
 
 ## Relevant API
 
-* GeocodeResult
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geocoderesult)
+* [LocatorTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locatortask)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/reversegeocodeparameters)
 
 ## Additional information
 

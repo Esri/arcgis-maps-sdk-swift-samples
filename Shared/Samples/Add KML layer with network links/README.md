@@ -20,9 +20,9 @@ The sample will load the KML file automatically. The data shown should refresh a
 
 ## Relevant API
 
-* KMLDataset
-* KMLDataset.networkLinkMessages
-* KMLLayer
+* [KMLDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset)
+* [KMLDataset.networkLinkMessages](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset/networklinkmessages)
+* [KMLLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmllayer)
 
 ## About the data
 

@@ -37,13 +37,13 @@ When you start, route instructions will be displayed and spoken. As you proceed 
 
 ## Relevant API
 
-* GeometryEngine
-* LocationDataSource
-* RouteResult
-* RouteTask
-* RouteTracker
-* Surface
-* WorldScaleSceneView
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [LocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdatasource)
+* [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
+* [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
+* [RouteTracker](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetracker)
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
+* [WorldScaleSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/worldscalesceneview)
 
 ## About the data
 

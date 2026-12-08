@@ -20,8 +20,8 @@ When loaded, the sample will display a map. Pan and zoom to explore the map.
 ## Relevant API
 
 * BasemapStyle
-* Map
-* MapView
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Tags
 

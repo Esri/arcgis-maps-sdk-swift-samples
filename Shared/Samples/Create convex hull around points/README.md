@@ -19,8 +19,8 @@ Tap on the map to add points. Tap the "Create" button to generate the convex hul
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
 
 ## Tags
 

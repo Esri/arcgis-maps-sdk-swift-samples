@@ -22,7 +22,7 @@ Pan or zoom across the map view to browse through the tourist attractions featur
 
 ## Relevant API
 
-* MapView
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 * OverviewMap
 
 ## About the data

@@ -20,8 +20,8 @@ Each sublayer has a check box which can be used to toggle the visibility of the 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* ArcGISMapImageSublayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagesublayer)
 
 ## Tags
 

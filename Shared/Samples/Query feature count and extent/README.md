@@ -30,11 +30,11 @@ Counting features in the current extent:
 
 * FeatureTable.QueryExtent
 * FeatureTable.QueryFeatureCount
-* MapView
-* QueryParameters
-* QueryParameters.Geometry
-* QueryParameters.SpatialRelationship
-* QueryParameters.WhereClause
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [QueryParameters.Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/geometry)
+* [QueryParameters.SpatialRelationship](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/spatialrelationship)
+* [QueryParameters.WhereClause](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/whereclause)
 
 ## About the data
 

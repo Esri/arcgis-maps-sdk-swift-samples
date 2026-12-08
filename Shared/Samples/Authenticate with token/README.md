@@ -25,12 +25,12 @@ Once you launch the app, you will be challenged for an ArcGIS Online login to vi
 
 ## Relevant API
 
-* AuthenticationManager
-* Authenticator
-* Map
-* MapView
-* Portal
-* PortalItem
+* [AuthenticationManager](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/authenticationmanager)
+* [Authenticator](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/authenticator)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## About the data
 

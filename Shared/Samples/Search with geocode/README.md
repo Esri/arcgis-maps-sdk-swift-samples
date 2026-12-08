@@ -22,11 +22,11 @@ Choose an address from the suggestions or submit your own address to show its lo
 
 * ArcGISToolkit.LocatorSearchSource
 * ArcGISToolkit.SearchView
-* GeocodeParameters
-* LocatorTask
+* [GeocodeParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geocodeparameters)
+* [LocatorTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locatortask)
 * SearchResult
 * SearchSuggestion
-* SuggestParameters
+* [SuggestParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/suggestparameters)
 
 ## Additional information
 

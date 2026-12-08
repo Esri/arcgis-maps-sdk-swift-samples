@@ -20,9 +20,9 @@ The map will load automatically when the sample starts.
 
 ## Relevant API
 
-* Map
-* MapView
-* WMSLayer
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [WMSLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmslayer)
 
 ## About the data
 

@@ -28,24 +28,24 @@ Choose phases to be included in the report. Tap "Run" to initiate a downstream t
 
 ## Relevant API
 
-* UtilityAssetType
-* UtilityCategoryComparison
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkAttribute
-* UtilityNetworkAttributeComparison
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceFunction
-* UtilityTraceParameters
-* UtilityTraceResult
+* [UtilityAssetType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassettype)
+* [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
+* [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
+* [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
+* [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
+* [UtilityNetworkAttribute](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattribute)
+* [UtilityNetworkAttributeComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattributecomparison)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkdefinition)
+* [UtilityNetworkSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworksource)
+* [UtilityTerminal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityterminal)
+* [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
+* [UtilityTraceFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytracefunction)
+* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
+* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 * UtilityTraceType
-* UtilityTraversability
+* [UtilityTraversability](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraversability)
 
 ## Tags
 

@@ -25,10 +25,10 @@ Use the 'Zoom In'/'Zoom Out' button to trigger the zoom animation on both static
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureLayer.RenderingMode
-* Scene
-* SceneView
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureLayer.RenderingMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer/renderingmode-swift.enum/)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## Tags
 

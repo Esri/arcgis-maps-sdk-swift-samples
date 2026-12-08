@@ -35,13 +35,13 @@ Once the scene is loaded, tap the "Settings" gear button to view the filtering o
 
 ## Relevant API
 
-* BuildingComponentSublayer
-* BuildingFilter
-* BuildingFilterBlock
-* BuildingGroupSublayer
-* BuildingSceneLayer
-* LocalSceneView
-* Scene
+* [BuildingComponentSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildingcomponentsublayer)
+* [BuildingFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildingfilter)
+* [BuildingFilterBlock](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildingfilterblock)
+* [BuildingGroupSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildinggroupsublayer)
+* [BuildingSceneLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/buildingscenelayer)
+* [LocalSceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/localsceneview)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
 
 ## About the data
 

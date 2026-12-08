@@ -25,10 +25,10 @@ Pan and zoom around the United States. Labels for congressional districts will b
 
 ## Relevant API
 
-* ArcadeLabelExpression
-* FeatureLayer
-* LabelDefinition
-* TextSymbol
+* [ArcadeLabelExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadelabelexpression)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [LabelDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/labeldefinition)
+* [TextSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/textsymbol)
 
 ## About the data
 

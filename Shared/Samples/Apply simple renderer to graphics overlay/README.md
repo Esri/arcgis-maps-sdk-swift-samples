@@ -24,11 +24,11 @@ The sample loads with a predefined simple renderer, which displays a red cross s
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* Point
-* SimpleMarkerSymbol
-* SimpleRenderer
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## Additional information
 

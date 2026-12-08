@@ -19,10 +19,10 @@ Interact with the map view or scene view by zooming or panning. The other map vi
 
 ## Relevant API
 
-* GeoView
-* MapView
-* SceneView
-* Viewpoint
+* [GeoView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoview)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [Viewpoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewpoint)
 
 ## About the data
 

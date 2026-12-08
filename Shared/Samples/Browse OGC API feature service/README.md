@@ -24,10 +24,10 @@ Select a layer to display from the list of layers shown in an OGC API service. T
 
 ## Relevant API
 
-* OGCFeatureCollectionInfo
-* OGCFeatureCollectionTable
-* OGCFeatureService
-* OGCFeatureServiceInfo
+* [OGCFeatureCollectionInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogcfeaturecollectioninfo)
+* [OGCFeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogcfeaturecollectiontable)
+* [OGCFeatureService](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogcfeatureservice)
+* [OGCFeatureServiceInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogcfeatureserviceinfo)
 
 ## About the data
 

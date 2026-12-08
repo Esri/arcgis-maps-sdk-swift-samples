@@ -21,10 +21,10 @@ Tap on a feature in the map. All features within a given tolerance (in points) o
 
 ## Relevant API
 
-* Feature
-* FeatureLayer
-* MapViewProxy
-* MapViewReader
+* [Feature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/feature)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [MapViewProxy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapviewproxy)
+* [MapViewReader](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapviewreader)
 
 ## About the data
 

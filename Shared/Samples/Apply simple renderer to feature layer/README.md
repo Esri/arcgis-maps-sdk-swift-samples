@@ -20,8 +20,8 @@ Use the button in the control panel to change the renderer on the feature layer.
 
 ## Relevant API
 
-* FeatureLayer
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## About the data
 

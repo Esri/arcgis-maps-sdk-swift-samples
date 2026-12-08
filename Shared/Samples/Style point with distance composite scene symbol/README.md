@@ -22,9 +22,9 @@ The sample starts looking at a plane. Zoom out from the plane to see it turn int
 
 ## Relevant API
 
-* DistanceCompositeSceneSymbol
-* DistanceSymbolRange
-* OrbitGeoElementCameraController
+* [DistanceCompositeSceneSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/distancecompositescenesymbol)
+* [DistanceSymbolRange](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/distancesymbolrange)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/orbitgeoelementcameracontroller)
 
 ## Tags
 

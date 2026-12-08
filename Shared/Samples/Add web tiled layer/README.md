@@ -33,8 +33,8 @@ For more information about web tiled layers, see the following resources:
 
 ## Relevant API
 
-* Basemap
-* WebTiledLayer
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [WebTiledLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/webtiledlayer)
 
 ## About the data
 

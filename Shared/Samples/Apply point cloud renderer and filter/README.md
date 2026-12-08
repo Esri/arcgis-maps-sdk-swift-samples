@@ -40,19 +40,19 @@ The Last return type includes both Last of Many and Single. Selecting either alo
 
 ## Relevant API
 
-* LocalSceneView
-* PointCloudBitfieldFilter
-* PointCloudClassBreaksRenderer
-* PointCloudColorClassBreak
-* PointCloudColorStop
-* PointCloudColorUniqueValue
-* PointCloudLayer
-* PointCloudReturnFilter
-* PointCloudRGBRenderer
-* PointCloudSplatAlgorithm
-* PointCloudStretchRenderer
-* PointCloudUniqueValueRenderer
-* PointCloudValueFilter
+* [LocalSceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/localsceneview)
+* [PointCloudBitfieldFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudbitfieldfilter)
+* [PointCloudClassBreaksRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudclassbreaksrenderer)
+* [PointCloudColorClassBreak](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudcolorclassbreak)
+* [PointCloudColorStop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudcolorstop)
+* [PointCloudColorUniqueValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudcoloruniquevalue)
+* [PointCloudLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudlayer)
+* [PointCloudReturnFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudreturnfilter)
+* [PointCloudRGBRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudrgbrenderer)
+* [PointCloudSplatAlgorithm](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudsplatalgorithm)
+* [PointCloudStretchRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudstretchrenderer)
+* [PointCloudUniqueValueRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointclouduniquevaluerenderer)
+* [PointCloudValueFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcloudvaluefilter)
 
 ## About the data
 

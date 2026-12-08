@@ -23,10 +23,10 @@ Choose and adjust the settings to update the hillshade renderer on the raster la
 
 ## Relevant API
 
-* Basemap
-* HillshadeRenderer
-* Raster
-* RasterLayer
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [HillshadeRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/hillshaderenderer)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## Tags
 

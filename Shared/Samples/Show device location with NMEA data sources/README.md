@@ -27,10 +27,10 @@ Tap "Source" to choose between a simulated location data source or any data sour
 
 ## Relevant API
 
-* Location
-* LocationDisplay
-* NMEALocationDataSource
-* NMEASatelliteInfo
+* [Location](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/location)
+* [LocationDisplay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay)
+* [NMEALocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/nmealocationdatasource)
+* [NMEASatelliteInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/nmeasatelliteinfo)
 
 ## About the data
 

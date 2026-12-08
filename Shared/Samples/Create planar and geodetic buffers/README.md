@@ -25,8 +25,8 @@ Creating buffers is a core concept in GIS proximity analysis that allows you to 
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 * static GeometryEngine.buffer(around:distance:)
 * static GeometryEngine.geodeticBuffer(around:distance:distanceUnit:maxDeviation:curveType:)
 

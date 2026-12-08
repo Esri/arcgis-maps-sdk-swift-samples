@@ -21,10 +21,10 @@ Tap on a graphic to identify it. You will see an alert message displayed.
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* IdentifyGraphicsOverlayResult
-* MapView
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [IdentifyGraphicsOverlayResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifygraphicsoverlayresult)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Tags
 

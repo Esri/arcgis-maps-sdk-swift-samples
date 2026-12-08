@@ -24,18 +24,18 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 
 ## Relevant API
 
-* ArcadeExpression
-* FeatureFenceParameters
-* FenceGeotrigger
-* FenceGeotrigger.RuleType
-* FenceGeotriggerNotificationInfo
-* GeoElement
-* Geotrigger
-* GeotriggerFeed
-* GeotriggerMonitor
-* GeotriggerNotificationInfo
-* ServiceFeatureTable
-* SimulatedLocationDataSource
+* [ArcadeExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadeexpression)
+* [FeatureFenceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurefenceparameters)
+* [FenceGeotrigger](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotrigger)
+* [FenceGeotrigger.RuleType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotrigger/ruletype-swift.enum/)
+* [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotriggernotificationinfo)
+* [GeoElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoelement)
+* [Geotrigger](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geotrigger)
+* [GeotriggerFeed](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geotriggerfeed)
+* [GeotriggerMonitor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geotriggermonitor)
+* [GeotriggerNotificationInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geotriggernotificationinfo)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simulatedlocationdatasource)
 
 ## About the data
 

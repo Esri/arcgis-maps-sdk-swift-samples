@@ -20,8 +20,8 @@ Once the layer loads, the toggle button will be enabled. Click it to toggle betw
 
 ## Relevant API
 
-* WMSLayer
-* WMSSublayer
+* [WMSLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmslayer)
+* [WMSSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmssublayer)
 * WMSSublayerInfo
 
 ## About the data

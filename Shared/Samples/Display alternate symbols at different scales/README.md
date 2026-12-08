@@ -31,11 +31,11 @@ Zoom in and out of the map to see alternate symbols at each scale. The symbology
 
 ## Relevant API
 
-* MultilayerSymbol
-* SimpleMarkerSymbol
-* SymbolReferenceProperties
-* UniqueValue
-* UniqueValueRenderer
+* [MultilayerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayersymbol)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
+* [SymbolReferenceProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbolreferenceproperties)
+* [UniqueValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/uniquevalue)
+* [UniqueValueRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/uniquevaluerenderer)
 
 ## About the data
 

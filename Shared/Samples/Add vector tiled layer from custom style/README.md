@@ -28,11 +28,11 @@ Pan and zoom to explore the vector tile basemap. Select a theme to see it applie
 
 ## Relevant API
 
-* ArcGISVectorTiledLayer
-* ExportVectorTilesTask
-* ItemResourceCache
-* Map
-* VectorTileCache
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisvectortiledlayer)
+* [ExportVectorTilesTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilestask)
+* [ItemResourceCache](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/itemresourcecache)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [VectorTileCache](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/vectortilecache)
 
 ## Offline data
 

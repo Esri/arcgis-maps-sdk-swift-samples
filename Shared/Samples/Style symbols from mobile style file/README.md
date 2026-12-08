@@ -23,11 +23,11 @@ Tap "Symbol" and select a symbol from each section to create a face emoji. A pre
 
 ## Relevant API
 
-* MultilayerPointSymbol
-* MultilayerSymbol
-* SymbolLayer
-* SymbolStyle
-* SymbolStyleSearchParameters
+* [MultilayerPointSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayerpointsymbol)
+* [MultilayerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayersymbol)
+* [SymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbollayer)
+* [SymbolStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbolstyle)
+* [SymbolStyleSearchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbolstylesearchparameters)
 
 ## Offline data
 

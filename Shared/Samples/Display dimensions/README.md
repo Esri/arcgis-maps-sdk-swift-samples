@@ -24,8 +24,8 @@ When the sample loads, it will automatically display the map containing dimensio
 
 ## Relevant API
 
-* DimensionLayer
-* MobileMapPackage
+* [DimensionLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dimensionlayer)
+* [MobileMapPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mobilemappackage)
 
 ## About the data
 

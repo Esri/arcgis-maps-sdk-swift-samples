@@ -21,10 +21,10 @@ When the feature layer is loaded, pan and zoom around the map. Note how the `Lay
 
 ## Relevant API
 
-* Layer
-* LayerViewState
-* Map
-* MapView
+* [Layer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layer)
+* [LayerViewState](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layerviewstate)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## About the data
 

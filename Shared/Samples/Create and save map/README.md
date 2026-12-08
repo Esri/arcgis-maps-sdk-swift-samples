@@ -23,10 +23,10 @@ When you run the sample, you will be challenged for an ArcGIS Online login. Ente
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
 * BasemapStyle
-* Map
-* Portal
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
 
 ## Tags
 

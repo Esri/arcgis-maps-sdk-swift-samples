@@ -20,9 +20,9 @@ Run the sample and view the data loaded from the WFS feature table.
 
 ## Relevant API
 
-* FeatureLayer
-* WFSFeatureTable
-* WFSFeatureTable.axisOrder
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [WFSFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable)
+* [WFSFeatureTable.axisOrder](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable/axisorder)
 * WFSFeatureTable.populateFromService
 
 ## About the data

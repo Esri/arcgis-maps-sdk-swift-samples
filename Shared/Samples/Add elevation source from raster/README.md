@@ -20,8 +20,8 @@ When opened, the sample displays a scene with a terrain surface applied. Pan and
 
 ## Relevant API
 
-* RasterElevationSource
-* Surface
+* [RasterElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterelevationsource)
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
 
 ## Offline data
 

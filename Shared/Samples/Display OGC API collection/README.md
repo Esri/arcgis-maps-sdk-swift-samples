@@ -26,8 +26,8 @@ Pan the map and see how new features are loaded from the OGC API feature service
 
 ## Relevant API
 
-* OGCFeatureCollectionTable
-* QueryParameters
+* [OGCFeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogcfeaturecollectiontable)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
 
 ## About the data
 
