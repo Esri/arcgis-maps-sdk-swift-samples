@@ -25,7 +25,7 @@ Tap the bottom buttons to switch between using population density and total popu
 
 * [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
 * [RendererSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties)
-* [RendererSceneProperties.ExtrusionMode.absoluteHeight](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/extrusionmode-swift.enum/absoluteheight)
+* [RendererSceneProperties.ExtrusionMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/extrusionmode-swift.enum/)
 * [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 * [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 

@@ -28,7 +28,7 @@ Tap "Navigate" to simulate traveling and to receive directions from a preset sta
 
 ## Relevant API
 
-* [TrackingStatus.DestinationStatus.reached](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackingstatus/destinationstatus-swift.enum/reached)
+* [TrackingStatus.DestinationStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackingstatus/destinationstatus-swift.enum/)
 * [DirectionManeuver](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/directionmaneuver)
 * [Location](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/location)
 * [LocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdatasource)

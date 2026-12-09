@@ -26,7 +26,7 @@ Pan and zoom to define the extent for the query. Use the "Include Cities Outside
 * [StatisticRecord](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticrecord)
 * [StatisticsQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryparameters)
 * [StatisticsQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryresult)
-* [StatisticDefinition.StatisticType.count](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition/statistictype-swift.enum/count/)
+* [StatisticDefinition.StatisticType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition/statistictype-swift.enum/)
 
 ## Tags
 
