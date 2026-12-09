@@ -37,7 +37,7 @@ Tap the play button to simulate traveling and to receive directions from a prese
 * [RouteTracker](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetracker)
 * [RouteTracker.ReroutingStrategy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetracker/reroutingstrategy)
 * [Stop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stop)
-* [TrackingStatus.DestinationStatus.reached](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackingstatus/destinationstatus-swift.enum/reached)
+* [TrackingStatus.DestinationStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackingstatus/destinationstatus-swift.enum/)
 * [VoiceGuidance](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/voiceguidance)
 
 ## Offline data

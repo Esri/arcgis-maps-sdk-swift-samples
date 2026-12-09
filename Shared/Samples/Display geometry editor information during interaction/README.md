@@ -34,7 +34,7 @@ Use the buttons in the toolbar to undo or redo changes made to the geometry and 
 * [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
 * [GeometryEditor.interactionPreviews](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor/interactionpreviews)
 * [GeometryEditorInteractionPreview](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorinteractionpreview)
-* [GeometryEditorInteractionPreview.InteractionType.create](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorinteractionpreview/interactiontype-swift.enum/create)
+* [GeometryEditorInteractionPreview.InteractionType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorinteractionpreview/interactiontype-swift.enum/)
 * [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 

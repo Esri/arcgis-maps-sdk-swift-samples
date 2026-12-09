@@ -45,7 +45,7 @@ Tap on one or more features to use as filter barriers or create and set the conf
 * [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
 * [UtilityCategory](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategory)
 * [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
-* [UtilityCategoryComparison.Operator.exists](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison/operator-swift.enum/exists)
+* [UtilityCategoryComparison.Operator](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison/operator-swift.enum/)
 * [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
 * [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
 * [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
@@ -55,7 +55,7 @@ Tap on one or more features to use as filter barriers or create and set the conf
 * [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
 * [UtilityTraceFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytracefilter)
 * [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
-* [UtilityTraceParameters.TraceType.connected](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/connected)
+* [UtilityTraceParameters.TraceType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/)
 * [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 
 ## About the data
