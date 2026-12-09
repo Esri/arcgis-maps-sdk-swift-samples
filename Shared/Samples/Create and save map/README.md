@@ -24,7 +24,7 @@ When you run the sample, you will be challenged for an ArcGIS Online login. Ente
 ## Relevant API
 
 * [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
-* [Map.init(basemapStyle:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map/init(basemapstyle:))
+* [Basemap.Style](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap/style)
 * [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 * [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
 

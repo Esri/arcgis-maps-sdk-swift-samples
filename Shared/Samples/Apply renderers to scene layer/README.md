@@ -28,7 +28,7 @@ Wait for the scene layer to load. The original scene layer displays 3D textured 
 * [ArcGISSceneLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisscenelayer)
 * [ClassBreaksRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/classbreaksrenderer)
 * [MaterialFillSymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/materialfillsymbollayer)
-* [MultiLayerMeshSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayermeshsymbol)
+* [MultilayerMeshSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayermeshsymbol)
 * [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 * [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 * [SymbolLayerEdges3D](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbollayeredges3d)

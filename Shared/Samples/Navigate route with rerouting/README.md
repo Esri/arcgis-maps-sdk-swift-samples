@@ -28,16 +28,16 @@ Tap the play button to simulate traveling and to receive directions from a prese
 
 ## Relevant API
 
-* [TrackingStatus.DestinationStatus.reached](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackingstatus/destinationstatus-swift.enum/reached)
 * [DirectionManeuver](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/directionmaneuver)
 * [Location](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/location)
 * [LocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdatasource)
-* [RouteTracker.ReroutingStrategy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetracker/reroutingstrategy)
 * [Route](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route)
 * [RouteParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters)
 * [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
 * [RouteTracker](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetracker)
+* [RouteTracker.ReroutingStrategy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetracker/reroutingstrategy)
 * [Stop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stop)
+* [TrackingStatus.DestinationStatus.reached](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackingstatus/destinationstatus-swift.enum/reached)
 * [VoiceGuidance](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/voiceguidance)
 
 ## Offline data
