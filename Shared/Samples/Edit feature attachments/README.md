@@ -25,7 +25,7 @@ Tap a feature on the map to open a callout displaying the number of attachments.
 ## Relevant API
 
 * [ArcGISFeature.deleteAttachment(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeature/deleteattachment(_:))
-* [ArcGISFeature.attachments](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeature/attachments)
+* [Attachment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/attachment)
 * [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
 * [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 * [ServiceFeatureTable.applyEdits()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable/applyedits())

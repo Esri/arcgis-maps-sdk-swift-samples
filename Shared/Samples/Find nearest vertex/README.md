@@ -22,9 +22,9 @@ Tap anywhere on the map. An orange cross will show at that location. A blue circ
 
 ## Relevant API
 
-* [class GeometryEngine.nearestCoordinate(in:to:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/nearestcoordinate(in:to:))
-* [class GeometryEngine.nearestVertex(in:to:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/nearestvertex(in:to:))
-* [class GeometryEngine.normalizeCentralMeridian(of:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/normalizecentralmeridian(of:))
+* [static GeometryEngine.nearestCoordinate(in:to:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/nearestcoordinate(in:to:))
+* [static GeometryEngine.nearestVertex(in:to:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/nearestvertex(in:to:))
+* [static GeometryEngine.normalizeCentralMeridian(of:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/normalizecentralmeridian(of:))
 * [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
 * [ProximityResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/proximityresult)
 
