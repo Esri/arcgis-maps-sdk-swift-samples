@@ -29,7 +29,7 @@ To download projection engine data, tap "Download Data" and then the download bu
 * [GeographicTransformation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geographictransformation)
 * [GeographicTransformationStep](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geographictransformationstep)
 * [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
-* [GeometryEngine.project(_:into:datumTransformation:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/project(_:into:datumtransformation:))
+* [static GeometryEngine.project(_:into:datumTransformation:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/project(_:into:datumtransformation:))
 * [TransformationCatalog](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/transformationcatalog)
 
 ## About the data

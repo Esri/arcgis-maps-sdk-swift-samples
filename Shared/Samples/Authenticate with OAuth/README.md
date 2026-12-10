@@ -22,8 +22,8 @@ Upon launch, a web map containing premium content will load. You will be prompte
 
 ## Relevant API
 
+* [ArcGISToolkit.Authenticator](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/authenticator)
 * [AuthenticationManager](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/authenticationmanager)
-* [Authenticator](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/authenticator)
 * [OAuthUserConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/oauthuserconfiguration)
 * [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
 * [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)

@@ -22,8 +22,8 @@ Pan or zoom across the map view to browse through the tourist attractions featur
 
 ## Relevant API
 
+* [ArcGISToolkit.OverviewMap](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/overviewmap)
 * [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
-* [OverviewMap](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/overviewmap)
 
 ## About the data
 

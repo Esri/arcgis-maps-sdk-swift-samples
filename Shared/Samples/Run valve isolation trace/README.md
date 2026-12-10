@@ -41,8 +41,8 @@ Tap on one or more features to use as filter barriers or create and set the conf
 
 ## Relevant API
 
-* [GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
 * [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
 * [UtilityCategory](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategory)
 * [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
 * [UtilityCategoryComparison.Operator](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison/operator-swift.enum/)

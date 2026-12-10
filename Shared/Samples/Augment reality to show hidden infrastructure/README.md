@@ -23,12 +23,12 @@ When you open the sample, you'll see a map centered on your current location. Ta
 
 ## Relevant API
 
+* [ArcGISToolkit.WorldScaleSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/worldscalesceneview)
 * [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 * [MultilayerPolylineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multilayerpolylinesymbol)
 * [SolidStrokeSymbolLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/solidstrokesymbollayer)
 * [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
-* [WorldScaleSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/worldscalesceneview)
 
 ## About the data
 
