@@ -22,13 +22,13 @@ The sample will start with an exploratory viewshed created from the initial came
 
 ## Relevant API
 
-* AnalysisOverlay
-* ArcGISTiledElevationSource
-* Camera
-* ExploratoryLocationViewshed
-* IntegratedMeshLayer
-* Scene
-* SceneView
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgistiledelevationsource)
+* [Camera](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/camera)
+* [ExploratoryLocationViewshed](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorylocationviewshed)
+* [IntegratedMeshLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/integratedmeshlayer)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## About the data
 

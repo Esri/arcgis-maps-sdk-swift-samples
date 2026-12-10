@@ -23,10 +23,10 @@ Once you launch the app, select a national park feature. The app will then ident
 
 ## Relevant API
 
-* ArcGISFeature
-* RelatedFeatureQueryResult
-* RelatedQueryParameters
-* ServiceFeatureTable
+* [ArcGISFeature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeature)
+* [RelatedFeatureQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/relatedfeaturequeryresult)
+* [RelatedQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/relatedqueryparameters)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 
 ## About the data
 

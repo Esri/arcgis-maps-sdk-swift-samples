@@ -52,12 +52,12 @@ If sun lighting is active, the slider under the buttons will set the hour of the
 
 ## Relevant API
 
-* LocalSceneView
-* Scene
-* SceneEnvironment
-* SceneLighting
-* SunLighting
-* VirtualLighting
+* [LocalSceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/localsceneview)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneEnvironment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneenvironment)
+* [SceneLighting](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scenelighting)
+* [SunLighting](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sunlighting)
+* [VirtualLighting](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/virtuallighting)
 
 ## About the data
 

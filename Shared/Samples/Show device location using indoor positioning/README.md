@@ -25,12 +25,12 @@ When there are no IPS beacons nearby or other errors occur while initializing th
 
 ## Relevant API
 
-* IndoorPositioningDefinition
-* IndoorsLocationDataSource
-* LocationDisplay
-* LocationDisplay.AutoPanMode
-* Map
-* MapView
+* [IndoorPositioningDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/indoorpositioningdefinition)
+* [IndoorsLocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/indoorslocationdatasource)
+* [LocationDisplay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay)
+* [LocationDisplay.AutoPanMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay/autopanmode-swift.enum/)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## About the data
 

@@ -20,12 +20,12 @@ Pan and zoom freely to see the different types of geometries placed onto the map
 
 ## Relevant API
 
-* Envelope
-* Multipoint
-* Point
-* PointCollection
-* Polygon
-* Polyline
+* [Envelope](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/envelope)
+* [Multipoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multipoint)
+* [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
+* [PointCollection](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcollection)
+* [Polygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polygon)
+* [Polyline](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polyline)
 
 ## Additional information
 

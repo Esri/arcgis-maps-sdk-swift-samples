@@ -20,8 +20,8 @@ Simply launch the sample to see a raster from an image service being used on a m
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/imageserviceraster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## About the data
 

@@ -20,10 +20,10 @@ Tap the map button in the toolbar to view a list of the available basemaps. Tap 
 
 ## Relevant API
 
-* Basemap.Style
-* BasemapGallery
-* Map
-* MapView
+* [ArcGISToolkit.BasemapGallery](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/basemapgallery)
+* [Basemap.Style](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap/style)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Additional information
 

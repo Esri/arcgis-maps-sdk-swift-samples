@@ -26,11 +26,11 @@ Pan and zoom to view the route displayed by the feature collection layer. Tap th
 
 ## Relevant API
 
-* Feature
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* PortalItem
+* [Feature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/feature)
+* [FeatureCollection](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollection)
+* [FeatureCollectionLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectionlayer)
+* [FeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectiontable)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## Tags
 

@@ -23,11 +23,11 @@ Tap the bottom buttons to switch between using population density and total popu
 
 ## Relevant API
 
-* FeatureLayer
-* RendererSceneProperties
-* RendererSceneProperties.ExtrusionMode
-* ServiceFeatureTable
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [RendererSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties)
+* [RendererSceneProperties.ExtrusionMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/extrusionmode-swift.enum/)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## Tags
 

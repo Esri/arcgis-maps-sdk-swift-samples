@@ -22,9 +22,9 @@ Run the sample. Note that the graphics are extruded to the level set in their he
 
 ## Relevant API
 
-* RendererSceneProperties
-* RendererSceneProperties.ExtrusionMode
-* SimpleRenderer
+* [RendererSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties)
+* [RendererSceneProperties.ExtrusionMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/extrusionmode-swift.enum/)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## About the data
 

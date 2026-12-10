@@ -41,22 +41,22 @@ Tap on one or more features to use as filter barriers or create and set the conf
 
 ## Relevant API
 
-* GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)
-* ServiceGeodatabase
-* UtilityCategory
-* UtilityCategoryComparison
-* UtilityCategoryComparison.Operator
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkDefinition
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceFilter
-* UtilityTraceParameters
-* UtilityTraceParameters.TraceType
-* UtilityTraceResult
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
+* [UtilityCategory](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategory)
+* [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
+* [UtilityCategoryComparison.Operator](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison/operator-swift.enum/)
+* [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
+* [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
+* [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkdefinition)
+* [UtilityTerminal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityterminal)
+* [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
+* [UtilityTraceFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytracefilter)
+* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
+* [UtilityTraceParameters.TraceType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/)
+* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 
 ## About the data
 

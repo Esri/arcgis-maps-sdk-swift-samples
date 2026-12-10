@@ -19,8 +19,8 @@ Pan and zoom to find an interesting location, then use the button to take a scre
 
 ## Relevant API
 
-* DrawStatus
-* GeoViewProxy.exportImage()
+* [DrawStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/drawstatus)
+* [GeoViewProxy.exportImage()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoviewproxy/exportimage())
 
 ## Tags
 

@@ -20,10 +20,10 @@ Tap and hold on the map to show a magnifier, then drag across the map to move th
 
 ## Relevant API
 
-* Map
-* MapView
-* MapView.magnifierDisabled(_:)
-* MapView.magnifierEdgePanningDisabled(_:)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [MapView.magnifierDisabled(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/magnifierdisabled(_:))
+* [MapView.magnifierEdgePanningDisabled(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/magnifieredgepanningdisabled(_:))
 
 ## Tags
 

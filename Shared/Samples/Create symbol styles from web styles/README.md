@@ -24,11 +24,11 @@ The sample displays a map with a set of symbols that represent the categories of
 
 ## Relevant API
 
-* FeatureLayer
-* Symbol
-* SymbolStyle
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Symbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbol)
+* [SymbolStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbolstyle)
+* [UniqueValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/uniquevalue)
+* [UniqueValueRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/uniquevaluerenderer)
 
 ## About the data
 

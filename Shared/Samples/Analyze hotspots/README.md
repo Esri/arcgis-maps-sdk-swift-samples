@@ -23,10 +23,10 @@ Select a date range (between 1998-01-01 and 1998-05-31) from the dialog. The res
 
 ## Relevant API
 
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [GeoprocessingJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingjob)
+* [GeoprocessingParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingparameters)
+* [GeoprocessingResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingresult)
+* [GeoprocessingTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingtask)
 
 ## Tags
 

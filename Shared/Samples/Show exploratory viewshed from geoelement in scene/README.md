@@ -25,12 +25,12 @@ Tap to set a destination for the vehicle (a `GeoElement`). The vehicle will 'dri
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryGeoElementViewshed
-* GeodeticDistanceResult
-* ModelSceneSymbol
-* OrbitGeoElementCameraController
-* static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [ExploratoryGeoElementViewshed](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorygeoelementviewshed)
+* [GeodeticDistanceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodeticdistanceresult)
+* [ModelSceneSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/modelscenesymbol)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/orbitgeoelementcameracontroller)
+* [static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/geodeticdistance(from:to:distanceunit:azimuthunit:curvetype:))
 
 ## About the data
 

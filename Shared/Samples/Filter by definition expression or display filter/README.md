@@ -31,11 +31,11 @@ The feature count value shows the current number of features in the current map 
 
 ## Relevant API
 
-* DisplayFilter
-* DisplayFilterDefinition
-* FeatureLayer
-* ManualDisplayFilterDefinition
-* ServiceFeatureTable
+* [DisplayFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/displayfilter)
+* [DisplayFilterDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/displayfilterdefinition)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [ManualDisplayFilterDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/manualdisplayfilterdefinition)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 
 ## About the data
 

@@ -27,13 +27,13 @@ Tap on the map to add a feature symbolizing the user's location. Tap "View Table
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureLayer
-* FeatureTable
-* FieldDescription
-* Geodatabase
-* GeodatabaseFeatureTable
-* TableDescription
+* [ArcGISFeature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeature)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featuretable)
+* [FieldDescription](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fielddescription)
+* [Geodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase)
+* [GeodatabaseFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabasefeaturetable)
+* [TableDescription](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/tabledescription)
 
 ## Additional information
 

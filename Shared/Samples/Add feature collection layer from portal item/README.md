@@ -23,10 +23,10 @@ The feature collection is loaded from the Portal item when the sample starts.
 
 ## Relevant API
 
-* FeatureCollection
-* FeatureCollectionLayer
-* Portal
-* PortalItem
+* [FeatureCollection](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollection)
+* [FeatureCollectionLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectionlayer)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
 
 ## About the data
 

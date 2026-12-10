@@ -28,14 +28,14 @@ The sample provides an option to select a spatial operation. When an operation i
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
-* Graphic
-* GraphicsOverlay
-* static GeometryEngine.difference(_:_:)
-* static GeometryEngine.intersection(_:_:)
-* static GeometryEngine.symmetricDifference(_:_:)
-* static GeometryEngine.union(_:_:)
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [static GeometryEngine.difference(_:_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/difference(_:_:))
+* [static GeometryEngine.intersection(_:_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/intersection(_:_:))
+* [static GeometryEngine.symmetricDifference(_:_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/symmetricdifference(_:_:))
+* [static GeometryEngine.union(_:_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/union(_:_:))
 
 ## Tags
 

@@ -19,12 +19,12 @@ Tap the button to clip the blue graphic with the dotted red envelopes.
 
 ## Relevant API
 
-* Envelope
-* Geometry
-* GeometryEngine
-* Graphic
-* GraphicsOverlay
-* static GeometryEngine.clip(_:to:)
+* [Envelope](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/envelope)
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [static GeometryEngine.clip(_:to:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/clip(_:to:))
 
 ## Additional information
 

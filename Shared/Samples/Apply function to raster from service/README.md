@@ -24,11 +24,11 @@ The raster function is applied automatically when the sample starts and the resu
 
 ## Relevant API
 
-* ImageServiceRaster
-* Raster
-* RasterFunction
-* RasterFunctionArguments
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/imageserviceraster)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterfunction)
+* [RasterFunctionArguments](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterfunctionarguments)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## About the data
 

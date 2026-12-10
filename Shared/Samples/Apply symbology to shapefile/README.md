@@ -21,11 +21,11 @@ Pan and zoom the map to view the custom renderer applied to the feature layer cr
 
 ## Relevant API
 
-* FeatureLayer
-* ShapefileFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [ShapefileFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefilefeaturetable)
+* [SimpleFillSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplefillsymbol)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
 
 ## Offline data
 

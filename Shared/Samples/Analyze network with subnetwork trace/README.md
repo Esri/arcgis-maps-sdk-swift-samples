@@ -33,28 +33,26 @@ Example barrier conditions for the default dataset:
 
 ## Relevant API
 
-* CodedValueDomain
-* UtilityAssetType
-* UtilityCategory
-* UtilityCategoryComparison
-* UtilityCategoryComparisonOperator
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkAttribute
-* UtilityNetworkAttributeComparison
-* UtilityNetworkAttributeComparison.Operator
-* UtilityNetworkDefinition
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceAndCondition
-* UtilityTraceConfiguration
-* UtilityTraceOrCondition
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [CodedValueDomain](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/codedvaluedomain)
+* [UtilityAssetType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassettype)
+* [UtilityCategory](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategory)
+* [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
+* [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
+* [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
+* [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
+* [UtilityNetworkAttribute](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattribute)
+* [UtilityNetworkAttributeComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkattributecomparison)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkdefinition)
+* [UtilityTerminal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityterminal)
+* [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
+* [UtilityTraceAndCondition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceandcondition)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
+* [UtilityTraceOrCondition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceorcondition)
+* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
+* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
+* [UtilityTraceParameters.TraceType.subnetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/subnetwork)
+* [UtilityTraversability](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraversability)
 
 ## About the data
 

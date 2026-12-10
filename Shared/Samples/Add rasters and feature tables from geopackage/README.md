@@ -23,11 +23,11 @@ When the sample loads, the feature tables and rasters from the GeoPackage will b
 
 ## Relevant API
 
-* FeatureLayer
-* GeoPackage
-* GeoPackageFeatureTable
-* GeoPackageRaster
-* RasterLayer
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [GeoPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geopackage)
+* [GeoPackageFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geopackagefeaturetable)
+* [GeoPackageRaster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geopackageraster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## About the data
 

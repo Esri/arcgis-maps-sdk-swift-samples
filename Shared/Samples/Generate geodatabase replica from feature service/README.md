@@ -22,10 +22,10 @@ Zoom to any extent. Then tap the generate button to generate a geodatabase of fe
 
 ## Relevant API
 
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* Geodatabase
-* GeodatabaseSyncTask
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generategeodatabasejob)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generategeodatabaseparameters)
+* [Geodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabasesynctask)
 
 ## Tags
 

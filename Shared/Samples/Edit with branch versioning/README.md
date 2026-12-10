@@ -32,12 +32,12 @@ Select a feature to edit an attribute and/or tap a second time to relocate the f
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
-* ServiceVersionInfo
-* ServiceVersionParameters
-* VersionAccess
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [ServiceVersionInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceversioninfo)
+* [ServiceVersionParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceversionparameters)
+* [VersionAccess](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/versionaccess)
 
 ## About the data
 

@@ -21,11 +21,11 @@ Tap on the map to add an observer location. Use the sliders to change the proper
 
 ## Relevant API
 
-* AnalysisOverlay
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
-* ExploratoryLocationViewshed
-* ExploratoryViewshed
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [ArcGISSceneLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisscenelayer)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgistiledelevationsource)
+* [ExploratoryLocationViewshed](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorylocationviewshed)
+* [ExploratoryViewshed](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratoryviewshed)
 
 ## About the data
 

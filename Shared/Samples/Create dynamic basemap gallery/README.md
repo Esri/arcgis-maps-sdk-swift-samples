@@ -27,12 +27,12 @@ Press "Basemap" to display a gallery of all styles available in the basemap styl
 
 ## Relevant API
 
-* BasemapStyleInfo
-* BasemapStyleLanguageInfo
-* BasemapStyleParameters
-* BasemapStylesService
-* BasemapStylesServiceInfo
-* Worldview
+* [BasemapStyleInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstyleinfo)
+* [BasemapStyleLanguage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstylelanguage)
+* [BasemapStyleParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstyleparameters)
+* [BasemapStylesService](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstylesservice)
+* [BasemapStylesServiceInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstylesserviceinfo)
+* [Worldview](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/worldview)
 
 ## Additional information
 

@@ -26,11 +26,11 @@ Pan and zoom around the map. Observe graphics that show utility associations bet
 
 ## Relevant API
 
-* GraphicsOverlay
-* ServiceGeodatabase
-* UtilityAssociation
-* UtilityAssociation.Kind
-* UtilityNetwork
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [UtilityAssociation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation)
+* [UtilityAssociation.Kind](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation/kind-swift.enum/)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
 
 ## About the data
 

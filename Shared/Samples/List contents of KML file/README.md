@@ -21,17 +21,17 @@ The contents of the KML file are shown in a tree. Tap on a disclosure to reveal 
 
 ## Relevant API
 
-* KMLContainer
-* KMLDataset
-* KMLDocument
-* KMLFolder
-* KMLGroundOverlay
-* KMLLayer
-* KMLNetworkLink
-* KMLNode
-* KMLPhotoOverlay
-* KMLPlacemark
-* KMLScreenOverlay
+* [KMLContainer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlcontainer)
+* [KMLDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset)
+* [KMLDocument](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldocument)
+* [KMLFolder](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlfolder)
+* [KMLGroundOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlgroundoverlay)
+* [KMLLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmllayer)
+* [KMLNetworkLink](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlnetworklink)
+* [KMLNode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlnode)
+* [KMLPhotoOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlphotooverlay)
+* [KMLPlacemark](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlplacemark)
+* [KMLScreenOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlscreenoverlay)
 
 ## Offline data
 

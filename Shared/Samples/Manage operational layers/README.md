@@ -24,8 +24,8 @@ The second section shows layers that have been removed from the map. Tap the plu
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* Map
+* [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 
 ## Additional information
 

@@ -23,15 +23,15 @@ Use the picker to change the view from 2D or 3D, or tap the button in the toolba
 
 ## Relevant API
 
-* Grid
-* LatitudeLongitudeGrid
-* MapView
-* MGRSGrid
-* SceneView
-* SimpleLineSymbol
-* TextSymbol
-* USNGGrid
-* UTMGrid
+* [Grid](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/grid)
+* [LatitudeLongitudeGrid](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/latitudelongitudegrid)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [MGRSGrid](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mgrsgrid)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [TextSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/textsymbol)
+* [USNGGrid](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/usnggrid)
+* [UTMGrid](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utmgrid)
 
 ## Tags
 

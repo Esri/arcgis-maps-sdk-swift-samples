@@ -22,14 +22,14 @@ When launched, this sample displays a map with point features as a feature colle
 
 ## Relevant API
 
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* FeatureLayer
-* FeatureQueryResult
-* FeatureTable
-* QueryParameters
-* ServiceFeatureTable
+* [FeatureCollection](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollection)
+* [FeatureCollectionLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectionlayer)
+* [FeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectiontable)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurequeryresult)
+* [FeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featuretable)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 
 ## About the data
 

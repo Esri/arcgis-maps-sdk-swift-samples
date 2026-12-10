@@ -26,12 +26,12 @@ Tap the map to see all areas visible from that point within a 15km radius. Tappi
 
 ## Relevant API
 
-* FeatureCollectionTable
-* GeoprocessingFeatures
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [FeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurecollectiontable)
+* [GeoprocessingFeatures](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingfeatures)
+* [GeoprocessingJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingjob)
+* [GeoprocessingParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingparameters)
+* [GeoprocessingResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingresult)
+* [GeoprocessingTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingtask)
 
 ## Tags
 

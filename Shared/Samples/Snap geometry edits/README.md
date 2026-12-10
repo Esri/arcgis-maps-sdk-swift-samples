@@ -30,16 +30,16 @@ To more clearly see how the vertex is snapped, long press to invoke the magnifie
 
 ## Relevant API
 
-* FeatureLayer
-* Geometry
-* GeometryEditor
-* GeometryEditorStyle
-* GraphicsOverlay
-* MapView
-* ReticleVertexTool
-* SnapSettings
-* SnapSource
-* SnapSourceSettings
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
+* [GeometryEditorStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorstyle)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [ReticleVertexTool](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/reticlevertextool)
+* [SnapSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsettings)
+* [SnapSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsource)
+* [SnapSourceSettings](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/snapsourcesettings)
 
 ## About the data
 

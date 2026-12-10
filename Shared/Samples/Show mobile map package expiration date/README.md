@@ -24,8 +24,8 @@ Load the app. The author of the MMPK used in this sample chose to set the MMPK's
 
 ## Relevant API
 
-* Expiration
-* MobileMapPackage
+* [Expiration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/expiration)
+* [MobileMapPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mobilemappackage)
 
 ## Offline data
 

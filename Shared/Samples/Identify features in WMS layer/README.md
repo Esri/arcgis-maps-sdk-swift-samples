@@ -24,12 +24,12 @@ Tap a feature to identify it. The HTML content associated with the feature will 
 
 ## Relevant API
 
-* IdentifyLayerResult
-* IdentifyLayerResult.GeoElements
-* MapView.Identify
-* WMSFeature
-* WMSFeature.Attributes
-* WMSLayer
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
+* [IdentifyLayerResult.geoElements](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult/geoelements)
+* [MapView.identify(on:screenPoint:tolerance:returnPopupsOnly:maximumResults:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapviewproxy/identify(on:screenpoint:tolerance:returnpopupsonly:maximumresults:)-8jpyt)
+* [WMSFeature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmsfeature)
+* [WMSFeature.attributes](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmsfeature/attributes)
+* [WMSLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmslayer)
 
 ## About the data
 

@@ -22,11 +22,11 @@ Specify a minimum population in the input field (values under 1810000 will produ
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* ArcGISMapImageSublayer
-* FeatureQueryResult
-* QueryParameters
-* ServiceFeatureTable
+* [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagesublayer)
+* [FeatureQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurequeryresult)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 
 ## About the data
 

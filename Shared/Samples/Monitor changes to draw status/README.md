@@ -19,9 +19,9 @@ Pan and zoom around the map. Observe the map's drawing status in the toolbar.
 
 ## Relevant API
 
-* DrawStatus
-* Map
-* MapView
+* [DrawStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/drawstatus)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Tags
 

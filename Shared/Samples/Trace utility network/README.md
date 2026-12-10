@@ -34,22 +34,22 @@ Tap "Start a new trace" to select the type of trace using the confirmation dialo
 
 ## Relevant API
 
-* GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)
-* ServiceGeodatabase
-* UtilityAssetType
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [UtilityAssetType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassettype)
+* [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
+* [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
+* [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
+* [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworkdefinition)
+* [UtilityNetworkSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetworksource)
+* [UtilityTerminal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityterminal)
+* [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
+* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
+* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
+* [UtilityTraceParameters.TraceType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/)
+* [UtilityTraversability](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraversability)
 
 ## Additional information
 

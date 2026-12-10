@@ -28,14 +28,14 @@ Then configure the parameters.
 
 ## Relevant API
 
-* ColorRamp
-* MinMaxStretchParameters
-* PercentClipStretchParameters
-* Raster
-* RasterLayer
-* StandardDeviationStretchParameters
-* StretchParameters
-* StretchRenderer
+* [ColorRamp](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colorramp)
+* [MinMaxStretchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/minmaxstretchparameters)
+* [PercentClipStretchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/percentclipstretchparameters)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
+* [StandardDeviationStretchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/standarddeviationstretchparameters)
+* [StretchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stretchparameters)
+* [StretchRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stretchrenderer)
 
 ## Offline data
 

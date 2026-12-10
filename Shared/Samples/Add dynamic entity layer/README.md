@@ -27,13 +27,13 @@ Use the controls to connect to or disconnect from the stream service, modify dis
 
 ## Relevant API
 
-* ArcGISStreamService
-* ArcGISStreamServiceFilter
-* ConnectionStatus
-* DynamicEntity
-* DynamicEntityDataSource.PurgeOptions
-* DynamicEntityLayer
-* TrackDisplayProperties
+* [ArcGISStreamService](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisstreamservice)
+* [ArcGISStreamServiceFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisstreamservicefilter)
+* [ConnectionStatus](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/connectionstatus)
+* [DynamicEntity](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentity)
+* [DynamicEntityDataSource.PurgeOptions](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitydatasource/purgeoptions-swift.class/)
+* [DynamicEntityLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitylayer)
+* [TrackDisplayProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackdisplayproperties)
 
 ## About the data
 

@@ -19,10 +19,10 @@ Tap on a feature to select it, and the related features will be displayed in a l
 
 ## Relevant API
 
-* ArcGISFeature
-* ArcGISFeatureTable
-* FeatureQueryResult
-* RelatedFeatureQueryResult
+* [ArcGISFeature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeature)
+* [ArcGISFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeaturetable)
+* [FeatureQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurequeryresult)
+* [RelatedFeatureQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/relatedfeaturequeryresult)
 
 ## Tags
 

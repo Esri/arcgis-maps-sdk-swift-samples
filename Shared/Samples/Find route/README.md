@@ -25,15 +25,15 @@ For simplicity, the sample comes loaded with a start and end stop. You can click
 
 ## Relevant API
 
-* DirectionManeuver
-* Route
-* RouteParameters
-* RouteParameters.setStops(_:)
-* RouteResult
-* RouteTask
-* RouteTask.createDefaultParameters()
-* RouteTask.solveRoute(routeParameters:)
-* Stop
+* [DirectionManeuver](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/directionmaneuver)
+* [Route](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route)
+* [RouteParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters)
+* [RouteParameters.setStops(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/setstops(_:))
+* [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
+* [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
+* [RouteTask.makeDefaultParameters()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask/makedefaultparameters())
+* [RouteTask.solveRoute(routeParameters:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask/solveroute(using:))
+* [Stop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stop)
 
 ## Tags
 

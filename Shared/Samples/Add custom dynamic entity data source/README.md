@@ -22,14 +22,14 @@ Run the sample to view the map and the dynamic entity layer displaying the lates
 
 ## Relevant API
 
-* CustomDynamicEntityDataSource
-* CustomDynamicEntityFeed
-* CustomDynamicEntityFeedEvent
-* DynamicEntity
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* LabelDefinition
-* TrackDisplayProperties
+* [CustomDynamicEntityDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/customdynamicentitydatasource)
+* [CustomDynamicEntityFeed](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/customdynamicentityfeed)
+* [CustomDynamicEntityFeedEvent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/customdynamicentityfeedevent)
+* [DynamicEntity](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentity)
+* [DynamicEntityDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitydatasource)
+* [DynamicEntityLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dynamicentitylayer)
+* [LabelDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/labeldefinition)
+* [TrackDisplayProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/trackdisplayproperties)
 
 ## About the data
 

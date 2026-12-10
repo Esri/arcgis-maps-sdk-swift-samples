@@ -28,10 +28,10 @@ Both expressions were defined by the data author in ArcGIS Pro using [the Arcade
 
 ## Relevant API
 
-* AnnotationLayer
-* Feature
-* FeatureLayer
-* Geodatabase
+* [AnnotationLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/annotationlayer)
+* [Feature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/feature)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Geodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase)
 
 ## Offline data
 

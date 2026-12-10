@@ -22,20 +22,20 @@ Pan and zoom on the map to view graphics for points, lines, and polygons (includ
 
 ## Relevant API
 
-* CubicBezierSegment
-* EllipticArcSegment
-* GeodesicEllipseParameters
-* Geometry
-* Graphic
-* GraphicsOverlay
-* MutablePart
-* Polygon
-* Polyline
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
-* static GeometryEngine.geodesicEllipse(parameters:)
+* [CubicBezierSegment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/cubicbeziersegment)
+* [EllipticArcSegment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ellipticarcsegment)
+* [GeodesicEllipseParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodesicellipseparameters)
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [MutablePart](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mutablepart)
+* [Polygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polygon)
+* [Polyline](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polyline)
+* [SimpleFillSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplefillsymbol)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
+* [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
+* [static GeometryEngine.geodesicEllipse(parameters:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/geodesicellipse(parameters:))
 
 ## Additional information
 

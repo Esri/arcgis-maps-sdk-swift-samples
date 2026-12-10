@@ -20,8 +20,8 @@ Tap anywhere on the map. A callout showing the WGS 84 coordinates in latitude an
 
 ## Relevant API
 
-* LocationCalloutPlacement
-* MapView.callout(placement:content:)
+* [CalloutPlacement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/calloutplacement)
+* [MapView.callout(placement:content:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/callout(placement:content:))
 
 ## Tags
 

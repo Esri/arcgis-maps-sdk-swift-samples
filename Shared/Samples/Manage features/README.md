@@ -28,10 +28,10 @@ Pick an operation, then tap on the map to perform the operation at that location
 
 ## Relevant API
 
-* Feature
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [Feature](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/feature)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
 
 ## Additional information
 

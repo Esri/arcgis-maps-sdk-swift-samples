@@ -21,10 +21,10 @@ Tap anywhere on the surface to get the elevation at that point. Tap again to dis
 
 ## Relevant API
 
-* ArcGISTiledElevationSource
-* ElevationSource
-* SceneView
-* Surface
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgistiledelevationsource)
+* [ElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/elevationsource)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
 
 ## Tags
 

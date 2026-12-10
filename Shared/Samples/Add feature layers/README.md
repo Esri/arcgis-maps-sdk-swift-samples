@@ -38,12 +38,12 @@ Tap the button on the toolbar to add feature layers, from different sources, to 
 
 ## Relevant API
 
-* FeatureLayer
-* Geodatabase
-* GeoPackage
-* PortalItem
-* ServiceFeatureTable
-* ShapefileFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Geodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabase)
+* [GeoPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geopackage)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [ShapefileFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/shapefilefeaturetable)
 
 ## About the data
 

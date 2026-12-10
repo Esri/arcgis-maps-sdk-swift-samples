@@ -21,12 +21,12 @@ Pan and zoom to define the extent for the query. Use the "Include Cities Outside
 
 ## Relevant API
 
-* ServiceFeatureTable
-* StatisticDefinition
-* StatisticRecord
-* StatisticsQueryParameters
-* StatisticsQueryResult
-* StatisticType
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [StatisticDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition)
+* [StatisticDefinition.StatisticType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition/statistictype-swift.enum/)
+* [StatisticRecord](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticrecord)
+* [StatisticsQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryparameters)
+* [StatisticsQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryresult)
 
 ## Tags
 

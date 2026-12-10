@@ -22,9 +22,9 @@ To open a web scene from a portal item:
 
 ## Relevant API
 
-* PortalItem
-* Scene
-* SceneView
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## About the data
 

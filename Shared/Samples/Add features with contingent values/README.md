@@ -32,14 +32,14 @@ Tap on the map to add a feature symbolizing a bird's nest. Then choose values de
 
 ## Relevant API
 
-* ArcGISFeatureTable
-* CodedValue
-* CodedValueDomain
-* ContingencyConstraintViolation
-* ContingentCodedValue
-* ContingentRangeValue
-* ContingentValuesDefinition
-* ContingentValuesResult
+* [ArcGISFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisfeaturetable)
+* [CodedValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/codedvalue)
+* [CodedValueDomain](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/codedvaluedomain)
+* [ContingencyConstraintViolation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/contingencyconstraintviolation)
+* [ContingentCodedValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/contingentcodedvalue)
+* [ContingentRangeValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/contingentrangevalue)
+* [ContingentValuesDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/contingentvaluesdefinition)
+* [ContingentValuesResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/contingentvaluesresult)
 
 ## Offline data
 

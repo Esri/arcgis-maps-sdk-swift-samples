@@ -20,8 +20,8 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 
 ## Relevant API
 
-* Surface
-* Surface.NavigationConstraint
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
+* [Surface.NavigationConstraint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface/navigationconstraint-swift.enum/)
 
 ## About the data
 

@@ -20,13 +20,13 @@ Choose an address from the suggestions or submit your own address to show its lo
 
 ## Relevant API
 
-* ArcGISToolkit.LocatorSearchSource
-* ArcGISToolkit.SearchView
-* GeocodeParameters
-* LocatorTask
-* SearchResult
-* SearchSuggestion
-* SuggestParameters
+* [ArcGISToolkit.LocatorSearchSource](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/locatorsearchsource)
+* [ArcGISToolkit.SearchResult](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/searchresult)
+* [ArcGISToolkit.SearchSuggestion](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/searchsuggestion/)
+* [ArcGISToolkit.SearchView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/searchview)
+* [GeocodeParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geocodeparameters)
+* [LocatorTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locatortask)
+* [SuggestParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/suggestparameters)
 
 ## Additional information
 
