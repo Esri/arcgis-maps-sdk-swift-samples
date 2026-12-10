@@ -22,7 +22,7 @@ When you open the sample, you'll be viewing the scene from above. You can walk a
 
 ## Relevant API
 
-* [FlyoverSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/flyoversceneview)
+* [ArcGISToolkit.FlyoverSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/flyoversceneview)
 * [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## About the data

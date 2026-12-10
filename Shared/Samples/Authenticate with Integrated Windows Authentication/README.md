@@ -25,8 +25,8 @@ Your organization might use Integrated Windows Authentication (IWA) to secure Ar
 ## Relevant API
 
 * [ArcGISEnvironment](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisenvironment)
+* [ArcGISToolkit.Authenticator](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/authenticator)
 * [AuthenticationManager](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/authenticationmanager)
-* [Authenticator](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/authenticator)
 * [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
 
 ## About the data

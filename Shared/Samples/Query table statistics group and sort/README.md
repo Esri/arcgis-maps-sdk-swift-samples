@@ -29,10 +29,10 @@ Select a combination of fields and statistic types to include in the query. Choo
 * [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
 * [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
 * [StatisticDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition)
+* [StatisticDefinition.StatisticType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition/statistictype-swift.enum/)
 * [StatisticRecord](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticrecord)
 * [StatisticsQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryparameters)
 * [StatisticsQueryResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticsqueryresult)
-* [StatisticDefinition.StatisticType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/statisticdefinition/statistictype-swift.enum/)
 
 ## About the data
 
