@@ -84,10 +84,11 @@ def parse_head(head_string: str) -> (str, str):
 
 def parse_apis(apis_string: str) -> List[str]:
     """
-    Parse the `Relevant API` section and get a list of APIs.
+    Parse the `Relevant API` section and get API names from Markdown links.
 
     :param apis_string: A string containing all APIs.
     :return: A sorted list of stripped API names.
+    :raises Exception: If the section is empty or an API is not a Markdown link.
     """
     apis = list(filter(bool, apis_string.splitlines()))
     if not apis:
@@ -96,7 +97,9 @@ def parse_apis(apis_string: str) -> List[str]:
     for api in apis:
         api = api.lstrip('*- ').rstrip()
         link = re.fullmatch(r'\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)', api)
-        names.append(link.group(1) if link else api)
+        if not link:
+            raise Exception(f'README Relevant API malformed Markdown link: "{api}".')
+        names.append(link.group(1))
     return sorted(names)
 
 
