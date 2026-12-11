@@ -92,7 +92,12 @@ def parse_apis(apis_string: str) -> List[str]:
     apis = list(filter(bool, apis_string.splitlines()))
     if not apis:
         raise Exception('README Relevant API parse failure!')
-    return sorted([api.lstrip('*- ').rstrip() for api in apis])
+    names = []
+    for api in apis:
+        api = api.lstrip('*- ').rstrip()
+        link = re.fullmatch(r'\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)', api)
+        names.append(link.group(1) if link else api)
+    return sorted(names)
 
 
 def parse_tags(tags_string: str) -> List[str]:
