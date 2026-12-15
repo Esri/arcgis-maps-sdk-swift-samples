@@ -17,7 +17,7 @@
         "upstream trace",
         "utility network",
         "validate consistency",
-        "GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
+        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "ServiceGeodatabase",
         "UtilityAssetType",
         "UtilityDomainNetwork",
@@ -30,8 +30,8 @@
         "UtilityTier",
         "UtilityTraceConfiguration",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
-        "UtilityTraceType",
         "UtilityTraversability"
     ],
     "redirect_from": [],

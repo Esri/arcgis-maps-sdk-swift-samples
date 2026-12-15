@@ -23,7 +23,7 @@
         "vision",
         "visual impairment",
         "Basemap",
-        "BasemapStyle",
+        "Basemap.Style",
         "Map"
     ],
     "redirect_from": [],
