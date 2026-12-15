@@ -42,9 +42,9 @@ Choose phases to be included in the report. Tap "Run" to initiate a downstream t
 * [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
 * [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
 * [UtilityTraceFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytracefunction)
+* [UtilityTraceParameters.TraceType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/)
 * [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
 * [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
-* [UtilityTraceParameters.TraceType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/)
 * [UtilityTraversability](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraversability)
 
 ## Tags
