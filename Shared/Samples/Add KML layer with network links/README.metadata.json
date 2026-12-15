@@ -8,18 +8,18 @@
     "keywords": [
         "keyhole",
         "KML",
-        "KMLDataset",
-        "KMLDataset.networkLinkMessages",
-        "KMLLayer"
         "KMZ",
         "network link",
         "network link control",
-        "OGC"
+        "OGC",
+        "KMLDataset.networkLinkMessages",
+        "KMLDataset",
+        "KMLLayer"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "KMLDataset",
         "KMLDataset.networkLinkMessages",
+        "KMLDataset",
         "KMLLayer"
     ],
     "snippets": [
