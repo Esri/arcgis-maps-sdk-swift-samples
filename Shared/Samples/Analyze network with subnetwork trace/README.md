@@ -50,8 +50,8 @@ Example barrier conditions for the default dataset:
 * [UtilityTraceConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceconfiguration)
 * [UtilityTraceOrCondition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceorcondition)
 * [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
-* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 * [UtilityTraceParameters.TraceType.subnetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/subnetwork)
+* [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 * [UtilityTraversability](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraversability)
 
 ## About the data

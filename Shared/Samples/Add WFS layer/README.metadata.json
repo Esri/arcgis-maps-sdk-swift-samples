@@ -6,24 +6,24 @@
         "add-wfs-layer.png"
     ],
     "keywords": [
-        "OGC",
-        "WFS",
         "browse",
         "catalog",
         "feature",
+        "FeatureLayer",
         "interaction cache",
         "layers",
+        "MapView.onNavigatingChanged(perform:)",
+        "OGC",
         "service",
         "web",
-        "FeatureLayer",
-        "MapView.onNavigatingChanged(action:)",
+        "WFS",
         "WFSFeatureTable",
         "WFSFeatureTable.populateFromService(using:clearCache:outFields:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "FeatureLayer",
-        "MapView.onNavigatingChanged(action:)",
+        "MapView.onNavigatingChanged(perform:)",
         "WFSFeatureTable",
         "WFSFeatureTable.populateFromService(using:clearCache:outFields:)"
     ],
