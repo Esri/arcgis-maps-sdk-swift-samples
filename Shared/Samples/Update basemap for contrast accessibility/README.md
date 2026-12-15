@@ -26,8 +26,8 @@ Switch to manual mode to choose Light, Dark, High Contrast Light, or High Contra
 
 ## Relevant API
 
-* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
 * [Basemap.Style](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap/style)
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
 * [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 
 ## About the data
