@@ -23,7 +23,7 @@
         "FeatureLayer",
         "WFSFeatureTable",
         "WFSFeatureTable.axisOrder",
-        "WFSFeatureTable.populateFromService"
+        "WFSFeatureTable.populateFromService(using:clearCache:outFields:)"
     ],
     "snippets": [
         "ShowWFSLayerWithXMLQueryView.swift"

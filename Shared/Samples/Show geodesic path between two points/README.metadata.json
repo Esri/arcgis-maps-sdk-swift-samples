@@ -16,8 +16,8 @@
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "GeometryEngine.geodeticDensify(_:maxSegmentLength:lengthUnit:curveType:)",
-        "GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)",
+        "static GeometryEngine.geodeticDensify(_:maxSegmentLength:lengthUnit:curveType:)",
+        "static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)",
         "MapView.onSingleTapGesture(perform:)"
     ],
     "snippets": [

@@ -16,9 +16,9 @@
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.PopupView",
         "IdentifyLayerResult",
-        "Map",
-        "PopupView"
+        "Map"
     ],
     "snippets": [
         "ShowPopupView.swift"

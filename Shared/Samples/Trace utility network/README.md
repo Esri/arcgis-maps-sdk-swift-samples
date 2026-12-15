@@ -34,8 +34,8 @@ Tap "Start a new trace" to select the type of trace using the confirmation dialo
 
 ## Relevant API
 
-* [static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
 * [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
+* [static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
 * [UtilityAssetType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassettype)
 * [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
 * [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)

@@ -36,8 +36,8 @@
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "ServiceGeodatabase",
+        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "UtilityAssetType",
         "UtilityDomainNetwork",
         "UtilityElement",
@@ -50,7 +50,7 @@
         "UtilityTraceConfiguration",
         "UtilityTraceParameters",
         "UtilityTraceResult",
-        "UtilityTraceType",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraversability"
     ],
     "snippets": [

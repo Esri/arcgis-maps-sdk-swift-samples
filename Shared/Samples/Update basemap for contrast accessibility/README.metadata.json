@@ -29,7 +29,7 @@
     "redirect_from": [],
     "relevant_apis": [
         "Basemap",
-        "BasemapStyle",
+        "Basemap.Style",
         "Map"
     ],
     "snippets": [

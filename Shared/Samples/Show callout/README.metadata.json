@@ -19,7 +19,7 @@
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "LocationCalloutPlacement",
+        "CalloutPlacement",
         "MapView.callout(placement:content:)"
     ],
     "snippets": [
