@@ -24,8 +24,8 @@ The sample initializes showing the "Navigation" 3D Basemap. Tap the "Filter" but
 ## Relevant API
 
 * [ArcGISSceneLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisscenelayer)
-* [SceneLayerPolygonFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scenelayerpolygonfilter)
 * [SceneLayerPolygonFilter.SpatialRelationship.contains](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scenelayerpolygonfilter/spatialrelationship-swift.enum/contains)
+* [SceneLayerPolygonFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scenelayerpolygonfilter)
 
 ## About the data
 

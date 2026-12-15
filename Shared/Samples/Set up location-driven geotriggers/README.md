@@ -26,8 +26,8 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 
 * [ArcadeExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadeexpression)
 * [FeatureFenceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurefenceparameters)
-* [FenceGeotrigger](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotrigger)
 * [FenceGeotrigger.RuleType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotrigger/ruletype-swift.enum/)
+* [FenceGeotrigger](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotrigger)
 * [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/fencegeotriggernotificationinfo)
 * [GeoElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoelement)
 * [Geotrigger](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geotrigger)

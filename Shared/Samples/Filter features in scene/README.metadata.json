@@ -16,13 +16,13 @@
         "polygon",
         "ArcGISSceneLayer",
         "SceneLayerPolygonFilter",
-        "SceneLayerPolygonFilter.SpatialRelationship"
+        "SceneLayerPolygonFilter.SpatialRelationship.contains"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISSceneLayer",
         "SceneLayerPolygonFilter",
-        "SceneLayerPolygonFilter.SpatialRelationship"
+        "SceneLayerPolygonFilter.SpatialRelationship.contains"
     ],
     "snippets": [
         "FilterFeaturesInSceneView.swift"

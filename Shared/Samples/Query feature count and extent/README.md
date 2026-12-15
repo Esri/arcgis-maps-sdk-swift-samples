@@ -32,9 +32,9 @@ Counting features in the current extent:
 * [FeatureTable.queryFeatureCount(using:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featuretable/queryfeaturecount(using:))
 * [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
 * [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
-* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
 * [QueryParameters.geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/geometry)
 * [QueryParameters.spatialRelationship](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters/spatialrelationship)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
 * [SpatialRelationship](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/spatialrelationship)
 
 ## About the data

@@ -6,20 +6,20 @@
         "add-kml-layer-with-network-links.png"
     ],
     "keywords": [
-        "keyhole",
         "KML",
         "KMZ",
+        "OGC",
+        "keyhole",
         "network link",
         "network link control",
-        "OGC",
-        "KMLDataset.networkLinkMessages",
         "KMLDataset",
+        "KMLDataset.networkLinkMessages",
         "KMLLayer"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "KMLDataset.networkLinkMessages",
         "KMLDataset",
+        "KMLDataset.networkLinkMessages",
         "KMLLayer"
     ],
     "snippets": [

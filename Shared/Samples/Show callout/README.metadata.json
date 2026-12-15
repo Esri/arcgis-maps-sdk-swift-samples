@@ -14,7 +14,7 @@
         "info window",
         "popup",
         "tap",
-        "LocationCalloutPlacement",
+        "CalloutPlacement",
         "MapView.callout(placement:content:)"
     ],
     "redirect_from": [],

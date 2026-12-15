@@ -28,8 +28,8 @@ Pan and zoom around the map. Observe graphics that show utility associations bet
 
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 * [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
-* [UtilityAssociation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation)
 * [UtilityAssociation.Kind](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation/kind-swift.enum/)
+* [UtilityAssociation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation)
 * [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
 
 ## About the data

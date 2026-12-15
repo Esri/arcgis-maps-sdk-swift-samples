@@ -30,8 +30,8 @@
         "UtilityTier",
         "UtilityTraceConfiguration",
         "UtilityTraceFunction",
-        "UtilityTraceParameters.TraceType",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
         "UtilityTraversability"
     ],
@@ -51,8 +51,8 @@
         "UtilityTier",
         "UtilityTraceConfiguration",
         "UtilityTraceFunction",
-        "UtilityTraceParameters.TraceType",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
         "UtilityTraversability"
     ],

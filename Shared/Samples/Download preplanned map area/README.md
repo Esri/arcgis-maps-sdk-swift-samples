@@ -29,9 +29,9 @@ Select a preplanned map area by tapping the "Select Map" button and selecting on
 ## Relevant API
 
 * [DownloadPreplannedOfflineMapResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/downloadpreplannedofflinemapresult)
-* [OfflineMapTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask)
 * [OfflineMapTask.makeDefaultDownloadPreplannedOfflineMapParameters(preplannedMapArea:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask/makedefaultdownloadpreplannedofflinemapparameters(preplannedmaparea:))
 * [OfflineMapTask.makeDownloadPreplannedOfflineMapJob(parameters:downloadDirectory:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask/makedownloadpreplannedofflinemapjob(parameters:downloaddirectory:))
+* [OfflineMapTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemaptask)
 * [PreplannedMapArea](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/preplannedmaparea)
 
 ## About the data

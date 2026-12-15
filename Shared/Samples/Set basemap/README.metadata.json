@@ -8,15 +8,15 @@
     "keywords": [
         "basemap",
         "map",
+        "ArcGISToolkit.BasemapGallery",
         "Basemap.Style",
-        "BasemapGallery",
         "Map",
         "MapView"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.BasemapGallery",
         "Basemap.Style",
-        "BasemapGallery",
         "Map",
         "MapView"
     ],

@@ -21,13 +21,13 @@ The sample will load the KMZ file from ArcGIS Online. When a tour is found, the 
 
 ## Relevant API
 
-* [KMLTour](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltour)
 * [KMLTour.Status](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltour/status-swift.enum/)
-* [KMLTourController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltourcontroller)
+* [KMLTour](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltour)
 * [KMLTourController.pause()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltourcontroller/pause())
 * [KMLTourController.play()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltourcontroller/play())
 * [KMLTourController.reset()](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltourcontroller/reset())
 * [KMLTourController.tour](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltourcontroller/tour)
+* [KMLTourController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltourcontroller)
 
 ## Offline data
 

@@ -12,18 +12,18 @@
         "visibility analysis",
         "AnalysisOverlay",
         "ExploratoryGeoElementLineOfSight",
-        "ExploratoryGeoElementLineOfSight.TargetVisibility"
-    ],
-    "redirect_from": [
-        "/swift/sample-code/show-line-of-sight-between-geoelements/"
+        "ExploratoryGeoElementLineOfSight.TargetVisibility.visible"
     ],
     "offline_data": [
         "3af5cfec0fd24dac8d88aea679027cb9"
     ],
+    "redirect_from": [
+        "/swift/sample-code/show-line-of-sight-between-geoelements/"
+    ],
     "relevant_apis": [
         "AnalysisOverlay",
         "ExploratoryGeoElementLineOfSight",
-        "ExploratoryGeoElementLineOfSight.TargetVisibility"
+        "ExploratoryGeoElementLineOfSight.TargetVisibility.visible"
     ],
     "snippets": [
         "ShowExploratoryLineOfSightBetweenGeoelementsView.swift"

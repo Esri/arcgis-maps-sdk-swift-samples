@@ -6,6 +6,7 @@
         "update-basemap-for-contrast-accessibility.png"
     ],
     "keywords": [
+        "WCAG",
         "accessibility",
         "accessible",
         "basemap",
@@ -21,15 +22,14 @@
         "readability",
         "vision",
         "visual impairment",
-        "WCAG",
-        "Basemap.Style",
         "Basemap",
+        "Basemap.Style",
         "Map"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "Basemap.Style",
         "Basemap",
+        "Basemap.Style",
         "Map"
     ],
     "snippets": [

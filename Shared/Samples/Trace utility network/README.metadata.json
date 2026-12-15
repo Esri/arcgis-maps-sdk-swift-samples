@@ -18,7 +18,6 @@
         "utility network",
         "validate consistency",
         "ServiceGeodatabase",
-        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "UtilityAssetType",
         "UtilityDomainNetwork",
         "UtilityElement",
@@ -29,15 +28,15 @@
         "UtilityTerminal",
         "UtilityTier",
         "UtilityTraceConfiguration",
-        "UtilityTraceParameters.TraceType",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
-        "UtilityTraversability"
+        "UtilityTraversability",
+        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ServiceGeodatabase",
-        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "UtilityAssetType",
         "UtilityDomainNetwork",
         "UtilityElement",
@@ -48,10 +47,11 @@
         "UtilityTerminal",
         "UtilityTier",
         "UtilityTraceConfiguration",
-        "UtilityTraceParameters.TraceType",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
-        "UtilityTraversability"
+        "UtilityTraversability",
+        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)"
     ],
     "snippets": [
         "TraceUtilityNetworkView.swift",

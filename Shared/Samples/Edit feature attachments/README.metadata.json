@@ -14,7 +14,7 @@
         "image",
         "picture",
         "ArcGISFeature.deleteAttachment(_:)",
-        "Attachments",
+        "Attachment",
         "FeatureLayer",
         "ServiceFeatureTable",
         "ServiceFeatureTable.applyEdits()"
@@ -22,7 +22,7 @@
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISFeature.deleteAttachment(_:)",
-        "Attachments",
+        "Attachment",
         "FeatureLayer",
         "ServiceFeatureTable",
         "ServiceFeatureTable.applyEdits()"

@@ -10,15 +10,15 @@
         "distance",
         "geodesic",
         "geodetic",
-        "GeometryEngine.geodeticDensify(_:maxSegmentLength:lengthUnit:curveType:)",
-        "GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)",
-        "MapView.onSingleTapGesture(perform:)"
+        "MapView.onSingleTapGesture(perform:)",
+        "static GeometryEngine.geodeticDensify(_:maxSegmentLength:lengthUnit:curveType:)",
+        "static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "MapView.onSingleTapGesture(perform:)",
         "static GeometryEngine.geodeticDensify(_:maxSegmentLength:lengthUnit:curveType:)",
-        "static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)",
-        "MapView.onSingleTapGesture(perform:)"
+        "static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)"
     ],
     "snippets": [
         "ShowGeodesicPathBetweenTwoPointsView.swift"

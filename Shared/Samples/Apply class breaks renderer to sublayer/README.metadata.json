@@ -14,14 +14,14 @@
         "symbology",
         "visualization",
         "ArcGISMapImageLayer",
-        "ArcGISMapImageSubLayer",
+        "ArcGISMapImageSublayer",
         "ClassBreak",
         "ClassBreaksRenderer"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISMapImageLayer",
-        "ArcGISMapImageSubLayer",
+        "ArcGISMapImageSublayer",
         "ClassBreak",
         "ClassBreaksRenderer"
     ],

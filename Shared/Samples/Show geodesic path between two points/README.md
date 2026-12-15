@@ -22,9 +22,9 @@ Click anywhere on the map. A line graphic will display the geodesic line between
 
 ## Relevant API
 
+* [MapView.onSingleTapGesture(perform:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/onsingletapgesture(perform:))
 * [static GeometryEngine.geodeticDensify(_:maxSegmentLength:lengthUnit:curveType:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/geodeticdensify(_:maxsegmentlength:lengthunit:curvetype:))
 * [static GeometryEngine.geodeticDistance(from:to:distanceUnit:azimuthUnit:curveType:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/geodeticdistance(from:to:distanceunit:azimuthunit:curvetype:))
-* [MapView.onSingleTapGesture(perform:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/onsingletapgesture(perform:))
 
 ## About the data
 

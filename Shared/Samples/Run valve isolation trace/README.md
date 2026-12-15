@@ -44,8 +44,8 @@ Tap on one or more features to use as filter barriers or create and set the conf
 * [ServiceGeodatabase](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicegeodatabase)
 * [static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/polyline(_:fractionallengthclosestto:tolerance:))
 * [UtilityCategory](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategory)
-* [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
 * [UtilityCategoryComparison.Operator](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison/operator-swift.enum/)
+* [UtilityCategoryComparison](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitycategorycomparison)
 * [UtilityDomainNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitydomainnetwork)
 * [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
 * [UtilityElementTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelementtraceresult)
@@ -54,8 +54,8 @@ Tap on one or more features to use as filter barriers or create and set the conf
 * [UtilityTerminal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityterminal)
 * [UtilityTier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytier)
 * [UtilityTraceFilter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytracefilter)
-* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
 * [UtilityTraceParameters.TraceType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters/tracetype-swift.enum/)
+* [UtilityTraceParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceparameters)
 * [UtilityTraceResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitytraceresult)
 
 ## About the data

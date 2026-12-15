@@ -26,10 +26,10 @@ Adjust the heading and pitch sliders to rotate the cone.
 * [Graphic.attributes](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic/attributes)
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 * [LayerSceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layersceneproperties)
+* [Renderer.sceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderer/sceneproperties)
 * [RendererSceneProperties.headingExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/headingexpression)
 * [RendererSceneProperties.pitchExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderersceneproperties/pitchexpression)
 * [SimpleRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplerenderer)
-* [Renderer.sceneProperties](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderer/sceneproperties)
 
 ## Tags
 

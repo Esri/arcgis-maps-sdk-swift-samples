@@ -31,10 +31,10 @@ Use the buttons in the toolbar to undo or redo changes made to the geometry and 
 ## Relevant API
 
 * [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
-* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
 * [GeometryEditor.interactionPreviews](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor/interactionpreviews)
-* [GeometryEditorInteractionPreview](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorinteractionpreview)
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
 * [GeometryEditorInteractionPreview.InteractionType](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorinteractionpreview/interactiontype-swift.enum/)
+* [GeometryEditorInteractionPreview](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditorinteractionpreview)
 * [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
 * [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
 

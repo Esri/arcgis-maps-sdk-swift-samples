@@ -22,7 +22,7 @@
         "RouteParameters.setStops(_:)",
         "RouteResult",
         "RouteTask",
-        "RouteTask.createDefaultParameters()",
+        "RouteTask.makeDefaultParameters()",
         "RouteTask.solveRoute(routeParameters:)",
         "Stop"
     ],
@@ -34,7 +34,7 @@
         "RouteParameters.setStops(_:)",
         "RouteResult",
         "RouteTask",
-        "RouteTask.createDefaultParameters()",
+        "RouteTask.makeDefaultParameters()",
         "RouteTask.solveRoute(routeParameters:)",
         "Stop"
     ],

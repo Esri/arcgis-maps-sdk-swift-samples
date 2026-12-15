@@ -25,8 +25,8 @@ An exploratory line of sight will display between a point on the Empire State Bu
 ## Relevant API
 
 * [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
-* [ExploratoryGeoElementLineOfSight](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorygeoelementlineofsight)
 * [ExploratoryGeoElementLineOfSight.TargetVisibility.visible](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorylineofsight/targetvisibility-swift.enum/visible/)
+* [ExploratoryGeoElementLineOfSight](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorygeoelementlineofsight)
 
 ## Offline data
 

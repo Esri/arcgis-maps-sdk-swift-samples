@@ -14,8 +14,8 @@
         "GenerateOfflineMapParameters",
         "GenerateOfflineMapResult",
         "OfflineMapTask",
-        "OfflineMapTask.makeDefaultGenerateOfflineMapParameters(areaOfInterest:)",
-        "OfflineMapTask.makeGenerateOfflineMapJob(parameters:downloadDirectory:)",
+        "OfflineMapTask.makeDefaultGenerateOfflineMapParameters(areaOfInterest:minScale:maxScale:)",
+        "OfflineMapTask.makeGenerateOfflineMapJob(parameters:downloadDirectory:overrides:)",
         "PortalItem"
     ],
     "redirect_from": [],
@@ -24,8 +24,8 @@
         "GenerateOfflineMapParameters",
         "GenerateOfflineMapResult",
         "OfflineMapTask",
-        "OfflineMapTask.makeDefaultGenerateOfflineMapParameters(areaOfInterest:)",
-        "OfflineMapTask.makeGenerateOfflineMapJob(parameters:downloadDirectory:)",
+        "OfflineMapTask.makeDefaultGenerateOfflineMapParameters(areaOfInterest:minScale:maxScale:)",
+        "OfflineMapTask.makeGenerateOfflineMapJob(parameters:downloadDirectory:overrides:)",
         "PortalItem"
     ],
     "snippets": [

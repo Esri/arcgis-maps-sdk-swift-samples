@@ -15,8 +15,8 @@
         "GeographicTransformation",
         "GeographicTransformationStep",
         "GeometryEngine",
-        "GeometryEngine.project(_:into:datumTransformation:)",
-        "TransformationCatalog"
+        "TransformationCatalog",
+        "static GeometryEngine.project(_:into:datumTransformation:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
@@ -24,8 +24,8 @@
         "GeographicTransformation",
         "GeographicTransformationStep",
         "GeometryEngine",
-        "GeometryEngine.project(_:into:datumTransformation:)",
-        "TransformationCatalog"
+        "TransformationCatalog",
+        "static GeometryEngine.project(_:into:datumTransformation:)"
     ],
     "snippets": [
         "ListSpatialReferenceTransformationsView.swift",

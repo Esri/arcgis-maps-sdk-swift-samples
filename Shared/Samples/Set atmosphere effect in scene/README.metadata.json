@@ -9,15 +9,15 @@
         "atmosphere",
         "horizon",
         "sky",
-        "AtmosphereEffect",
         "Scene",
-        "SceneView"
+        "SceneView",
+        "SceneView.AtmosphereEffect"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "AtmosphereEffect",
         "Scene",
-        "SceneView"
+        "SceneView",
+        "SceneView.AtmosphereEffect"
     ],
     "snippets": [
         "SetAtmosphereEffectInSceneView.swift"

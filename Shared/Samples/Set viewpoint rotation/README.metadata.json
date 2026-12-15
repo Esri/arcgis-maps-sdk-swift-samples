@@ -10,8 +10,8 @@
         "rotation",
         "toolkit",
         "viewpoint",
-        "ArcGIS.MapView",
-        "ArcGISToolkit.Compass"
+        "ArcGISToolkit.Compass",
+        "MapView"
     ],
     "redirect_from": [],
     "relevant_apis": [

@@ -22,8 +22,8 @@
         "variance",
         "ServiceFeatureTable",
         "StatisticDefinition",
+        "StatisticDefinition.StatisticType",
         "StatisticRecord",
-        "StatisticType",
         "StatisticsQueryParameters",
         "StatisticsQueryResult"
     ],
@@ -31,8 +31,8 @@
     "relevant_apis": [
         "ServiceFeatureTable",
         "StatisticDefinition",
+        "StatisticDefinition.StatisticType",
         "StatisticRecord",
-        "StatisticType",
         "StatisticsQueryParameters",
         "StatisticsQueryResult"
     ],

@@ -14,7 +14,7 @@
         "utility network",
         "SubtypeFeatureLayer",
         "UtilityAssociation",
-        "UtilityAssociation.Kind",
+        "UtilityAssociation.Kind.connectivity",
         "UtilityElement",
         "UtilityNetwork"
     ],
@@ -22,7 +22,7 @@
     "relevant_apis": [
         "SubtypeFeatureLayer",
         "UtilityAssociation",
-        "UtilityAssociation.Kind",
+        "UtilityAssociation.Kind.connectivity",
         "UtilityElement",
         "UtilityNetwork"
     ],

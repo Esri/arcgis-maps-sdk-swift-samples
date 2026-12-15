@@ -24,8 +24,8 @@ Tap an area of the raster to identify it and see the raw raster cell information
 
 * [GeoViewProxy](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoviewproxy)
 * [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
-* [RasterCell](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rastercell)
 * [RasterCell.attributes](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rastercell/attributes)
+* [RasterCell](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rastercell)
 * [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## About the data

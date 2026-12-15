@@ -14,7 +14,7 @@
         "GeometryEditor",
         "GeometryEditor.interactionPreviews",
         "GeometryEditorInteractionPreview",
-        "GeometryEditorInteractionType",
+        "GeometryEditorInteractionPreview.InteractionType",
         "Graphic",
         "GraphicsOverlay"
     ],
@@ -24,7 +24,7 @@
         "GeometryEditor",
         "GeometryEditor.interactionPreviews",
         "GeometryEditorInteractionPreview",
-        "GeometryEditorInteractionType",
+        "GeometryEditorInteractionPreview.InteractionType",
         "Graphic",
         "GraphicsOverlay"
     ],

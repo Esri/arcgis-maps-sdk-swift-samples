@@ -18,21 +18,21 @@
         "visualization",
         "visualize",
         "world-scale",
+        "ArcGISToolkit.WorldScaleSceneView",
         "GeometryEditor",
         "GraphicsOverlay",
         "MultilayerPolylineSymbol",
         "SolidStrokeSymbolLayer",
-        "Surface",
-        "WorldScaleSceneView"
+        "Surface"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.WorldScaleSceneView",
         "GeometryEditor",
         "GraphicsOverlay",
         "MultilayerPolylineSymbol",
         "SolidStrokeSymbolLayer",
-        "Surface",
-        "WorldScaleSceneView"
+        "Surface"
     ],
     "snippets": [
         "AugmentRealityToShowHiddenInfrastructureView.swift",
