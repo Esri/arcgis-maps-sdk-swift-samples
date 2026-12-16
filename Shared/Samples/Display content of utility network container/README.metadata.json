@@ -14,7 +14,7 @@
         "utility network",
         "SubtypeFeatureLayer",
         "UtilityAssociation",
-        "UtilityAssociation.Kind.connectivity",
+        "UtilityAssociation.Kind",
         "UtilityElement",
         "UtilityNetwork"
     ],
