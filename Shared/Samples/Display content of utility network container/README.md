@@ -31,7 +31,7 @@ Tap a container feature to show all features inside the container. The container
 ## Relevant API
 
 * [SubtypeFeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/subtypefeaturelayer)
-* [UtilityAssociation.Kind.connectivity](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation/kind-swift.enum/)
+* [UtilityAssociation.Kind](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation/kind-swift.enum/)
 * [UtilityAssociation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityassociation)
 * [UtilityElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilityelement)
 * [UtilityNetwork](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/utilitynetwork)
