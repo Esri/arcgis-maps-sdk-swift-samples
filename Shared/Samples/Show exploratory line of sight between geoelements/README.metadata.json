@@ -12,7 +12,7 @@
         "visibility analysis",
         "AnalysisOverlay",
         "ExploratoryGeoElementLineOfSight",
-        "ExploratoryGeoElementLineOfSight.TargetVisibility.visible"
+        "ExploratoryGeoElementLineOfSight.TargetVisibility"
     ],
     "offline_data": [
         "3af5cfec0fd24dac8d88aea679027cb9"
