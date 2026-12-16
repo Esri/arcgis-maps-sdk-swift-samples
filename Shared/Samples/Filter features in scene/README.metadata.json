@@ -22,7 +22,7 @@
     "relevant_apis": [
         "ArcGISSceneLayer",
         "SceneLayerPolygonFilter",
-        "SceneLayerPolygonFilter.SpatialRelationship.contains"
+        "SceneLayerPolygonFilter.SpatialRelationship"
     ],
     "snippets": [
         "FilterFeaturesInSceneView.swift"
