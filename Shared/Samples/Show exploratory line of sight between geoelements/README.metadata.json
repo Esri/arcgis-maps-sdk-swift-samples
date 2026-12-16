@@ -23,7 +23,7 @@
     "relevant_apis": [
         "AnalysisOverlay",
         "ExploratoryGeoElementLineOfSight",
-        "ExploratoryGeoElementLineOfSight.TargetVisibility.visible"
+        "ExploratoryGeoElementLineOfSight.TargetVisibility"
     ],
     "snippets": [
         "ShowExploratoryLineOfSightBetweenGeoelementsView.swift"
