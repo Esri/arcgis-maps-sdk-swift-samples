@@ -22,7 +22,7 @@
     "relevant_apis": [
         "SubtypeFeatureLayer",
         "UtilityAssociation",
-        "UtilityAssociation.Kind.connectivity",
+        "UtilityAssociation.Kind",
         "UtilityElement",
         "UtilityNetwork"
     ],
