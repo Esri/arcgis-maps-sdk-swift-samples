@@ -16,7 +16,7 @@
         "polygon",
         "ArcGISSceneLayer",
         "SceneLayerPolygonFilter",
-        "SceneLayerPolygonFilter.SpatialRelationship.contains"
+        "SceneLayerPolygonFilter.SpatialRelationship"
     ],
     "redirect_from": [],
     "relevant_apis": [
