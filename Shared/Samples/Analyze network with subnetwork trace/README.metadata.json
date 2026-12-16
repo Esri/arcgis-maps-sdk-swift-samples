@@ -56,7 +56,7 @@
         "UtilityTraceConfiguration",
         "UtilityTraceOrCondition",
         "UtilityTraceParameters",
-        "UtilityTraceParameters.TraceType.subnetwork",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
         "UtilityTraversability"
     ],
