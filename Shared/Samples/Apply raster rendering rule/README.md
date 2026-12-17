@@ -23,9 +23,9 @@ Open the sample and use the picker to select a rendering rule.
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
-* RenderingRule
+* [ImageServiceRaster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/imageserviceraster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
+* [RenderingRule](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/renderingrule)
 
 ## About the data
 

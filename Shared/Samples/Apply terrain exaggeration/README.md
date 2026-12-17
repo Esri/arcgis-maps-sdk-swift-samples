@@ -22,9 +22,9 @@ Use the stepper to update terrain exaggeration.
 
 ## Relevant API
 
-* ArcGISTiledElevationSource
-* Scene
-* Surface
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgistiledelevationsource)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
 
 ## Tags
 

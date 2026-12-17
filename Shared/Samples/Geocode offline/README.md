@@ -19,10 +19,10 @@ Type the address in the search bar or tap the arrow button in the toolbar and se
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geocodeparameters)
+* [GeocodeResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geocoderesult)
+* [LocatorTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locatortask)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/reversegeocodeparameters)
 
 ## Offline data
 

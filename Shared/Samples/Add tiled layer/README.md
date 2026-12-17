@@ -21,10 +21,10 @@ Open the sample to view the "World Topographic Map" tile layer as the basemap.
 
 ## Relevant API
 
-* ArcGISTiledLayer
-* Basemap
-* Map
-* MapView
+* [ArcGISTiledLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgistiledlayer)
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## About the data
 

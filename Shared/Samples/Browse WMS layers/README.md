@@ -24,10 +24,10 @@ WMS services often contain many layers and sublayers. Presenting the layers and 
 
 ## Relevant API
 
-* WMSLayer
-* WMSLayerInfo
-* WMSService
-* WMSServiceInfo
+* [WMSLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmslayer)
+* [WMSLayerInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmslayerinfo)
+* [WMSService](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmsservice)
+* [WMSServiceInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wmsserviceinfo)
 
 ## About the data
 

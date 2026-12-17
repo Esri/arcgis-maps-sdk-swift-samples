@@ -24,11 +24,11 @@ The ArcGIS map image layer will reproject into the spatial reference set to the 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* Basemap
-* Map
-* MapView
-* SpatialReference
+* [ArcGISMapImageLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgismapimagelayer)
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [SpatialReference](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/spatialreference)
 
 ## About the data
 

@@ -21,8 +21,8 @@ Tap a point on the map to see three values: unprojected point, projected with th
 
 ## Relevant API
 
-* GeographicTransformation
-* GeographicTransformationStep
+* [GeographicTransformation](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geographictransformation)
+* [GeographicTransformationStep](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geographictransformationstep)
 
 ## About the data
 

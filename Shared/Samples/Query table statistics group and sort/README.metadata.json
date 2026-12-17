@@ -3,8 +3,8 @@
     "description": "Query a feature table for statistics, grouping and sorting by different fields.",
     "ignore": false,
     "images": [
-       "query-table-statistics-group-and-sort-1.png",
-       "query-table-statistics-group-and-sort-2.png"
+        "query-table-statistics-group-and-sort-1.png",
+        "query-table-statistics-group-and-sort-2.png"
     ],
     "keywords": [
         "correlation",
@@ -20,8 +20,8 @@
         "QueryParameters",
         "ServiceFeatureTable",
         "StatisticDefinition",
+        "StatisticDefinition.StatisticType",
         "StatisticRecord",
-        "StatisticType",
         "StatisticsQueryParameters",
         "StatisticsQueryResult"
     ],
@@ -32,8 +32,8 @@
         "QueryParameters",
         "ServiceFeatureTable",
         "StatisticDefinition",
+        "StatisticDefinition.StatisticType",
         "StatisticRecord",
-        "StatisticType",
         "StatisticsQueryParameters",
         "StatisticsQueryResult"
     ],

@@ -27,12 +27,12 @@ When the sample loads, it will display an offline map, check for available updat
 
 ## Relevant API
 
-* MobileMapPackage
-* OfflineMapSyncJob
-* OfflineMapSyncParameters
-* OfflineMapSyncResult
-* OfflineMapSyncTask
-* OfflineMapUpdatesInfo
+* [MobileMapPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mobilemappackage)
+* [OfflineMapSyncJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemapsyncjob)
+* [OfflineMapSyncParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemapsyncparameters)
+* [OfflineMapSyncResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemapsyncresult)
+* [OfflineMapSyncTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemapsynctask)
+* [OfflineMapUpdatesInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/offlinemapupdatesinfo)
 
 ## About the data
 

@@ -21,11 +21,11 @@ When the sample loads, note the map is opened at the initial viewpoint that is s
 
 ## Relevant API
 
-* Envelope
-* Map
-* MapView
-* Point
-* Viewpoint
+* [Envelope](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/envelope)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
+* [Viewpoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewpoint)
 
 ## Tags
 

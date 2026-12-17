@@ -23,11 +23,11 @@ When the sample starts, the mosaic dataset raster is displayed in a map view and
 
 ## Relevant API
 
-* Map
-* MapView
-* MosaicDatasetRaster
-* RasterLayer
-* TimeAware
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [MosaicDatasetRaster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mosaicdatasetraster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
+* [TimeAware](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/timeaware)
 
 ## About the data
 

@@ -17,7 +17,6 @@
         "trace configuration",
         "trace filter",
         "utility network",
-        "GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "ServiceGeodatabase",
         "UtilityCategory",
         "UtilityCategoryComparison",
@@ -32,11 +31,11 @@
         "UtilityTraceFilter",
         "UtilityTraceParameters",
         "UtilityTraceParameters.TraceType",
-        "UtilityTraceResult"
+        "UtilityTraceResult",
+        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)",
         "ServiceGeodatabase",
         "UtilityCategory",
         "UtilityCategoryComparison",
@@ -51,7 +50,8 @@
         "UtilityTraceFilter",
         "UtilityTraceParameters",
         "UtilityTraceParameters.TraceType",
-        "UtilityTraceResult"
+        "UtilityTraceResult",
+        "static GeometryEngine.polyline(_:fractionalLengthClosestTo:tolerance:)"
     ],
     "snippets": [
         "RunValveIsolationTraceView.swift",

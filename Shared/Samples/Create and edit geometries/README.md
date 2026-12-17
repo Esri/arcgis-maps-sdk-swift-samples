@@ -26,12 +26,12 @@ When using the reticle vertex tool, you can move the map position of the reticle
 
 ## Relevant API
 
-* Geometry
-* GeometryBuilder
-* GeometryEditor
-* Graphic
-* GraphicsOverlay
-* MapView
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryBuilder](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometrybuilder)
+* [GeometryEditor](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryeditor)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Additional information
 

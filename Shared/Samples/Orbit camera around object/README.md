@@ -41,7 +41,7 @@ Toggle on the "Allow Camera Distance Interaction" switch to allow zooming in and
 
 ## Relevant API
 
-* OrbitGeoElementCameraController
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/orbitgeoelementcameracontroller)
 
 ## Tags
 

@@ -17,23 +17,23 @@
         "route",
         "routing",
         "world-scale",
+        "ArcGISToolkit.WorldScaleSceneView",
         "GeometryEngine",
         "LocationDataSource",
         "RouteResult",
         "RouteTask",
         "RouteTracker",
-        "Surface",
-        "WorldScaleSceneView"
+        "Surface"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.WorldScaleSceneView",
         "GeometryEngine",
         "LocationDataSource",
         "RouteResult",
         "RouteTask",
         "RouteTracker",
-        "Surface",
-        "WorldScaleSceneView"
+        "Surface"
     ],
     "snippets": [
         "AugmentRealityToNavigateRouteView.swift",

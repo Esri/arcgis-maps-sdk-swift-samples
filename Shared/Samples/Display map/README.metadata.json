@@ -8,13 +8,13 @@
     "keywords": [
         "basemap style",
         "map",
-        "BasemapStyle",
+        "Basemap.Style",
         "Map",
         "MapView"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "BasemapStyle",
+        "Basemap.Style",
         "Map",
         "MapView"
     ],

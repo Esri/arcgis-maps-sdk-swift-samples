@@ -3,26 +3,26 @@
     "description": "Identify features in a WMS layer and display the associated popup content.",
     "ignore": false,
     "images": [
-      "identify-features-in-wms-layer.png"
+        "identify-features-in-wms-layer.png"
     ],
     "keywords": [
         "OGC",
         "WMS",
         "web map service",
         "IdentifyLayerResult",
-        "IdentifyLayerResult.GeoElements",
-        "MapView.Identify",
+        "IdentifyLayerResult.geoElements",
+        "MapView.identify(on:screenPoint:tolerance:returnPopupsOnly:maximumResults:)",
         "WMSFeature",
-        "WMSFeature.Attributes",
+        "WMSFeature.attributes",
         "WMSLayer"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "IdentifyLayerResult",
-        "IdentifyLayerResult.GeoElements",
-        "MapView.Identify",
+        "IdentifyLayerResult.geoElements",
+        "MapView.identify(on:screenPoint:tolerance:returnPopupsOnly:maximumResults:)",
         "WMSFeature",
-        "WMSFeature.Attributes",
+        "WMSFeature.attributes",
         "WMSLayer"
     ],
     "snippets": [

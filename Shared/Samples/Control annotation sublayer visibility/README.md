@@ -25,9 +25,9 @@ Use the toggles to manually set "Open" and "Closed" annotation sublayers visibil
 
 ## Relevant API
 
-* AnnotationLayer
-* AnnotationSublayer
-* LayerContent
+* [AnnotationLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/annotationlayer)
+* [AnnotationSublayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/annotationsublayer)
+* [LayerContent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/layercontent)
 
 ## Offline data
 

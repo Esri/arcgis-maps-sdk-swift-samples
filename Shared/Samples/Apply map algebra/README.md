@@ -24,17 +24,17 @@ When the sample opens, it displays the source elevation raster. Tap the **Catego
 
 ## Relevant API
 
-* BooleanFieldFunction
-* Colormap
-* ColormapRenderer
-* ColorRamp
-* ContinuousField
-* ContinuousFieldFunction
-* DiscreteField
-* DiscreteFieldFunction
-* Raster
-* RasterLayer
-* StretchRenderer
+* [BooleanFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/booleanfieldfunction)
+* [Colormap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colormap)
+* [ColormapRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colormaprenderer)
+* [ColorRamp](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/colorramp)
+* [ContinuousField](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfield)
+* [ContinuousFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfieldfunction)
+* [DiscreteField](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/discretefield)
+* [DiscreteFieldFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/discretefieldfunction)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
+* [StretchRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stretchrenderer)
 
 ## About the data
 

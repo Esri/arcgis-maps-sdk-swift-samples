@@ -26,13 +26,13 @@ Interact with the controls to customize clustering feature reduction properties.
 
 ## Relevant API
 
-* AggregateGeoElement
-* ClassBreaksRenderer
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
-* Popup
+* [AggregateGeoElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/aggregategeoelement)
+* [ClassBreaksRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/classbreaksrenderer)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureReduction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurereduction)
+* [GeoElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoelement)
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
+* [Popup](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/popup)
 
 ## About the data
 

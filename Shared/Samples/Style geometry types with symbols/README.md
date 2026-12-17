@@ -26,13 +26,13 @@ Tap "Edit Styles" and select a geometry to edit with the picker. Use the control
 
 ## Relevant API
 
-* Geometry
-* Graphic
-* GraphicsOverlay
-* PictureMarkerSymbol
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [PictureMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/picturemarkersymbol)
+* [SimpleFillSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplefillsymbol)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplemarkersymbol)
 
 ## Tags
 

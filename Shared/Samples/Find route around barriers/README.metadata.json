@@ -21,12 +21,12 @@
         "Route",
         "Route.directionManeuvers",
         "Route.geometry",
-        "RouteParameters.clearPolygonBarriers",
+        "RouteParameters.clearPolygonBarriers())",
         "RouteParameters.findsBestSequence",
         "RouteParameters.preservesFirstStop",
         "RouteParameters.preservesLastStop",
         "RouteParameters.returnsDirections",
-        "RouteParameters.setPolygonBarriers",
+        "RouteParameters.setPolygonBarriers(_:)",
         "RouteResult",
         "RouteResult.routes",
         "RouteTask",
@@ -39,12 +39,12 @@
         "Route",
         "Route.directionManeuvers",
         "Route.geometry",
-        "RouteParameters.clearPolygonBarriers",
+        "RouteParameters.clearPolygonBarriers())",
         "RouteParameters.findsBestSequence",
         "RouteParameters.preservesFirstStop",
         "RouteParameters.preservesLastStop",
         "RouteParameters.returnsDirections",
-        "RouteParameters.setPolygonBarriers",
+        "RouteParameters.setPolygonBarriers(_:)",
         "RouteResult",
         "RouteResult.routes",
         "RouteTask",
@@ -52,8 +52,7 @@
     ],
     "snippets": [
         "FindRouteAroundBarriersView.swift",
-        "FindRouteAroundBarriersView.Model.swift",
-        "FindRouteAroundBarriersView.Views.swift"
+        "FindRouteAroundBarriersView.Model.swift"
     ],
     "title": "Find route around barriers"
 }

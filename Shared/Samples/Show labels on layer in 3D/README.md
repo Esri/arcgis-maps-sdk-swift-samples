@@ -24,12 +24,12 @@ Pan and zoom to explore the scene. Notice the labels showing installation dates 
 
 ## Relevant API
 
-* ArcadeLabelExpression
-* FeatureLayer
-* LabelDefinition
-* Scene
-* SceneView
-* TextSymbol
+* [ArcadeLabelExpression](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcadelabelexpression)
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [LabelDefinition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/labeldefinition)
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [TextSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/textsymbol)
 
 ## About the data
 

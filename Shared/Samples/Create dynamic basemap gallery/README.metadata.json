@@ -11,7 +11,7 @@
         "service",
         "style",
         "BasemapStyleInfo",
-        "BasemapStyleLanguageInfo",
+        "BasemapStyleLanguage",
         "BasemapStyleParameters",
         "BasemapStylesService",
         "BasemapStylesServiceInfo",
@@ -20,7 +20,7 @@
     "redirect_from": [],
     "relevant_apis": [
         "BasemapStyleInfo",
-        "BasemapStyleLanguageInfo",
+        "BasemapStyleLanguage",
         "BasemapStyleParameters",
         "BasemapStylesService",
         "BasemapStylesServiceInfo",

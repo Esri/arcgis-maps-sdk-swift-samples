@@ -18,15 +18,15 @@
         "smartcard",
         "store",
         "ArcGISEnvironment",
+        "ArcGISToolkit.Authenticator",
         "AuthenticationManager",
-        "Authenticator",
         "Portal"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISEnvironment",
+        "ArcGISToolkit.Authenticator",
         "AuthenticationManager",
-        "Authenticator",
         "Portal"
     ],
     "snippets": [

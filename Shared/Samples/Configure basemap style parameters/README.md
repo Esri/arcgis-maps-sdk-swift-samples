@@ -26,11 +26,11 @@ Pan and zoom to navigate the map to neighboring countries that use different alp
 
 ## Relevant API
 
-* Basemap
-* BasemapStyleLanguage
-* BasemapStyleParameters
-* Map
-* MapView
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [BasemapStyleLanguage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstylelanguage)
+* [BasemapStyleParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemapstyleparameters)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## About the data
 

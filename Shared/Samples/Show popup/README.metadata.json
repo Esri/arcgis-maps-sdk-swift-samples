@@ -10,15 +10,15 @@
         "feature layer",
         "popup",
         "web map",
+        "ArcGISToolkit.PopupView",
         "IdentifyLayerResult",
-        "Map",
-        "PopupView"
+        "Map"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.PopupView",
         "IdentifyLayerResult",
-        "Map",
-        "PopupView"
+        "Map"
     ],
     "snippets": [
         "ShowPopupView.swift"

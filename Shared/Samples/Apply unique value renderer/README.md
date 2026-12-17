@@ -23,12 +23,12 @@ Using the `UniqueValueRenderer`, separate symbols can be used to display feature
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [ServiceFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicefeaturetable)
+* [SimpleFillSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplefillsymbol)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [UniqueValue](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/uniquevalue)
+* [UniqueValueRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/uniquevaluerenderer)
 
 ## About the data
 

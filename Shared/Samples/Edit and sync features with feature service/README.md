@@ -25,14 +25,14 @@ Pan and zoom to position the red rectangle around the area you want to take offl
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureTable
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* GeodatabaseSyncTask
-* SyncGeodatabaseJob
-* SyncGeodatabaseParameters
-* SyncLayerOption
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [FeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featuretable)
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generategeodatabasejob)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/generategeodatabaseparameters)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geodatabasesynctask)
+* [SyncGeodatabaseJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/syncgeodatabasejob)
+* [SyncGeodatabaseParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/syncgeodatabaseparameters)
+* [SyncLayerOption](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/synclayeroption)
 
 ## Offline data
 

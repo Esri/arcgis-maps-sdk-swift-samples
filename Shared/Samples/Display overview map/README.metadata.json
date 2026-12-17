@@ -15,13 +15,13 @@
         "small scale",
         "toolkit",
         "view",
-        "MapView",
-        "OverviewMap"
+        "ArcGISToolkit.OverviewMap",
+        "MapView"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "MapView",
-        "OverviewMap"
+        "ArcGISToolkit.OverviewMap",
+        "MapView"
     ],
     "snippets": [
         "DisplayOverviewMapView.swift"

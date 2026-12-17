@@ -23,9 +23,9 @@ Configure a CQL query by setting the where clause, max features count, and time 
 
 ## Relevant API
 
-* OGCFeatureCollectionTable
-* QueryParameters
-* TimeExtent
+* [OGCFeatureCollectionTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/ogcfeaturecollectiontable)
+* [QueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/queryparameters)
+* [TimeExtent](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/timeextent)
 
 ## About the data
 

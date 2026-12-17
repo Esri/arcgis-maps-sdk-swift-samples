@@ -18,14 +18,14 @@
         "GeometryEngine",
         "Point",
         "SpatialReference",
-        "static GeometryEngine.project(_:into:)"
+        "static GeometryEngine.project(_:into:datumTransformation:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "GeometryEngine",
         "Point",
         "SpatialReference",
-        "static GeometryEngine.project(_:into:)"
+        "static GeometryEngine.project(_:into:datumTransformation:)"
     ],
     "snippets": [
         "ProjectGeometryView.swift"

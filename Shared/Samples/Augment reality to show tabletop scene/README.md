@@ -23,9 +23,9 @@ You'll see a feed from the camera when you open the sample. Tap on any flat, hor
 
 ## Relevant API
 
-* SceneView
-* Surface
-* TableTopSceneView
+* [ArcGISToolkit.TableTopSceneView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/tabletopsceneview)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
+* [Surface](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/surface)
 
 ## Offline data
 

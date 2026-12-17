@@ -12,7 +12,6 @@
         "route",
         "turn-by-turn",
         "voice",
-        "DestinationStatus",
         "DirectionManeuver",
         "Location",
         "LocationDataSource",
@@ -23,11 +22,11 @@
         "RouteTrackerLocationDataSource",
         "SimulatedLocationDataSource",
         "Stop",
+        "TrackingStatus.DestinationStatus",
         "VoiceGuidance"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "DestinationStatus",
         "DirectionManeuver",
         "Location",
         "LocationDataSource",
@@ -38,6 +37,7 @@
         "RouteTrackerLocationDataSource",
         "SimulatedLocationDataSource",
         "Stop",
+        "TrackingStatus.DestinationStatus",
         "VoiceGuidance"
     ],
     "snippets": [

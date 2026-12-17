@@ -20,8 +20,8 @@ The sample displays the map in the mobile map package. Pan and zoom to observe t
 
 ## Relevant API
 
-* MapView
-* MobileMapPackage
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [MobileMapPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mobilemappackage)
 
 ## About the data
 

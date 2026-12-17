@@ -13,12 +13,12 @@
         "flyover",
         "mixed reality",
         "translation factor",
-        "FlyoverSceneView",
+        "ArcGISToolkit.FlyoverSceneView",
         "SceneView"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "FlyoverSceneView",
+        "ArcGISToolkit.FlyoverSceneView",
         "SceneView"
     ],
     "snippets": [

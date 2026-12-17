@@ -29,14 +29,14 @@ The sample loads with a map centered on the Isle of Arran, Scotland, and runs a 
 
 ## Relevant API
 
-* ContinuousField
-* GeometryEngine
-* GraphicsOverlay
-* LineOfSight
-* LineOfSightFunction
-* LineOfSightParameters
-* LineOfSightPosition
-* ObserverTargetPairs
+* [ContinuousField](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/continuousfield)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [LineOfSight](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/lineofsight/)
+* [LineOfSightFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/lineofsightfunction/)
+* [LineOfSightParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/lineofsightparameters/)
+* [LineOfSightPosition](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/lineofsightposition/)
+* [ObserverTargetPairs](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/observertargetpairs)
 
 ## About the data
 

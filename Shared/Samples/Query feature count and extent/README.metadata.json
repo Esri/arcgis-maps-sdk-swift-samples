@@ -13,23 +13,25 @@
         "filter",
         "number",
         "query",
-        "FeatureTable.QueryExtent",
-        "FeatureTable.QueryFeatureCount",
+        "FeatureTable.queryExtent(using:)",
+        "FeatureTable.queryFeatureCount(using:)",
+        "Geometry",
         "MapView",
         "QueryParameters",
-        "QueryParameters.Geometry",
-        "QueryParameters.SpatialRelationship",
-        "QueryParameters.WhereClause"
+        "QueryParameters.geometry",
+        "QueryParameters.spatialRelationship",
+        "SpatialRelationship"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "FeatureTable.QueryExtent",
-        "FeatureTable.QueryFeatureCount",
+        "FeatureTable.queryExtent(using:)",
+        "FeatureTable.queryFeatureCount(using:)",
+        "Geometry",
         "MapView",
         "QueryParameters",
-        "QueryParameters.Geometry",
-        "QueryParameters.SpatialRelationship",
-        "QueryParameters.WhereClause"
+        "QueryParameters.geometry",
+        "QueryParameters.spatialRelationship",
+        "SpatialRelationship"
     ],
     "snippets": [
         "QueryFeatureCountAndExtentView.swift"

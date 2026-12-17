@@ -23,11 +23,11 @@ When the sample loads, a list of geodatabase versions and their properties will 
 
 ## Relevant API
 
-* GeoprocessingFeatures
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [GeoprocessingFeatures](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingfeatures)
+* [GeoprocessingJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingjob)
+* [GeoprocessingParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingparameters)
+* [GeoprocessingResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingresult)
+* [GeoprocessingTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geoprocessingtask)
 
 ## About the data
 

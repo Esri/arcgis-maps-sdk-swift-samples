@@ -11,14 +11,14 @@
         "styles",
         "visualization",
         "WMSLayer",
-        "WMSSublayer",
-        "WMSSublayerInfo"
+        "WMSLayerInfo",
+        "WMSSublayer"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "WMSLayer",
-        "WMSSublayer",
-        "WMSSublayerInfo"
+        "WMSLayerInfo",
+        "WMSSublayer"
     ],
     "snippets": [
         "ApplyStyleToWMSLayerView.swift"

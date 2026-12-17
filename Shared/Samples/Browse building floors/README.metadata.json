@@ -16,13 +16,13 @@
         "level",
         "site",
         "story",
-        "ArcGIS.FloorManager",
-        "ArcGISToolkit.FloorFilter"
+        "ArcGISToolkit.FloorFilter",
+        "FloorManager"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "ArcGIS.FloorManager",
-        "ArcGISToolkit.FloorFilter"
+        "ArcGISToolkit.FloorFilter",
+        "FloorManager"
     ],
     "snippets": [
         "BrowseBuildingFloorsView.swift"

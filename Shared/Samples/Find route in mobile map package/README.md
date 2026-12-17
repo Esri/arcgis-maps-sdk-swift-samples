@@ -24,14 +24,14 @@ A list of maps from a mobile map package will be displayed. If the map contains 
 
 ## Relevant API
 
-* GeocodeResult
-* MobileMapPackage
-* ReverseGeocodeParameters
-* Route
-* RouteParameters
-* RouteResult
-* RouteTask
-* TransportationNetworkDataset
+* [GeocodeResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geocoderesult)
+* [MobileMapPackage](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mobilemappackage)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/reversegeocodeparameters)
+* [Route](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route)
+* [RouteParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters)
+* [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
+* [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
+* [TransportationNetworkDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/transportationnetworkdataset)
 
 ## Offline data
 

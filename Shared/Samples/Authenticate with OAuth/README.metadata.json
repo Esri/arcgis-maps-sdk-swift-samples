@@ -14,16 +14,16 @@
         "credential",
         "portal",
         "security",
+        "ArcGISToolkit.Authenticator",
         "AuthenticationManager",
-        "Authenticator",
         "OAuthUserConfiguration",
         "Portal",
         "PortalItem"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.Authenticator",
         "AuthenticationManager",
-        "Authenticator",
         "OAuthUserConfiguration",
         "Portal",
         "PortalItem"

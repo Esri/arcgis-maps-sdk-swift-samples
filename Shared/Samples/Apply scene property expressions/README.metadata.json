@@ -16,21 +16,21 @@
         "symbology",
         "Graphic.attributes",
         "GraphicsOverlay",
-        "SceneProperties",
-        "SceneProperties.headingExpression",
-        "SceneProperties.pitchExpression",
-        "SimpleRenderer",
-        "SimpleRenderer.sceneProperties"
+        "LayerSceneProperties",
+        "Renderer.sceneProperties",
+        "RendererSceneProperties.headingExpression",
+        "RendererSceneProperties.pitchExpression",
+        "SimpleRenderer"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "Graphic.attributes",
         "GraphicsOverlay",
-        "SceneProperties",
-        "SceneProperties.headingExpression",
-        "SceneProperties.pitchExpression",
-        "SimpleRenderer",
-        "SimpleRenderer.sceneProperties"
+        "LayerSceneProperties",
+        "Renderer.sceneProperties",
+        "RendererSceneProperties.headingExpression",
+        "RendererSceneProperties.pitchExpression",
+        "SimpleRenderer"
     ],
     "snippets": [
         "ApplyScenePropertyExpressionsView.swift"

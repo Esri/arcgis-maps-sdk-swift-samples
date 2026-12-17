@@ -28,10 +28,10 @@ Enter your ArcGIS Online credentials for the specified URL.
 
 ## Relevant API
 
-* OAuthUserConfiguration
-* Portal
-* PortalInfo
-* PortalUser
+* [OAuthUserConfiguration](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/oauthuserconfiguration)
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalinfo)
+* [PortalUser](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portaluser)
 
 ## About the data
 

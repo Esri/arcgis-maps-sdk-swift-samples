@@ -45,21 +45,21 @@ Select "Stops" and tap on the map to add stops to the route. Select "Barriers" a
 
 ## Relevant API
 
-* DirectionManeuver
-* PolygonBarrier
-* Route
-* Route.directionManeuvers
-* Route.geometry
-* RouteParameters.clearPolygonBarriers
-* RouteParameters.findsBestSequence
-* RouteParameters.preservesFirstStop
-* RouteParameters.preservesLastStop
-* RouteParameters.returnsDirections
-* RouteParameters.setPolygonBarriers
-* RouteResult
-* RouteResult.routes
-* RouteTask
-* Stop
+* [DirectionManeuver](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/directionmaneuver)
+* [PolygonBarrier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polygonbarrier)
+* [Route.directionManeuvers](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route/directionmaneuvers)
+* [Route.geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route/geometry)
+* [Route](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/route)
+* [RouteParameters.clearPolygonBarriers())](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/clearpolygonbarriers())
+* [RouteParameters.findsBestSequence](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/findsbestsequence)
+* [RouteParameters.preservesFirstStop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/preservesfirststop)
+* [RouteParameters.preservesLastStop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/preserveslaststop)
+* [RouteParameters.returnsDirections](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/returnsdirections)
+* [RouteParameters.setPolygonBarriers(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeparameters/setpolygonbarriers(_:))
+* [RouteResult.routes](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult/routes)
+* [RouteResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routeresult)
+* [RouteTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/routetask)
+* [Stop](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stop)
 
 ## About the data
 

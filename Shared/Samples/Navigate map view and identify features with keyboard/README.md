@@ -31,12 +31,12 @@ If more than nine restaurants are inside the rectangle, zoom in or pan to narrow
 
 ## Relevant API
 
-* FeatureLayer
-* Graphic
-* GraphicsOverlay
-* Map
-* MapView
-* Polygon
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
+* [Polygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polygon)
 
 ## About the data
 

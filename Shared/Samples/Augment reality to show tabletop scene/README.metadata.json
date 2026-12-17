@@ -14,18 +14,18 @@
         "place",
         "table-top",
         "tabletop",
+        "ArcGISToolkit.TableTopSceneView",
         "SceneView",
-        "Surface",
-        "TableTopSceneView"
+        "Surface"
     ],
     "offline_data": [
         "7dd2f97bb007466ea939160d0de96a9d"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.TableTopSceneView",
         "SceneView",
-        "Surface",
-        "TableTopSceneView"
+        "Surface"
     ],
     "snippets": [
         "AugmentRealityToShowTabletopSceneView.swift"

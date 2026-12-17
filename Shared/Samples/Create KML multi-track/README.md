@@ -25,14 +25,14 @@ Tap "Record Track" to start recording your current path on the simulated trail. 
 
 ## Relevant API
 
-* KMLDataset
-* KMLDocument
-* KMLMultiTrack
-* KMLPlacemark
-* KMLTrack
-* KMLTrackElement
-* LocationDisplay
-* SimulatedLocationDataSource
+* [KMLDataset](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldataset)
+* [KMLDocument](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmldocument)
+* [KMLMultiTrack](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlmultitrack)
+* [KMLPlacemark](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmlplacemark)
+* [KMLTrack](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltrack)
+* [KMLTrackElement](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/kmltrackelement)
+* [LocationDisplay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simulatedlocationdatasource)
 
 ## Tags
 

@@ -23,9 +23,9 @@ Tap on the map to set the observer location. Tap and hold to set the line of sig
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryLocationLineOfSight
-* SceneView
+* [AnalysisOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/analysisoverlay)
+* [ExploratoryLocationLineOfSight](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exploratorylocationlineofsight)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## Tags
 

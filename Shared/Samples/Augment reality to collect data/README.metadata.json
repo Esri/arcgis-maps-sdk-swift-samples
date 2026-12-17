@@ -18,17 +18,17 @@
         "mixed reality",
         "survey",
         "world-scale",
+        "ArcGISToolkit.WorldScaleSceneView",
         "GraphicsOverlay",
         "SceneView",
-        "Surface",
-        "WorldScaleSceneView"
+        "Surface"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.WorldScaleSceneView",
         "GraphicsOverlay",
         "SceneView",
-        "Surface",
-        "WorldScaleSceneView"
+        "Surface"
     ],
     "snippets": [
         "AugmentRealityToCollectDataView.swift"

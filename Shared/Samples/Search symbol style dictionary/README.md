@@ -22,10 +22,10 @@ The sample uses a pre-defined set of search parameters to search the symbol styl
 
 ## Relevant API
 
-* Symbol
-* SymbolDictionary
-* SymbolStyleSearchParameters
-* SymbolStyleSearchResult
+* [DictionarySymbolStyle](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/dictionarysymbolstyle)
+* [Symbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbol)
+* [SymbolStyleSearchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbolstylesearchparameters)
+* [SymbolStyleSearchResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/symbolstylesearchresult)
 
 ## Additional information
 

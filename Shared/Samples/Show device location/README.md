@@ -30,11 +30,11 @@ Change the "Auto-Pan Mode" to choose if and how the SDK will position the map vi
 
 ## Relevant API
 
-* LocationDataSource
-* LocationDisplay
-* LocationDisplay.AutoPanMode
-* MapView
-* MapView.locationDisplay(_:)
+* [LocationDataSource](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdatasource)
+* [LocationDisplay.AutoPanMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay/autopanmode-swift.enum/)
+* [LocationDisplay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/locationdisplay)
+* [MapView.locationDisplay(_:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview/locationdisplay(_:))
+* [MapView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/mapview)
 
 ## Additional information
 

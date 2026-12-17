@@ -10,16 +10,16 @@
         "measure",
         "scale",
         "toolkit",
+        "ArcGISToolkit.Scalebar",
         "Map",
         "MapView",
-        "Scalebar",
         "UnitSystem"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISToolkit.Scalebar",
         "Map",
         "MapView",
-        "Scalebar",
         "UnitSystem"
     ],
     "snippets": [

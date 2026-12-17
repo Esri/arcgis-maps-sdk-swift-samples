@@ -14,17 +14,17 @@
         "vertex",
         "Geometry",
         "ProximityResult",
-        "class GeometryEngine.nearestCoordinate(in:to:)",
-        "class GeometryEngine.nearestVertex(in:to:)",
-        "class GeometryEngine.normalizeCentralMeridian(of:)"
+        "static GeometryEngine.nearestCoordinate(in:to:)",
+        "static GeometryEngine.nearestVertex(in:to:)",
+        "static GeometryEngine.normalizeCentralMeridian(of:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "Geometry",
         "ProximityResult",
-        "class GeometryEngine.nearestCoordinate(in:to:)",
-        "class GeometryEngine.nearestVertex(in:to:)",
-        "class GeometryEngine.normalizeCentralMeridian(of:)"
+        "static GeometryEngine.nearestCoordinate(in:to:)",
+        "static GeometryEngine.nearestVertex(in:to:)",
+        "static GeometryEngine.normalizeCentralMeridian(of:)"
     ],
     "snippets": [
         "FindNearestVertexView.swift"

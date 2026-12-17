@@ -12,10 +12,10 @@
         "transact",
         "transactions",
         "Geodatabase",
-        "Geodatabase.BeginTransaction",
-        "Geodatabase.CommitTransaction",
-        "Geodatabase.IsInTransaction",
-        "Geodatabase.RollbackTransaction"
+        "Geodatabase.beginTransaction()",
+        "Geodatabase.commitTransaction()",
+        "Geodatabase.isInTransaction",
+        "Geodatabase.rollbackTransaction()"
     ],
     "offline_data": [
         "43809fd639f242fd8045ecbafd61a579"
@@ -23,10 +23,10 @@
     "redirect_from": [],
     "relevant_apis": [
         "Geodatabase",
-        "Geodatabase.BeginTransaction",
-        "Geodatabase.CommitTransaction",
-        "Geodatabase.IsInTransaction",
-        "Geodatabase.RollbackTransaction"
+        "Geodatabase.beginTransaction()",
+        "Geodatabase.commitTransaction()",
+        "Geodatabase.isInTransaction",
+        "Geodatabase.rollbackTransaction()"
     ],
     "snippets": [
         "EditGeodatabaseWithTransactionsView.swift",

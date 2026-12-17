@@ -31,8 +31,8 @@
         "UtilityTraceConfiguration",
         "UtilityTraceFunction",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
-        "UtilityTraceType",
         "UtilityTraversability"
     ],
     "redirect_from": [],
@@ -52,8 +52,8 @@
         "UtilityTraceConfiguration",
         "UtilityTraceFunction",
         "UtilityTraceParameters",
+        "UtilityTraceParameters.TraceType",
         "UtilityTraceResult",
-        "UtilityTraceType",
         "UtilityTraversability"
     ],
     "snippets": [

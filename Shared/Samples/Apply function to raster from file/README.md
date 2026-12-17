@@ -21,9 +21,9 @@ Load the sample to see a raster function applied to a raster.
 
 ## Relevant API
 
-* Raster
-* RasterFunction
-* RasterLayer
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterFunction](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterfunction)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
 
 ## Offline data
 

@@ -22,13 +22,13 @@ Tap the "Option" button to open the settings. Use the sliders to control the par
 
 ## Relevant API
 
-* GeometryEngine
-* Multipoint
-* Point
-* PointCollection
-* Polyline
-* SimpleLineSymbol
-* SpatialReference
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [Multipoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/multipoint)
+* [Point](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/point)
+* [PointCollection](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/pointcollection)
+* [Polyline](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polyline)
+* [SimpleLineSymbol](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/simplelinesymbol)
+* [SpatialReference](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/spatialreference)
 
 ## Tags
 

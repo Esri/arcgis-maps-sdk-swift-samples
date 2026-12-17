@@ -21,9 +21,9 @@ Tap on the features to prompt a popup that displays information about the featur
 
 ## Relevant API
 
-* IdentifyLayerResult
-* Map
-* PopupView
+* [ArcGISToolkit.PopupView](https://developers.arcgis.com/swift/toolkit-api-reference/documentation/arcgistoolkit/popupview)
+* [IdentifyLayerResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/identifylayerresult)
+* [Map](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/map)
 
 ## About the data
 

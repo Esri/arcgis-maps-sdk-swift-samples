@@ -31,12 +31,12 @@ In order to find any service areas at least one facility needs to be added to th
 
 ## Relevant API
 
-* PolylineBarrier
-* ServiceAreaFacility
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [PolylineBarrier](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polylinebarrier)
+* [ServiceAreaFacility](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareafacility)
+* [ServiceAreaParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareaparameters)
+* [ServiceAreaPolygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareapolygon)
+* [ServiceAreaResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/servicearearesult)
+* [ServiceAreaTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/serviceareatask)
 
 ## Tags
 

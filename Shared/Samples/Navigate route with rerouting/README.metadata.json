@@ -12,16 +12,16 @@
         "route",
         "turn-by-turn",
         "voice",
-        "DestinationStatus",
         "DirectionManeuver",
         "Location",
         "LocationDataSource",
-        "ReroutingStrategy",
         "Route",
         "RouteParameters",
         "RouteTask",
         "RouteTracker",
+        "RouteTracker.ReroutingStrategy",
         "Stop",
+        "TrackingStatus.DestinationStatus",
         "VoiceGuidance"
     ],
     "offline_data": [
@@ -30,16 +30,16 @@
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "DestinationStatus",
         "DirectionManeuver",
         "Location",
         "LocationDataSource",
-        "ReroutingStrategy",
         "Route",
         "RouteParameters",
         "RouteTask",
         "RouteTracker",
+        "RouteTracker.ReroutingStrategy",
         "Stop",
+        "TrackingStatus.DestinationStatus",
         "VoiceGuidance"
     ],
     "snippets": [

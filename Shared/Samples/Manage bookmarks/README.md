@@ -22,8 +22,8 @@ The map in the sample comes pre-populated with a set of bookmarks. To access a b
 
 ## Relevant API
 
-* Bookmark
-* Viewpoint
+* [Bookmark](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/bookmark)
+* [Viewpoint](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/viewpoint)
 
 ## Tags
 

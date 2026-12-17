@@ -11,16 +11,16 @@
         "mosaic rule",
         "raster",
         "ImageServiceRaster",
-        "MosaicMethod",
-        "MosaicOperation",
-        "MosaicRule"
+        "MosaicRule",
+        "MosaicRule.Operation",
+        "MosaicRule.SortMethod"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ImageServiceRaster",
-        "MosaicMethod",
-        "MosaicOperation",
-        "MosaicRule"
+        "MosaicRule",
+        "MosaicRule.Operation",
+        "MosaicRule.SortMethod"
     ],
     "snippets": [
         "ApplyMosaicRuleToRastersView.swift"

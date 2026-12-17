@@ -26,9 +26,9 @@ Tap on the map to see the text fields update with the tapped location's coordina
 
 ## Relevant API
 
-* CoordinateFormatter
-* CoordinateFormatter.LatitudeLongitudeFormat
-* CoordinateFormatter.UTMConversionMode
+* [CoordinateFormatter.LatitudeLongitudeFormat](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/coordinateformatter/latitudelongitudeformat)
+* [CoordinateFormatter.UTMConversionMode](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/coordinateformatter/utmconversionmode)
+* [CoordinateFormatter](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/coordinateformatter)
 
 ## Tags
 

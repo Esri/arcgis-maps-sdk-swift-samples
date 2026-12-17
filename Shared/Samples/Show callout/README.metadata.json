@@ -14,12 +14,12 @@
         "info window",
         "popup",
         "tap",
-        "LocationCalloutPlacement",
+        "CalloutPlacement",
         "MapView.callout(placement:content:)"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "LocationCalloutPlacement",
+        "CalloutPlacement",
         "MapView.callout(placement:content:)"
     ],
     "snippets": [

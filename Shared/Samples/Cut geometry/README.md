@@ -20,13 +20,13 @@ Tap the button to cut the polygon with the polyline and see the resulting parts 
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
-* Graphic
-* GraphicsOverlay
-* Polygon
-* Polyline
-* static GeometryEngine.cut(_:usingCutter:)
+* [Geometry](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometry)
+* [GeometryEngine](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine)
+* [Graphic](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphic)
+* [GraphicsOverlay](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/graphicsoverlay)
+* [Polygon](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polygon)
+* [Polyline](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/polyline)
+* [static GeometryEngine.cut(_:usingCutter:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/geometryengine/cut(_:usingcutter:))
 
 ## Tags
 

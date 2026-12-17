@@ -18,21 +18,21 @@
         "suggestions",
         "toolkit",
         "ArcGISToolkit.LocatorSearchSource",
+        "ArcGISToolkit.SearchResult",
+        "ArcGISToolkit.SearchSuggestion",
         "ArcGISToolkit.SearchView",
         "GeocodeParameters",
         "LocatorTask",
-        "SearchResult",
-        "SearchSuggestion",
         "SuggestParameters"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISToolkit.LocatorSearchSource",
+        "ArcGISToolkit.SearchResult",
+        "ArcGISToolkit.SearchSuggestion",
         "ArcGISToolkit.SearchView",
         "GeocodeParameters",
         "LocatorTask",
-        "SearchResult",
-        "SearchSuggestion",
         "SuggestParameters"
     ],
     "snippets": [

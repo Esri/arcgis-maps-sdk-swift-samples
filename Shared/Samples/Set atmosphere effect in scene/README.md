@@ -19,9 +19,9 @@ Select one of the three available atmosphere effects. The sky will change to dis
 
 ## Relevant API
 
-* AtmosphereEffect
-* Scene
-* SceneView
+* [Scene](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/scene)
+* [SceneView.AtmosphereEffect](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview/atmosphereeffect)
+* [SceneView](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/sceneview)
 
 ## About the data
 

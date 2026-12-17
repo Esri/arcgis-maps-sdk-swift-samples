@@ -22,11 +22,11 @@ Choose one of the stretch parameter types. The other options will adjust based o
 
 ## Relevant API
 
-* Basemap
-* Raster
-* RasterLayer
-* RGBRenderer
-* StretchParameters
+* [Basemap](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/basemap)
+* [Raster](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/raster)
+* [RasterLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rasterlayer)
+* [RGBRenderer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/rgbrenderer)
+* [StretchParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/stretchparameters)
 
 ## About the data
 

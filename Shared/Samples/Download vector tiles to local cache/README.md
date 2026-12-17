@@ -25,15 +25,15 @@ When the vector tiled layer loads, zoom in to the extent you want to export. The
 
 ## Relevant API
 
-* ArcGISVectorTiledLayer
-* ExportVectorTilesJob
-* ExportVectorTilesParameters
-* ExportVectorTilesResult
-* ExportVectorTilesTask
-* ExportVectorTilesTask.makeDefaultExportVectorTilesParameters(areaOfInterest:maxScale:)
-* ExportVectorTilesTask.makeExportVectorTilesJob(parameters:vectorTileCacheURL:itemResourceCacheURL:)
-* ItemResourceCache
-* VectorTileCache
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/arcgisvectortiledlayer)
+* [ExportVectorTilesJob](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilesjob)
+* [ExportVectorTilesParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilesparameters)
+* [ExportVectorTilesResult](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilesresult)
+* [ExportVectorTilesTask.makeDefaultExportVectorTilesParameters(areaOfInterest:maxScale:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilestask/makedefaultexportvectortilesparameters(areaofinterest:maxscale:))
+* [ExportVectorTilesTask.makeExportVectorTilesJob(parameters:vectorTileCacheURL:itemResourceCacheURL:)](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilestask/makeexportvectortilesjob(parameters:vectortilecacheurl:itemresourcecacheurl:))
+* [ExportVectorTilesTask](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/exportvectortilestask)
+* [ItemResourceCache](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/itemresourcecache)
+* [VectorTileCache](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/vectortilecache)
 
 ## Additional information
 

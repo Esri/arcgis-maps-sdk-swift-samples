@@ -21,10 +21,10 @@ Enter search terms into the search bar. Once the search is complete, a list is p
 
 ## Relevant API
 
-* Portal
-* PortalItem
-* PortalQueryParameters
-* PortalQueryResultSet
+* [Portal](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portal)
+* [PortalItem](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalitem)
+* [PortalQueryParameters](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalqueryparameters)
+* [PortalQueryResultSet](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/portalqueryresultset)
 
 ## Tags
 

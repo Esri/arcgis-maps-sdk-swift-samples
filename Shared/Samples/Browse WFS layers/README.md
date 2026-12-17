@@ -27,12 +27,12 @@ Some WFS services return coordinates in X,Y order, while others return coordinat
 
 ## Relevant API
 
-* FeatureLayer
-* WFSFeatureTable
-* WFSFeatureTable.OGCAxisOrder
-* WFSLayerInfo
-* WFSService
-* WFSServiceInfo
+* [FeatureLayer](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/featurelayer)
+* [WFSFeatureTable.OGCAxisOrder](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable/ogcaxisorder)
+* [WFSFeatureTable](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsfeaturetable)
+* [WFSLayerInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfslayerinfo)
+* [WFSService](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsservice)
+* [WFSServiceInfo](https://developers.arcgis.com/swift/api-reference/documentation/arcgis/wfsserviceinfo)
 
 ## About the data
 

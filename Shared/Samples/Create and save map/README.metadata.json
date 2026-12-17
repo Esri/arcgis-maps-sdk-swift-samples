@@ -14,14 +14,14 @@
         "share",
         "web map",
         "ArcGISMapImageLayer",
-        "BasemapStyle",
+        "Basemap.Style",
         "Map",
         "Portal"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISMapImageLayer",
-        "BasemapStyle",
+        "Basemap.Style",
         "Map",
         "Portal"
     ],
