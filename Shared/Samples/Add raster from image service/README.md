@@ -1,8 +1,8 @@
-# Add raster from service
+# Add raster from image service
 
 Create a raster layer from a raster image service.
 
-![Image of Add raster from service sample](add-raster-from-service.png)
+![Image of Add raster from image service sample](add-raster-from-image-service.png)
 
 ## Use case
 

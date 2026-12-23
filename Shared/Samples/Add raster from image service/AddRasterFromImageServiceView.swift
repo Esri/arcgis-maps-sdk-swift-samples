@@ -15,7 +15,7 @@
 import ArcGIS
 import SwiftUI
 
-struct AddRasterFromServiceView: View {
+struct AddRasterFromImageServiceView: View {
     /// The error shown in the error alert.
     @State private var error: (any Error)?
     
@@ -79,5 +79,5 @@ private extension URL {
 }
 
 #Preview {
-    AddRasterFromServiceView()
+    AddRasterFromImageServiceView()
 }
