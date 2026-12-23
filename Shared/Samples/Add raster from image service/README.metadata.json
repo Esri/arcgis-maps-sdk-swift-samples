@@ -3,7 +3,7 @@
     "description": "Create a raster layer from a raster image service.",
     "ignore": false,
     "images": [
-        "add-raster-from-service.png"
+        "add-raster-from-image-service.png"
     ],
     "keywords": [
         "image service",
@@ -11,13 +11,15 @@
         "ImageServiceRaster",
         "RasterLayer"
     ],
-    "redirect_from": [],
+    "redirect_from": [
+        "/swift/sample-code/add-raster-from-service/"
+    ],
     "relevant_apis": [
         "ImageServiceRaster",
         "RasterLayer"
     ],
     "snippets": [
-        "AddRasterFromServiceView.swift"
+        "AddRasterFromImageServiceView.swift"
     ],
-    "title": "Add raster from service"
+    "title": "Add raster from image service"
 }
