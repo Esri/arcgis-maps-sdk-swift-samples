@@ -20,7 +20,6 @@ extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
     struct RestaurantCalloutView: View {
         /// The selected restaurant.
         let feature: Feature
-        
         /// The available map height for sizing the callout.
         let mapHeight: Double
         

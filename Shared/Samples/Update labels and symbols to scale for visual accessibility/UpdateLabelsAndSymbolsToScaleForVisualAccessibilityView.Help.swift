@@ -15,12 +15,14 @@
 import SwiftUI
 import UIKit
 
+@available(macCatalyst, unavailable)
 extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
     /// Text-size instructions and access to system settings.
     struct TextSizeHelpView: View {
         /// An operational error routed to the currently visible presentation.
         @Binding var error: (any Error)?
         
+        /// The action to dismiss the view.
         @Environment(\.dismiss) private var dismiss
         
         var body: some View {
@@ -50,6 +52,7 @@ extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
     struct TextSizeInstructionsView: View {
         /// An operational error routed to the currently visible presentation.
         @Binding var error: (any Error)?
+         /// Opens URLs using SwiftUI's environment-provided action.
         @Environment(\.openURL) private var openURL
         
         var body: some View {

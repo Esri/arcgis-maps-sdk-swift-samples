@@ -35,8 +35,6 @@ struct UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView: View {
     /// The screen point to perform an identify operation.
     @State private var identifyScreenPoint: CGPoint?
     
-    /// A unique identifier for each identify operation.
-    @State private var identifyRequestID: UUID?
     
     /// The selected restaurant whose details are shown in the callout, if any.
     @State private var selectedFeature: Feature?
@@ -89,8 +87,6 @@ struct UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView: View {
                 }
             }
             .errorAlert(presentingError: Binding(
-                get: { isShowingTextSizeHelp || isShowingScalingControls ? nil : error },
-                set: { error = $0 }
             ))
     }
     
@@ -138,18 +134,14 @@ struct UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView: View {
                             tapLocation: location
                         )
                     } catch {
-                        if !Task.isCancelled, self.identifyRequestID == identifyRequestID {
-                            self.error = error
-                        }
+                        self.error = error
                     }
                 }
                 .task {
                     do {
                         try await model.load()
                     } catch {
-                        if !Task.isCancelled {
-                            self.error = error
-                        }
+                        self.error = error
                     }
                 }
                 .onChange(of: systemTextScale, initial: true) {
