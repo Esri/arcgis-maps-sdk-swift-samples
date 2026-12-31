@@ -26,16 +26,14 @@ extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
         /// The callout's content height before any scrolling is needed.
         @State private var calloutContentHeight: Double?
         
+        @State private var coordinateFormat = FloatingPointFormatStyle<Double>.number
+        
         var body: some View {
             let name = (feature.attributes["name"] as? String)?
                 .trimmingCharacters(in: .whitespacesAndNewlines)
             let location = (feature.geometry as? Point).flatMap {
                 GeometryEngine.project($0, into: .wgs84)
             }
-            let coordinateFormat = FloatingPointFormatStyle<Double>.number
-                .precision(.fractionLength(5))
-                .grouping(.never)
-                .locale(Locale(identifier: "en_US_POSIX"))
             
             ScrollView {
                 VStack(alignment: .leading) {
@@ -54,9 +52,15 @@ extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
                     calloutContentHeight = height
                 }
             }
+           
+            .onAppear {
+                coordinateFormat = .number
+                    .precision(.fractionLength(5))
+                    .grouping(.never)
+                    .locale(Locale(identifier: "en_US_POSIX"))
+            }
             // Let the callout container propose a smaller scrolling viewport.
-            .frame(maxHeight: min(calloutContentHeight ?? mapHeight, mapHeight))
-        }
+            .frame(maxHeight: min(calloutContentHeight ?? mapHeight, mapHeight))        }
     }
     
     /// Scrolling controls for the current scaling status and label setting.
