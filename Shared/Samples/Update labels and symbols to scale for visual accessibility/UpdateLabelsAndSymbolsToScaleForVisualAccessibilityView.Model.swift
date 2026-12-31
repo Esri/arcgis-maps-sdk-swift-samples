@@ -36,7 +36,9 @@ extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
         /// A Boolean value indicating whether the restaurant layer and symbols are loading.
         private(set) var isLoading = true
         
-        
+        /// Identifies the most recent load operation.
+        private var loadID: UUID?
+
         /// The marker size in points at the default system text size.
         static let baseMarkerSize = 24.0
         

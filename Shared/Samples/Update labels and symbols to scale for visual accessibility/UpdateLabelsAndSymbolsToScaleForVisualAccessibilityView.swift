@@ -35,6 +35,8 @@ struct UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView: View {
     /// The screen point to perform an identify operation.
     @State private var identifyScreenPoint: CGPoint?
     
+    /// Identifies the current restaurant identify request.
+    @State private var identifyRequestID: UUID?
     
     /// The selected restaurant whose details are shown in the callout, if any.
     @State private var selectedFeature: Feature?
@@ -86,8 +88,7 @@ struct UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView: View {
                     }
                 }
             }
-            .errorAlert(presentingError: Binding(
-            ))
+            .errorAlert(presentingError: $error)
     }
     
     /// The map and its loading and selection interactions.
