@@ -111,8 +111,6 @@ extension UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView {
             // Keep the existing renderer and symbol when the view reappears.
             if markerSymbol == nil {
                 try await restaurantSymbolStyle.retryLoad()
-                try Task.checkCancellation()
-                guard self.loadID == loadID else { return }
                 guard let symbol = try await restaurantSymbolStyle.symbol(forKeys: ["restaurant"]) as? MultilayerPointSymbol else {
                     throw RestaurantSymbolError()
                 }
