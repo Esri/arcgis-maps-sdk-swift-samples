@@ -152,7 +152,7 @@ struct UpdateLabelsAndSymbolsToScaleForVisualAccessibilityView: View {
                     if model.isLoading {
                         ProgressView("Loading restaurants")
                             .padding()
-                            .background(.regularMaterial)
+                            .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 12))
                     }
                 }
         }
